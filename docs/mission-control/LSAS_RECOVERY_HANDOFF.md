@@ -1,5 +1,8 @@
 # LSAS consolidated recovery handoff — MC-0003 tracked baseline
 
+**Authoritative MC-0005 standalone checkpoint:** active local root `/Users/smurton/GithubProjects/LSAS`; private repository https://github.com/shanemurton-star/MISSION-CONTROL-Land-Sea-Air-Space . Independent main/source commit `091f202d325ffd195fab379651cd6fc22376f7cd`, tag `lsas-standalone-MC-0005`, followed by documentation checkpoint. Source/build checks pass; README, private visibility and exact initial source SHA verified remotely. [Current state](CURRENT_STATE.md), [migration result](handoffs/MC-0005-result.md), [source origin](../migration/SOURCE_ORIGIN.md). Original MissionControl and ignored private/build/SD archives remain preserved separately. No flash. All older branch/untracked/remote statements below describe historical pre-migration context. Next unused ID MC-0006.
+
+
 **MC-0004 documentation checkpoint:** prepared [MISSION CONTROL - Land Sea Air Space overview](../../firmware/LSAS/docs/repository/README.md), RF-first feature table, hardware and six native host-fixture screenshots. [Publishing/name notes](../../firmware/LSAS/docs/repository/PUBLISHING.md), [result/checks](handoffs/MC-0004-result.md). No repository/remote created, new commit, push, flash or firmware change. Proposed slug `MISSION-CONTROL-Land-Sea-Air-Space`; draft remains local for review. Firmware baseline remains f0a097c / MC-0003. Next unused ID MC-0005; older next-ID statements below are historical.
 
 

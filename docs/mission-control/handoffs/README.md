@@ -6,7 +6,7 @@
 | MC-0002 | Rename active firmware folder to LSAS | Implemented awaiting owner review | [Request](MC-0002-request.md) / [Result](MC-0002-result.md) |
 | MC-0003 | Track LSAS baseline and future updates | Implemented awaiting owner review | [Request](MC-0003-request.md) / [Result](MC-0003-result.md) |
 | MC-0004 | Future GitHub identity, RF-first overview and screenshots | Accepted by owner for publication in MC-0005 | [Request](MC-0004-request.md) / [Result](MC-0004-result.md) |
-| MC-0005 | Standalone private repository migration | In progress | [Request](MC-0005-request.md) / result pending |
+| MC-0005 | Standalone private repository migration | Implemented; private source publication verified | [Request](MC-0005-request.md) / [Result](MC-0005-result.md) |
 | Recovered source/date 2026-12-14 | Signal Reach / APRS / RF corrections, before this ID series | Source implemented; prior flash/startup verified; physical UI acceptance unknown | [Original handoff](recovered/2026-12-14-reach-aprs-polish.md) / [Recovery evidence](../verification/MC-0001-verification.md) |
 
 **Next available ID: MC-0006, not reserved.** Recheck this index and existing files/concurrent reservations before assignment. Never reuse an ID. Reserve one record per new authorized work cycle; do not retroactively relabel old work.

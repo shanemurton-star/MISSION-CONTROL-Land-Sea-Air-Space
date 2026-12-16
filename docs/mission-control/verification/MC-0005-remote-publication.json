@@ -1,0 +1,14 @@
+{
+  "http_status": 200,
+  "private": true,
+  "full_name": "shanemurton-star/MISSION-CONTROL-Land-Sea-Air-Space",
+  "html_url": "https://github.com/shanemurton-star/MISSION-CONTROL-Land-Sea-Air-Space",
+  "default_branch": "main",
+  "main_sha": "091f202d325ffd195fab379651cd6fc22376f7cd",
+  "branch_http_status": 200,
+  "readme_http_status": 200,
+  "verified_at": "2026-12-16T18:42:21.554616-05:00",
+  "topics_saved": true,
+  "source_baseline_tag": "lsas-standalone-MC-0005",
+  "new_local_root": "/Users/smurton/GithubProjects/LSAS"
+}

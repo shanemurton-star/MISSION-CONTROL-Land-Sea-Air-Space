@@ -1,4 +1,4 @@
-# Project context — MC-0003 tracked baseline
+# Project context — MC-0005 standalone repository
 
 ## Identity and architecture
 
@@ -21,7 +21,7 @@ Current local build: ESP-IDF 6.1, LVGL 9.5.0, P4 target at configured 360 MHz, R
 
 Preserve bounded PSRAM allocations, internal/DMA reserves, immutable map leases and small GUI work units. No unbounded station/report collections, repeated synchronous decode or SD/HTTP on the touch/render path. Current sharp-map implementation supports at most 640×400 viewport frames under a 2-MiB global frame budget and eight RGB565 tile buffers; see [existing sharp-map notes](../../firmware/LSAS/docs/SHARP_SD_MAPS.md) and source for current admission limits.
 
-Current app: **5,668,640 / 6,291,456 bytes**, **622,816 bytes / 9.90% free**. [Current verification](verification/MC-0003-verification.json) and [tracking result](handoffs/MC-0003-result.md) pin the rebuilt binary; [MC-0001 verification](verification/MC-0001-verification.md) pins the prior flashed identity. Existing cache-safe direct-display build options were preserved: `MC_DISPLAY_DIRECT_TRIAL=ON`, `MC_POTA_CONNECTION_PROBE=OFF`. Do not change SDK options, partitions, font compression or SD data to recover screenshots.
+Current app: **5,668,640 / 6,291,456 bytes**, **622,816 bytes / 9.90% free**. [Current local verification](verification/MC-0005-local-checks.json) and [migration result](handoffs/MC-0005-result.md) pin the standalone build; [MC-0001 verification](verification/MC-0001-verification.md) pins the prior flashed identity. Existing cache-safe direct-display build options were preserved: `MC_DISPLAY_DIRECT_TRIAL=ON`, `MC_POTA_CONNECTION_PROBE=OFF`. Do not change SDK options, partitions, font compression or SD data to recover screenshots.
 
 ## Safe build/test/capture entry points
 

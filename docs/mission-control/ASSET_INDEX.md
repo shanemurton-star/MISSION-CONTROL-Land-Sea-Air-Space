@@ -42,3 +42,7 @@ Source masters, fonts/licenses and existing native fixture captures now belong t
 ## MC-0004 — future GitHub screenshot gallery
 
 Six inspected unchanged native host-fixture screenshots are bundled with the [RF-first project overview](../../firmware/LSAS/docs/repository/README.md): RF Operations, Mission Control, Signal Reach, APRS, Contact Lookup and Weather. [Paths/hashes/provenance](../../firmware/LSAS/docs/repository/screenshot-provenance.json). These are not concepts, live observations or LCD photos; exact archived capture dates remain unknown where noted. Copies total 583,058 bytes; no new runtime assets. [Result](handoffs/MC-0004-result.md).
+
+## MC-0005 — independent repository assets
+
+Approved six native screenshots are now embedded by the [root README](../../README.md), with unchanged payload hashes/provenance. Shared Weather/Aircraft artwork includes 32 exact arrays extracted from original `firmware/src/ui/` into [standalone assets](../../firmware/LSAS/main/assets/dashboard/); only two include prefixes changed. Historical generated packs remain local, mapped in [archive paths](../migration/HISTORICAL_PATHS.json). No new graphics, live screenshots, data or blanket licenses. [Result](handoffs/MC-0005-result.md).
