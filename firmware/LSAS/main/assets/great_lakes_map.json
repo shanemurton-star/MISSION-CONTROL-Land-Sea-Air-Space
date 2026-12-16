@@ -1,0 +1,21 @@
+{
+  "source": "Natural Earth 1:10m lakes",
+  "license": "public domain",
+  "source_sha256": "865a87a9e36bc08cc63795ebfa0449ca8821ecf5b2ec69c37b6129ad7e73dbea",
+  "bounds_wsen": [
+    -96.5555555556,
+    40.8867924528,
+    -71.4888888889,
+    49.1886792453
+  ],
+  "raster_size": [
+    1128,
+    528
+  ],
+  "logical_size": [
+    564,
+    264
+  ],
+  "projection": "Web Mercator",
+  "note": "Regional context, not a navigational chart"
+}

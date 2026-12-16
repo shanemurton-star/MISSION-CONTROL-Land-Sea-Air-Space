@@ -1,0 +1,173 @@
+[
+  {
+    "path": "screenshots/MC-0001-signal-reach-overview.png",
+    "module": "Signal Reach",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "Signal Reach current/source-present overview; 128 receivers / 224 reports fixture",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "signal_controller_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:07.556621+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "7b42c011bbd6e02c7ae5567e9aaeb13ee05fe81939f21df58701c7b704971564",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/signal/signal-reference-actual.png"
+  },
+  {
+    "path": "screenshots/MC-0001-signal-reach-no-data.png",
+    "module": "Signal Reach",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "Signal Reach no saved data / missing source fixture",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "signal_controller_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:07.777999+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "ba340984e78dcc467e9adb6f8cb220cf80b42b97464cb1dbf1aee29e3952c040",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/signal/signal-no-data-actual.png"
+  },
+  {
+    "path": "screenshots/MC-0001-signal-reach-zoom-pan.png",
+    "module": "Signal Reach",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "Signal Reach 4\u00d7 native pointer pan / 512-observation stress fixture",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "signal_observatory_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:09.541921+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "f4fdad13f82a346b319aacc78ef03cede91de5fe6a0f3fed19dc7d5ca3cd27f9",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/signal/map-stress.png-4x-pan.png"
+  },
+  {
+    "path": "screenshots/MC-0001-aprs-overview.png",
+    "module": "APRS",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "APRS overview; synthetic five-station model over genuine existing OSM tiles",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "aprs_map_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:14.960811+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "e31a677f7b7bbe92bc6cbb86e5a2bc7a6aa7584cb026f386c0f019c12c26c85e",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/aprs/overview.png"
+  },
+  {
+    "path": "screenshots/MC-0001-aprs-station-detail.png",
+    "module": "APRS",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "APRS weather station dossier; synthetic K1TEST-13, path/raw/weather fields are test data",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "aprs_detail_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:16.100425+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "33d80d4dd8328b4e17498a2287fe3d3b9329494103cefa040b3cfaee22b15eb6",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/aprs/station-detail.png"
+  },
+  {
+    "path": "screenshots/MC-0001-aprs-trail.png",
+    "module": "APRS",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "APRS selected-station retained trail; synthetic track and existing OSM fixture",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "aprs_map_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:15.808798+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "07b60592e2e0e721a7f939fc750a8ba01143131f450034a43a5ee08c2e3019e8",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/aprs/overview.png-trail.png"
+  },
+  {
+    "path": "screenshots/MC-0001-aprs-scrolled.png",
+    "module": "APRS",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "APRS sixteen-row pool scrolled; synthetic long identities",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "aprs_map_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:15.552647+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "718c57ab38d7110249cebc8e80df77e8b3c7e8a88c8e33fa60bb67c47b9082fe",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/aprs/overview.png-all-rows.png"
+  },
+  {
+    "path": "screenshots/MC-0001-aprs-empty-error.png",
+    "module": "APRS",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "APRS no retained station reports / disconnected error fixture",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "aprs_map_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:15.682504+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "fc69879682d8a17d339d6446c40bc63afbe2b0ec186346f9c9f17961b446fde6",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/aprs/overview.png-empty-error.png"
+  },
+  {
+    "path": "screenshots/MC-0001-aprs-retry-retained.png",
+    "module": "APRS",
+    "type": "actual native LVGL host-fixture screenshot",
+    "screen_state": "APRS retry while retaining previous valid tile generation",
+    "capture_method": "production C presentation/controller compiled into existing LVGL host harness; native snapshot/framebuffer PNG",
+    "host_target": "aprs_map_test",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "captured_at_utc": "2026-12-16T11:27:15.411791+00:00",
+    "source_head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+    "source_working_tree": "dirty/untracked active application; no source changes in MC-0001",
+    "source_manifest": "verification/MC-0001-source-identity.json",
+    "sha256": "6a380f2a36b323ff3e60c6fd9e05d8b45b00f685f274b113aa9832d291a42c87",
+    "data_scope": "synthetic fixture, not live reception and not physical LCD capture",
+    "original_local_output": "firmware/SportsTracker/build/continuity-recovery-MC-0001/screens/aprs/overview.png-retry-retained.png"
+  }
+]

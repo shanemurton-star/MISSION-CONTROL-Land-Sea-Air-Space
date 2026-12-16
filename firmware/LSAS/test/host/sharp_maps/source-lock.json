@@ -1,0 +1,21 @@
+{
+  "schema": "missioncontrol.sharp-source-lock.v1",
+  "prepared": "2026-11-28",
+  "inputs": {
+    "sources/ne_10m_land.geojson": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416",
+    "sources/ne_10m_lakes.geojson": "2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9",
+    "sources/ne_10m_coastline.geojson": "6f75ae0e0de157b14946e2255eb1f5486d9a13819032e26d4610852d296788f6",
+    "main/assets/great_lakes.svg": "d47b84c6877c4ddfb4a7a3c1c4f490401e209f29a72f237021749a4a403624ed",
+    "main/assets/great_lakes_map.json": "73b593fc1d6dd9f33af1c7ef63269edb8fc95bc20759ea18f1cc867ac60c327d",
+    "main/assets/waterways/soo-pilot.svg": "9dd3cd4401b616d149e735cc0ac61348f21d0703d2e1e3d90d58a69d14a790dd",
+    "main/assets/waterways/soo-pilot.json": "0c519635001b808b9f0e2fc20059fb0850ba25d853ce2941b5732eec1eccb9d7",
+    "main/assets/waterways/welland-detailed.svg": "b30c4c58cc7cc587c2017d2c951c559543d3730fc47e0f6bb23172ec7dd4bff3",
+    "main/assets/waterways/welland-detailed.json": "5217d405d78e50f45eee11f623fae198953377e713385b945aef7a2ac3e73aca",
+    "main/assets/waterways/detroit-detailed.svg": "2c551c6c413665b00f43d4016848b9a6bdcb9cb6a484bfd738c1a6cef78f8d8c",
+    "main/assets/waterways/detroit-detailed.json": "ad6a3f05444d9d20e00044fb607b109b46348194b3dbcc78062c6db9dec1719f",
+    "main/assets/waterways/stclair-detailed.svg": "8a3eb08a79b8ae673b874a0543dc19dc50982b28c5722e00bd5935c04deb0995",
+    "main/assets/waterways/stclair-detailed.json": "66a61695bebc0f7e780c56563893046cf37f2fbd0c7e667f10d712af07b29b7d",
+    "main/assets/waterways/seaway-detailed.svg": "2c128f1dd4d0fd7d2e31f0336b4d49a8e7a74ad62bb3ba17d6cbe1cc6642296c",
+    "main/assets/waterways/seaway-detailed.json": "729f64bdcf24e02562631c6e0355268dfb1cd72673bb41080a2fc193b4962c98"
+  }
+}

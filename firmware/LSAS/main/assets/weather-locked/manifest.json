@@ -1,0 +1,142 @@
+[
+  {
+    "name": "cloud",
+    "width": 200,
+    "height": 160,
+    "bytes": 2678,
+    "sha256": "56291afea386daca7a0399053fbd2bd816ffb6c590caf43cef0619c675ee4224"
+  },
+  {
+    "name": "rain_forecast",
+    "width": 65,
+    "height": 60,
+    "bytes": 1056,
+    "sha256": "835d57afacf199ad8155d9fdc01dbb22770d7c391e885ccf0b0767056b3667d2"
+  },
+  {
+    "name": "rain",
+    "width": 200,
+    "height": 160,
+    "bytes": 3224,
+    "sha256": "45639a4c1039ffa4f42c6bccbffc49e0f1049f80dbc126a8d896b6241594bfa8"
+  },
+  {
+    "name": "sun",
+    "width": 200,
+    "height": 160,
+    "bytes": 2580,
+    "sha256": "d852d705bfdcaaa91cd0fba488800dfcd4cbc62cecca09483db2d720fa46a584"
+  },
+  {
+    "name": "partly",
+    "width": 200,
+    "height": 160,
+    "bytes": 3946,
+    "sha256": "40560dcb0c1ac7b0e83cac662f01554dd4245e33db347d7f22e16b63a3bf3ed7"
+  },
+  {
+    "name": "snow",
+    "width": 200,
+    "height": 160,
+    "bytes": 2961,
+    "sha256": "d6a031d840325d415c3e95cecc2157c297e9be3f60c2e4489bd629a6c0d9fade"
+  },
+  {
+    "name": "storm",
+    "width": 200,
+    "height": 160,
+    "bytes": 3257,
+    "sha256": "6210808ccbca9246eec2becbfed1c143565c551a374de3398940d4ef03325762"
+  },
+  {
+    "name": "fog",
+    "width": 200,
+    "height": 160,
+    "bytes": 2789,
+    "sha256": "4826bb13e328cee5cffdcbf2d7d8d328f1a8ca42f0c51b2319659c530cf0922a"
+  },
+  {
+    "name": "clear_night",
+    "width": 200,
+    "height": 160,
+    "bytes": 2364,
+    "sha256": "9d18ca0a97ab0aaa97e4df20d1b1f832e40b8647e9be4f35944af3a9f62ba4b5"
+  },
+  {
+    "name": "partly_night",
+    "width": 200,
+    "height": 160,
+    "bytes": 3341,
+    "sha256": "a4f87a9e179383060931661b8397ff482b9f4306c329b63fd1aab3a8b32d4a2a"
+  },
+  {
+    "name": "unreported",
+    "width": 200,
+    "height": 160,
+    "bytes": 276,
+    "sha256": "ff3d8a4b37ee13076e64e80914dd52ccdeb73c8be63637aa83a010c2665c52de"
+  },
+  {
+    "name": "unknown",
+    "width": 200,
+    "height": 160,
+    "bytes": 1608,
+    "sha256": "eb5809c91bba332e81f67d0a60876af192923ee52ce0165da0392f4cd801a2e1"
+  },
+  {
+    "name": "wind",
+    "width": 56,
+    "height": 45,
+    "bytes": 859,
+    "sha256": "b832064280989d4bd975727d358c458640d20d9d10731b97af1487655a93f393"
+  },
+  {
+    "name": "humidity",
+    "width": 34,
+    "height": 44,
+    "bytes": 1069,
+    "sha256": "7d071b8148d6b52c8a0b85b2ea96d04094e467472c412eea5a6342edff17ba58"
+  },
+  {
+    "name": "leaf",
+    "width": 53,
+    "height": 53,
+    "bytes": 1648,
+    "sha256": "4af497a73c8b43b4ed097b9df0ee2577ac37c461380d73a3ef10ef9669637276"
+  },
+  {
+    "name": "sunrise",
+    "width": 37,
+    "height": 30,
+    "bytes": 700,
+    "sha256": "4e803e30847e6b31fb1e002a55705b3613dda4897e172c59666fb72788361975"
+  },
+  {
+    "name": "moon",
+    "width": 27,
+    "height": 31,
+    "bytes": 880,
+    "sha256": "c6ca1a82df832202aff676d427eb65a97d748d6581d05317678f7e1d8a6310a9"
+  },
+  {
+    "name": "bell",
+    "width": 25,
+    "height": 31,
+    "bytes": 689,
+    "sha256": "6aec0e46d9316a1371e49eb392aac376831206f7245b35b25f4ee7b810c20de5"
+  },
+  {
+    "name": "menu",
+    "width": 26,
+    "height": 23,
+    "bytes": 210,
+    "sha256": "3855ebfb571d18a4885d8a536632b2731bfa0f7bdb9d184314a1373e33ccc69c"
+  },
+  {
+    "name": "wifi",
+    "width": 29,
+    "height": 22,
+    "bytes": 624,
+    "sha256": "f6a4285db129a6260178e9e08bc2a57ba5243a6b65cff6ce35597497c5d51d69"
+  }
+]

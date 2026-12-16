@@ -1,0 +1,62 @@
+[
+  {
+    "name": "cloud",
+    "x": 93,
+    "y": 132,
+    "w": 202,
+    "h": 162,
+    "contours": 1,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3",
+    "bytes": 2442,
+    "sha256": "f7a92372fc34aa0314511123a3de9a79238cf58ec0f72c5d3841068762dfcd28"
+  },
+  {
+    "name": "ship",
+    "x": 400,
+    "y": 115,
+    "w": 143,
+    "h": 51,
+    "contours": 9,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3",
+    "bytes": 1211,
+    "sha256": "0a3c2a5958c4005d6537d451eb930002435dfc9b18cfe15bef4c5eb38ff3df75"
+  },
+  {
+    "name": "aircraft",
+    "x": 717,
+    "y": 117,
+    "w": 141,
+    "h": 48,
+    "contours": 10,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3",
+    "bytes": 1686,
+    "sha256": "5405efa285b7b8e31d35638e6b4cf7e8b962627fbc1ea60120f0e044d79b2346"
+  },
+  {
+    "name": "satellite",
+    "x": 403,
+    "y": 329,
+    "w": 112,
+    "h": 68,
+    "contours": 20,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3",
+    "bytes": 3241,
+    "sha256": "6d12d2e2e556887e6983b5962b595a2827ed8c4e052d2c48c42cc650eee56932"
+  },
+  {
+    "name": "radio",
+    "x": 725,
+    "y": 326,
+    "w": 74,
+    "h": 71,
+    "contours": 11,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3",
+    "bytes": 2801,
+    "sha256": "3aef9bd501feda7540d52a3000623b103c7e71ada207fd5ce9479f60a067da19"
+  }
+]

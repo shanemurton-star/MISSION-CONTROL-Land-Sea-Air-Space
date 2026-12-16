@@ -1,0 +1,79 @@
+{
+  "bitmap_storage": "lossless RLE 4bpp",
+  "profile": "editorial",
+  "size_step": "down-one",
+  "minimum_text_px": 14,
+  "family": "Roboto full width / 700 headings, 400 body, 600 captions",
+  "source_font_sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+  "generated_sha256": "2546bc423751cc9256353fee96f49741e7dd077cc2ae1e27182e2a6e5acaf1b3",
+  "roles": [
+    {
+      "role": "mission_hero_font",
+      "pixels": 48,
+      "weight": 700,
+      "line_height": 60,
+      "sample_width": 427.0
+    },
+    {
+      "role": "mission_header_font",
+      "pixels": 32,
+      "weight": 700,
+      "line_height": 40,
+      "sample_width": 285.0
+    },
+    {
+      "role": "mission_label_font",
+      "pixels": 22,
+      "weight": 700,
+      "line_height": 28,
+      "sample_width": 195.0
+    },
+    {
+      "role": "mission_value_font",
+      "pixels": 18,
+      "weight": 400,
+      "line_height": 23,
+      "sample_width": 158.0
+    },
+    {
+      "role": "mission_clock_font",
+      "pixels": 24,
+      "weight": 600,
+      "line_height": 31,
+      "sample_width": 215.0
+    },
+    {
+      "role": "mission_footer_font",
+      "pixels": 24,
+      "weight": 600,
+      "line_height": 31,
+      "sample_width": 215.0
+    },
+    {
+      "role": "mission_status_font",
+      "pixels": 14,
+      "weight": 600,
+      "line_height": 18,
+      "sample_width": 126.0
+    },
+    {
+      "role": "ui_metric_font",
+      "pixels": 40,
+      "weight": 700,
+      "line_height": 50,
+      "sample_width": 358.0
+    },
+    {
+      "role": "ui_dense_font",
+      "pixels": 14,
+      "weight": 400,
+      "line_height": 18,
+      "sample_width": 123.0
+    }
+  ],
+  "legacy_aliases": {
+    "ham_title_font": "mission_value_font",
+    "ham_header_font": "mission_header_font",
+    "ham_clock_font": "mission_header_font"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-12-16T18:31:36.846397-05:00",
+  "source_head": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+  "markdown_links": 11,
+  "broken_links": [],
+  "screenshots_verified": 6,
+  "feature_source_paths": {
+    "RF Operations": [
+      "main/rf_editorial.c",
+      "main/ham_overview.c",
+      "main/main.c"
+    ],
+    "Solar": [
+      "main/solar_service.c",
+      "main/solar_history.h"
+    ],
+    "Band Activity / Signal Reach": [
+      "main/radio_spots_service.c",
+      "main/signal_observatory.c"
+    ],
+    "Spotting": [
+      "main/spotting_service.c",
+      "main/spotting_model.h"
+    ],
+    "POTA": [
+      "main/pota_service.c",
+      "main/pota_account.c",
+      "main/pota_history_panel.c",
+      "main/pota_dx_panel.h"
+    ],
+    "Logbook": [
+      "main/logbook_service.c",
+      "main/logbook_storage.c"
+    ],
+    "Contact Lookup": [
+      "main/wsjtx_service.c",
+      "main/contact_history_index.c",
+      "main/main.c"
+    ],
+    "APRS": [
+      "main/aprs_service.c",
+      "main/aprs_dashboard.c"
+    ],
+    "Ham Alerts": [
+      "main/ham_alert_service.c",
+      "main/ham_alerts.h"
+    ],
+    "Weather": [
+      "main/weather_service.c"
+    ],
+    "Maritime": [
+      "main/maritime_service.c"
+    ],
+    "Aircraft/Fleet": [
+      "main/aircraft_service.c",
+      "main/aircraft_watch_model.h",
+      "main/fleet_watch.c"
+    ],
+    "Satellites": [
+      "main/satellite_service.cpp",
+      "main/satellite_panel.c"
+    ],
+    "System Health / navigation": [
+      "main/system_health.c",
+      "main/ui_navigation.c"
+    ]
+  },
+  "missing_feature_paths": [],
+  "new_build_run": false,
+  "reason": "Documentation and unchanged screenshot copies only; firmware/source/toolchain unchanged from verified MC-0003 baseline",
+  "remote_created": false,
+  "committed": false,
+  "flashed": false
+}

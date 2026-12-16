@@ -1,0 +1,13 @@
+{
+  "preserved_source_files": 1222,
+  "changed_source_files": [],
+  "canonical_paths_relocated": {
+    "build/CMakeCache.txt": true,
+    "build/bootloader/CMakeCache.txt": true,
+    "build/build.ninja": true,
+    "build/compile_commands.json": true,
+    "build/project_description.json": true,
+    ".vscode/settings.json": true
+  },
+  "old_directory_exists": false
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "cloud",
+    "x": 93,
+    "y": 132,
+    "w": 202,
+    "h": 162,
+    "contours": 1,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3"
+  },
+  {
+    "name": "ship",
+    "x": 400,
+    "y": 115,
+    "w": 143,
+    "h": 51,
+    "contours": 9,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3"
+  },
+  {
+    "name": "aircraft",
+    "x": 717,
+    "y": 117,
+    "w": 141,
+    "h": 48,
+    "contours": 10,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3"
+  },
+  {
+    "name": "satellite",
+    "x": 403,
+    "y": 329,
+    "w": 112,
+    "h": 68,
+    "contours": 20,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3"
+  },
+  {
+    "name": "radio",
+    "x": 725,
+    "y": 326,
+    "w": 74,
+    "h": 71,
+    "contours": 11,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "2f611531605d6b5949ea88c8950126e0d24562cc9e196966e366ce42c0d889d3"
+  }
+]

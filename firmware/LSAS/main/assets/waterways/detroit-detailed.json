@@ -1,0 +1,112 @@
+{
+  "key": "detroit",
+  "title": "DETROIT RIVER",
+  "subtitle": "LAKE ST. CLAIR TO LAKE ERIE",
+  "map_title": "RIVER APPROACHES",
+  "bounds": [
+    -83.52,
+    42.02,
+    -82.62,
+    42.43
+  ],
+  "labels": [
+    [
+      "DETROIT",
+      42.3314,
+      -83.0458,
+      -98,
+      -12,
+      110,
+      1,
+      0
+    ],
+    [
+      "WINDSOR",
+      42.3167,
+      -83.0333,
+      18,
+      14,
+      115,
+      1,
+      0
+    ],
+    [
+      "BELLE ISLE",
+      42.34,
+      -82.98,
+      14,
+      -10,
+      110,
+      2,
+      0
+    ],
+    [
+      "DETROIT RIVER",
+      42.22,
+      -83.125,
+      -50,
+      0,
+      140,
+      1,
+      0
+    ],
+    [
+      "GROSSE ILE",
+      42.13,
+      -83.15,
+      18,
+      -10,
+      115,
+      1,
+      0
+    ],
+    [
+      "AMHERSTBURG",
+      42.1,
+      -83.1,
+      22,
+      6,
+      150,
+      1,
+      0
+    ],
+    [
+      "AMBASSADOR BRIDGE",
+      42.311,
+      -83.075,
+      -155,
+      -14,
+      160,
+      2,
+      0
+    ]
+  ],
+  "initial_zoom": 4,
+  "focus_lat": 42.32,
+  "focus_lon": -83.055,
+  "focus_bounds": [
+    -83.195625,
+    42.25600111411357,
+    -82.914375,
+    42.383933858968675
+  ],
+  "projection": "Web Mercator",
+  "raster_size": [
+    1168,
+    720
+  ],
+  "source": "OpenStreetMap contributors; Natural Earth regional lake context",
+  "license": "ODbL 1.0 / Natural Earth public domain",
+  "water_rings": 92,
+  "water_relations": [
+    "5678328",
+    "19763502"
+  ],
+  "incomplete_relations_skipped": [],
+  "sources": {
+    "context.osm": "0b3395cc45b63edb141319acbabfa37f554ed154556e22f846c9331ea0a61de1",
+    "relation-19763502.osm": "e90db28c86d1678d0e3ad9cdbdeb6b73935d33dc98627edbe23255f5b3fe12b3",
+    "relation-5678328.osm": "82b91e7a0f392a76a6beee5c421d4a9883a2790800a88b6f53b1544cd8ed1939",
+    "relation-7730524.osm": "64d6c3e4349bb217a1e895d8145cdf65630020f9fea19833a647b9ee9ccd82cc"
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "path": "screenshots/rf-operations.png",
+    "module": "RF Operations",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "sha256": "b0a7ec7cd7c99e0b0757336ebf0857fbe7b5a3c0c2c372fd056b0627dc2563da",
+    "source_path": "firmware/LSAS/build/reach-aprs-polish/after/rf-controller-actual.png",
+    "data_scope": "native LVGL host fixture; illustrative values/station identities, not live data and not an LCD photograph",
+    "capture_provenance": "Archived native LVGL controller fixture; exact original capture timestamp not established.",
+    "copied_at": "2026-12-16T18:30:56.131178-05:00",
+    "preserved_source_baseline": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+    "current_capture": false
+  },
+  {
+    "path": "screenshots/mission-control.png",
+    "module": "Mission Control",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "sha256": "ebed902d5c9e03a3dea1702cb0198bc0861d039b7060a265dc489a438bf047b8",
+    "source_path": "firmware/LSAS/build/reach-aprs-polish/after/protected/mission-control-actual.png",
+    "data_scope": "native LVGL host fixture; illustrative values/station identities, not live data and not an LCD photograph",
+    "capture_provenance": "Archived native LVGL host fixture; exact original capture timestamp not established.",
+    "copied_at": "2026-12-16T18:30:56.132070-05:00",
+    "preserved_source_baseline": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+    "current_capture": false
+  },
+  {
+    "path": "screenshots/signal-reach.png",
+    "module": "Signal Reach",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "sha256": "7b42c011bbd6e02c7ae5567e9aaeb13ee05fe81939f21df58701c7b704971564",
+    "source_path": "docs/mission-control/screenshots/MC-0001-signal-reach-overview.png",
+    "data_scope": "native LVGL host fixture; illustrative values/station identities, not live data and not an LCD photograph",
+    "capture_provenance": "MC-0001 native LVGL controller fixture; original capture 2026-12-16T11:27:07.556621+00:00.",
+    "copied_at": "2026-12-16T18:30:56.132869-05:00",
+    "preserved_source_baseline": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+    "current_capture": false
+  },
+  {
+    "path": "screenshots/aprs.png",
+    "module": "APRS",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "sha256": "e31a677f7b7bbe92bc6cbb86e5a2bc7a6aa7584cb026f386c0f019c12c26c85e",
+    "source_path": "docs/mission-control/screenshots/MC-0001-aprs-overview.png",
+    "data_scope": "native LVGL host fixture; illustrative values/station identities, not live data and not an LCD photograph",
+    "capture_provenance": "MC-0001 native LVGL host fixture; original capture 2026-12-16T11:27:14.960811+00:00.",
+    "copied_at": "2026-12-16T18:30:56.133687-05:00",
+    "preserved_source_baseline": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+    "current_capture": false
+  },
+  {
+    "path": "screenshots/contact-lookup.png",
+    "module": "Contact Lookup",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "sha256": "2c5e8cf21b573a7170ba543e3f3e207c835ea02b3a75a4b4d945907e2a7870c3",
+    "source_path": "firmware/LSAS/build/reach-aprs-polish/after/protected/contact-reference-actual.png",
+    "data_scope": "native LVGL host fixture; illustrative values/station identities, not live data and not an LCD photograph",
+    "capture_provenance": "Archived native LVGL host fixture; exact original capture timestamp not established.",
+    "copied_at": "2026-12-16T18:30:56.134846-05:00",
+    "preserved_source_baseline": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+    "current_capture": false
+  },
+  {
+    "path": "screenshots/weather.png",
+    "module": "Weather",
+    "dimensions": [
+      1024,
+      600
+    ],
+    "sha256": "2e9a8b5f17094a103d4f462d3b78e09698f4192bda51c6ad58da544f7fdae1dc",
+    "source_path": "firmware/LSAS/build/reach-aprs-polish/after/protected/weather/weather-locked-actual.png",
+    "data_scope": "native LVGL host fixture; illustrative values/station identities, not live data and not an LCD photograph",
+    "capture_provenance": "Archived native LVGL host fixture; exact original capture timestamp not established.",
+    "copied_at": "2026-12-16T18:30:56.136167-05:00",
+    "preserved_source_baseline": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+    "current_capture": false
+  }
+]

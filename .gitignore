@@ -1,0 +1,29 @@
+# Local developer state and generated output.
+.DS_Store
+**/.DS_Store
+.vscode/
+.pio/
+**/.pio/
+/.local/
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+# Credentials and personal records are never repository source.
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.adi
+*.adif
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*coredump*
+# The firmware-level rules explicitly retain synthetic test fixtures.

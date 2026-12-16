@@ -1,0 +1,4670 @@
+{
+  "main/audio_alert.h": {
+    "bytes": 140,
+    "sha256": "4759359723efd05e21fb9ea97550d6eb0d1956193ab36ae42d7944573923ada6"
+  },
+  "main/pota_history_panel.c": {
+    "bytes": 51783,
+    "sha256": "a7d19bbbdf94b814cc4c21a30fabd1a85e25b2f5ca33a6328278b5f9724c378d"
+  },
+  "main/fleet_watch.h": {
+    "bytes": 1489,
+    "sha256": "cba411001ab3527d02952b939053a14f3a369f4e5408113d926c83413779896f"
+  },
+  "main/radio_spots_service.c": {
+    "bytes": 35905,
+    "sha256": "d3b38098b84aa8c036dfbae61c2c40586f81abcaa8453ef28ad32d02d3ab10a9"
+  },
+  "main/mission_editorial_art.c": {
+    "bytes": 41223,
+    "sha256": "5296e3aa80d0bdc53771f87576ed7e4c7ac1676dd323c62cb8deefedecff2ede"
+  },
+  "main/aprs_map_style.c": {
+    "bytes": 10793,
+    "sha256": "668e7bc763498bf00c1ea3f38eec84a28c8d2a109333ac40fad539d9293ecdc4"
+  },
+  "main/app_state.c": {
+    "bytes": 13486,
+    "sha256": "9f04b3be29cf455de537dfff7c6e2fa7c88c31b950d4238ad2e87ca59bf2e138"
+  },
+  "main/aprs_store.c": {
+    "bytes": 10269,
+    "sha256": "d99fbc7257d06c9c02bb60656eb415764243018fe6077db60e5292f967d033c7"
+  },
+  "main/ui_theme.c": {
+    "bytes": 9745,
+    "sha256": "7b04642d3f44f7611b86d7cb92d83fa8619009e47b6551a09879c6855b56375e"
+  },
+  "main/aircraft_track_panel.c": {
+    "bytes": 21370,
+    "sha256": "07b490ccbf0acfd3a5357bda23cbc5ab31673c5ce298b41595261183b8c0a9f7"
+  },
+  "main/sd_storage.c": {
+    "bytes": 8465,
+    "sha256": "3a378d5866fbeb010c8d54166e8e7a5feae8deaf3054d2930a7f428b11f19cd5"
+  },
+  "main/wsjtx_contact_state.h": {
+    "bytes": 382,
+    "sha256": "275dc4cf157c993a9423c5dfe8c654410619c06a88f55a2ae80c40a348fc2a0c"
+  },
+  "main/pota_public_activity.h": {
+    "bytes": 373,
+    "sha256": "0e0410095d0c5a1961483a8909518cf92723bdec03a3d273acc45cf95f753873"
+  },
+  "main/solar_history.h": {
+    "bytes": 1702,
+    "sha256": "e7fab143e8557f606e4e63f225ce8c61751d1185159cefc3410f1933d3229933"
+  },
+  "main/adif_service.c": {
+    "bytes": 7313,
+    "sha256": "9cd5ce2bda425b6def5fb6ce8e41dca395b5a53ed252766d1669ae470b858117"
+  },
+  "main/waterway_assets.c": {
+    "bytes": 3910,
+    "sha256": "a1574cf6522f5034c43fa107341aa1dcd6bb3a86c9ddbd71547842e43110435d"
+  },
+  "main/maritime_direct_model.c": {
+    "bytes": 11218,
+    "sha256": "b633cd79b1ff6c1796379b7d957da3d23453de6865be12ae3b8ec0a460a032c3"
+  },
+  "main/pota_park_metadata.c": {
+    "bytes": 8832,
+    "sha256": "04feb4310e473cf9774460ccab552812ca62f830cee3d8cca29a5ab84c8cb7c7"
+  },
+  "main/pota_srp.h": {
+    "bytes": 1620,
+    "sha256": "a3052292a05c70d492bbfb950c6cc7bf86fc77fa7d4ac920bd1c3a4add2bd221"
+  },
+  "main/park_us_outline.inc": {
+    "bytes": 21766,
+    "sha256": "14bc375a0b167cbfbf916ad27a3dca03c362e305d68cf5102df2d46ab27d5ce1"
+  },
+  "main/mission_editorial.h": {
+    "bytes": 786,
+    "sha256": "1917fee956e628d7b48b54e59ba90ad4e2a9752b7184a39947b28700ed78423d"
+  },
+  "main/qrz_service.c": {
+    "bytes": 33800,
+    "sha256": "68b90cf09449a80444c7465d33920e9b0f7628a655e10adda495aab90986140b"
+  },
+  "main/spotting_parser.c": {
+    "bytes": 5069,
+    "sha256": "a0f9d88e458eb43db8ede13fb71689b018b21133ed3473b17f8f70cef3c73aa7"
+  },
+  "main/feed_service.h": {
+    "bytes": 729,
+    "sha256": "4f658a530c247b0666c5a65819e0bb156be95ee5205e178bf29b372b3ec7e1fe"
+  },
+  "main/aircraft_watch_model.c": {
+    "bytes": 3026,
+    "sha256": "59cfa51ab47d465a40c3625c05c79dda07630ae5c144fef6086ecf20d3c4a00a"
+  },
+  "main/ham_observatory.h": {
+    "bytes": 3551,
+    "sha256": "f6d71bbada8d66542c6cfd8c2db5945ff3734405a48af733671c6b01ec2c8a2d"
+  },
+  "main/aprs_dossier.c": {
+    "bytes": 10578,
+    "sha256": "e3d117158be134c0987c51c5fb1d5d87b2730b5c73437b2670bd2664127a5b4d"
+  },
+  "main/ham_page_style.h": {
+    "bytes": 175,
+    "sha256": "8da1402f38776becfda50178b85fcb4379ec4d9a4fecb224d1edd78a0a491a98"
+  },
+  "main/wsjtx_service.c": {
+    "bytes": 42233,
+    "sha256": "f9159dc373c05bf179d256636c71da235a6c0c5314d73947d6069af09efd7f1d"
+  },
+  "main/ui_navigation.c": {
+    "bytes": 11061,
+    "sha256": "1dccde16416d64c7526434ffeca461e0f5a8b21e7eb22b6b7b053353de74e1f8"
+  },
+  "main/pota_dx.c": {
+    "bytes": 13487,
+    "sha256": "2901ddcb7565898d4b9cd03b64d99f0581d63888fbc47a2cfdd93a37ff152a64"
+  },
+  "main/waterway_maps.c": {
+    "bytes": 3595,
+    "sha256": "b363bcc9691ef30b4698dfedf1933eaabbf0d99741b434c99c3b62f24cc8a640"
+  },
+  "main/splash_image.c": {
+    "bytes": 765,
+    "sha256": "18173885351bc581837ae76abf4af49dfc3b997ae45d19cd019987b8069be28c"
+  },
+  "main/maritime_service.h": {
+    "bytes": 3086,
+    "sha256": "42a2417388ae401b762a3db5012461a791918119957aebccb1f6f35f7518f655"
+  },
+  "main/settings_integration.inc": {
+    "bytes": 38881,
+    "sha256": "169260f224c029c5383cca7516ef3304ba10877a23ca86cbcff8fd6c4d2d6ac5"
+  },
+  "main/settings_shell.h": {
+    "bytes": 2080,
+    "sha256": "29e51640a13e3c6043c1330402d4a8c5f0d630b6d5f0e5f25f44c5310e74d5b8"
+  },
+  "main/logbook_stats.h": {
+    "bytes": 121,
+    "sha256": "7b5e5d92e37ddf6723ad668ff00f3cf464c9f08a45687a0b0fc24396b8094ace"
+  },
+  "main/resource_health.h": {
+    "bytes": 600,
+    "sha256": "9a40d8e870495d11e0fc338d330a98942eca77db66def3eeb4ba777bc95221ed"
+  },
+  "main/satellite_pass_view.c": {
+    "bytes": 2078,
+    "sha256": "31886c2024679c5ab5ce8eb2309b96b74eee1e662cec517a7608118d4544a803"
+  },
+  "main/CMakeLists.txt": {
+    "bytes": 5141,
+    "sha256": "9d167fb2f2272353f1214dd7aee69c63f2a1a9f0d671da154b2ba44eb79d9fe5"
+  },
+  "main/weather_observatory.h": {
+    "bytes": 1863,
+    "sha256": "8698af43d4a1879b8a85d04e5b85c123ae1c5d4a45799ed2f92b669b041b33ea"
+  },
+  "main/pota_qrz_link.h": {
+    "bytes": 771,
+    "sha256": "f18b36f5a4147919a171116a06fb033f649f3d93a716d98d1202c66d93ecff64"
+  },
+  "main/wifi_tx_backpressure.h": {
+    "bytes": 76,
+    "sha256": "325af04378d683a49c8bc9c1dfd3e2051dc2e23c8f8d20ff83e06653c90d59e6"
+  },
+  "main/map_tile_owner.h": {
+    "bytes": 609,
+    "sha256": "373c1b5352a3233514483a92c3fc76125c0f6c5bca222e366350f48ddd34217b"
+  },
+  "main/world_map_asset.c": {
+    "bytes": 959,
+    "sha256": "adce0be1fc6b35e3a477c6d36d723e88f07e74f59698d35580d1574bd385bedd"
+  },
+  "main/aircraft_geography.h": {
+    "bytes": 418,
+    "sha256": "53b19824d844e3b1effdf6c17630fad60cd7437c3133ed868d4f6dda3d1a9796"
+  },
+  "main/reach_viewport.h": {
+    "bytes": 3097,
+    "sha256": "9bb97a62b51fb2fc4763342474ab44988dda9ce254e4d63e9901b8020a89c45e"
+  },
+  "main/signal_observatory.c": {
+    "bytes": 22210,
+    "sha256": "4e19721ab7dee61d0ea87af29fe1098c482bd26ccd2fbe472df2212b3c6dfed2"
+  },
+  "main/ham_alert_panel.c": {
+    "bytes": 20801,
+    "sha256": "2cf146254891ecc687d60aad5f45ea351893b1e307ca453a42e5e7d04a711fb0"
+  },
+  "main/solar_observations.c": {
+    "bytes": 4097,
+    "sha256": "1a99722d01f480c2bb5e2778ad110e88d37707b379efc4dd5de94e50d33a4f9f"
+  },
+  "main/wifi_rx_ownership.h": {
+    "bytes": 494,
+    "sha256": "95e2f6fd708b881b2ccf6188ab4f13e47e02f405f7241cdf845b674a9dc8a3c1"
+  },
+  "main/display_frame_probe.c": {
+    "bytes": 5470,
+    "sha256": "9302e0f43f6c692a7d404bb3f15cea094de1f5c397b56b195902a83a4ddb76c7"
+  },
+  "main/great_lakes_basemap.c": {
+    "bytes": 229571,
+    "sha256": "276c87d24ac5ae87d4572967c1b99b07bbecd23154f8bcf3bac666f458e78c04"
+  },
+  "main/reach_summary.c": {
+    "bytes": 1046,
+    "sha256": "944de8035e3529197bb6e84824a09a18975a0ddff4b30b2ba0e7e9ddfe3b7090"
+  },
+  "main/pota_dx_service.h": {
+    "bytes": 280,
+    "sha256": "ad6f9733f933e0c8a45029f98f845d3fbf17889016eec053de99345f83d55812"
+  },
+  "main/ota_service.h": {
+    "bytes": 577,
+    "sha256": "525c196b88d80a8f318191193367c65e6ae7bf9340cf68f24f0fd23cefecedf0"
+  },
+  "main/app_graphics.c": {
+    "bytes": 1722,
+    "sha256": "37437f6b9c05fdcb149430c501ac7d413ac3c2802b7b3246fb0e29dfd3d586e2"
+  },
+  "main/solar_detail.h": {
+    "bytes": 391,
+    "sha256": "9c43d1a5823848633cc24e6d6a40c52712db11eb29a5d39b1ed9b8bbde2b1bfb"
+  },
+  "main/stability_diagnostics.c": {
+    "bytes": 16199,
+    "sha256": "d3b4a2da854039602b42003306e380dd7e4c6fba2748ba4007d4fe16bf48e20d"
+  },
+  "main/sd_asset_io.h": {
+    "bytes": 1772,
+    "sha256": "b375afca27bb1cd59ef941a94ec085fa4d4e9a8cedf210199a20191a040bc051"
+  },
+  "main/ham_alerts.h": {
+    "bytes": 2513,
+    "sha256": "a72784c88a9b4435c016f69e236dc297f7f732f943d38eee2cc06e3616f90924"
+  },
+  "main/aircraft_view_model.h": {
+    "bytes": 581,
+    "sha256": "9190c572c74469a8038abbc27a6e4ff9eb97af72e4fedb9e096a44198dd294d7"
+  },
+  "main/reach_dot_draw.h": {
+    "bytes": 1491,
+    "sha256": "17ea5b9d7f91678032acf1e5a09fc5930b31fa0c83825ad71c80d5ca2769cbc3"
+  },
+  "main/great_lakes_overview.c": {
+    "bytes": 233870,
+    "sha256": "867752d51422d7e079b65e0b1f79db950c0b770bd7f289172b29db7cdb698082"
+  },
+  "main/solar_service.c": {
+    "bytes": 10962,
+    "sha256": "72ef36c9f3d574a0a819a4255e5180c67edf27937e94cca06309b78ff6d0810b"
+  },
+  "main/aprs_cache.h": {
+    "bytes": 1157,
+    "sha256": "04e04945ddd9bf80940470f76c0353504394bf98bdc01fed5bceff3ac80f875a"
+  },
+  "main/aircraft_art.c": {
+    "bytes": 10116,
+    "sha256": "275969ef3a8fcee488ddaf32c6c07d7965d9516bf7374a11cfa9170613a94290"
+  },
+  "main/ham_overview.c": {
+    "bytes": 2096,
+    "sha256": "502e25f0bf01363e6679ddc1d0e93a45e693e1757074c8ff1fb774d1db0fb2b0"
+  },
+  "main/maritime_profile.h": {
+    "bytes": 276,
+    "sha256": "aa5087abadc40dd25afd6aa3ed372bc32bbc8f819239890709216d87f340c7cf"
+  },
+  "main/cargo_profile_art.c": {
+    "bytes": 187312,
+    "sha256": "e51582af474c2ccdaddf04980689570dc8079819b72bcd3ef89c3b6051d4f4ab"
+  },
+  "main/editorial_widgets.c": {
+    "bytes": 10492,
+    "sha256": "a00290ef61f1f4ec3e6e7becf74515f3948ced35287e3758275f51f7d9e84734"
+  },
+  "main/aprs_dashboard.h": {
+    "bytes": 960,
+    "sha256": "43edcb4988f99dad242c8e278064a8c6d0c61fafda166239bf693f15c58717c6"
+  },
+  "main/weather_service.c": {
+    "bytes": 30381,
+    "sha256": "ba175765d234d2fb3e6c78a676171412c72750d581ebe3d4d3799dbc829f106f"
+  },
+  "main/satellite_panel.h": {
+    "bytes": 1291,
+    "sha256": "c1dd819164a113111c3a8c25e27b5ec186454b60ac3324e341e85b05915cddfb"
+  },
+  "main/satellite_radio.h": {
+    "bytes": 352,
+    "sha256": "e3108d327d4b5128c9fe329b206975e186a70d16c29de3153cac75890d065a41"
+  },
+  "main/maritime_viewport.h": {
+    "bytes": 917,
+    "sha256": "06041c045c79621acd786ceac37296d2aa90711b9874d63dd823020fc484de08"
+  },
+  "main/ham_opportunities.c": {
+    "bytes": 2945,
+    "sha256": "cf5bf003a61975ccb5463dd324dcfcc63a408abbf5f5ff0fe8cb7cac218c030a"
+  },
+  "main/radio_spots_xml.h": {
+    "bytes": 286,
+    "sha256": "218da714ddc776f75192ff20dd09b89dd292075a5592282bc1f05fdb3e4a71de"
+  },
+  "main/spotting_country.h": {
+    "bytes": 376,
+    "sha256": "612bffcf65b362cbc5b45a382df0d72b1c4b1566c4e5ed1949833e26a78ee00c"
+  },
+  "main/pota_dx_panel.h": {
+    "bytes": 332,
+    "sha256": "7d2adffb97ca0f40ff1387d1a88d8f597253ce9f4fa4e2fddcacf3dadef645b0"
+  },
+  "main/aircraft_history_store.h": {
+    "bytes": 1913,
+    "sha256": "ff604001335dccb8d4d4c27d30ca895045a7637614058e6b295f78cf527a542e"
+  },
+  "main/sharp_map_pack.c": {
+    "bytes": 15327,
+    "sha256": "51fd85118f9d6474ab6fabcb65dba2588823cd360bdedd3bcafb8e760e17f264"
+  },
+  "main/observatory_dossiers.h": {
+    "bytes": 1024,
+    "sha256": "b869177592b87d7c937720b39df582a8416d492c6bf73be561e4dcc5f1afb5ad"
+  },
+  "main/contact_history_index.c": {
+    "bytes": 3697,
+    "sha256": "5d14137cd2a63701fd4f1ae5932ad1bf5f09bd5d4e175f8265dc7703b3da2898"
+  },
+  "main/aprs_parser.h": {
+    "bytes": 277,
+    "sha256": "8b69486c3f7cf5ba120597d0933aa7f29d966e5a3ca2086aede4ccc737a61f8e"
+  },
+  "main/ham_alert_service.c": {
+    "bytes": 19668,
+    "sha256": "7f0315a06bc1baf87714db0db139a77e95551a08b87a12d7e02b9e1fbfbc34ab"
+  },
+  "main/idf_component.yml": {
+    "bytes": 254,
+    "sha256": "a5b5d9b63384a1fe69713efba9d69ed7b6fc8ae4707c1e398ef5102b272bd114"
+  },
+  "main/park_us_map.h": {
+    "bytes": 265,
+    "sha256": "e1580b90511a69044fdbc0ac316b2ce7f6130e832988def8b5f4791016fcba56"
+  },
+  "main/aircraft_year_store.h": {
+    "bytes": 788,
+    "sha256": "27b4815da1540d8bceb1a36d84f5d0468d9fe111a4a1cf498b889a55fe9b8312"
+  },
+  "main/rf_editorial_art.c": {
+    "bytes": 43947,
+    "sha256": "e05ebe423cc63d6edcd3d2ca47831733395bee95ed1eaaf1869fa2150d254d70"
+  },
+  "main/network_gate.c": {
+    "bytes": 2479,
+    "sha256": "79ecf38aca67a29a6341f27ac04a825cc500283aeac00a5ee7c5483663717ee4"
+  },
+  "main/aircraft_history.c": {
+    "bytes": 13365,
+    "sha256": "15b04784e1df52fea5f1951d550c2461dcf12a42797956bcb5a55c939ae51254"
+  },
+  "main/spotting_model.h": {
+    "bytes": 4114,
+    "sha256": "3ed4a6f60b02650cfba8c66aafc3d346ce7e9b392dabc4d7364db1b5010ee84c"
+  },
+  "main/waterway_detail.c": {
+    "bytes": 22888,
+    "sha256": "f149154994516a91a13d9791cc639d2e6735c6d70010be7e6d06a9b954220347"
+  },
+  "main/weather_locked_art.h": {
+    "bytes": 893,
+    "sha256": "8eeff2c4cad7babf4438e507d9f4b6efa22c527d0910d06b591793f6644a7617"
+  },
+  "main/ui_icons.c": {
+    "bytes": 9332,
+    "sha256": "122819af69487eac15bb967b012de003b1c632214bbb5c14da22575970633a1f"
+  },
+  "main/editorial_widget_fonts.c": {
+    "bytes": 354194,
+    "sha256": "abf61c3874613f1e950617b4db15fc28531873a595f66fc6c5efd798cf09f4bc"
+  },
+  "main/waterway_geography.h": {
+    "bytes": 254,
+    "sha256": "310a9d621721db6c2e9737fc70601c042da5ffc64db8aed611194d3948d1baa8"
+  },
+  "main/vessel_detail_service.c": {
+    "bytes": 10532,
+    "sha256": "c96e10f7daea2b8888574d9f6d5e71fe7e3aec02f8a6bab8fcbe000613e2e0ef"
+  },
+  "main/camera_service.h": {
+    "bytes": 489,
+    "sha256": "fbb28fbd83a455be4684f1b52c75a4e0db930db7f62b232370d53b84b3f4103c"
+  },
+  "main/radio_band_activity.c": {
+    "bytes": 1742,
+    "sha256": "fc932ae1278fc56b89436b75efbbcb94314e93c2008d606e594b3ada59c480e1"
+  },
+  "main/aprs_types.h": {
+    "bytes": 2851,
+    "sha256": "9423ec493d9400c32fb3c4967225f0e1b1df245e89bf40690a01b3b5cedaf2f9"
+  },
+  "main/display_cache_safe.lf": {
+    "bytes": 603,
+    "sha256": "951c2ccf5216bd91b7174c2a93493475b8a6ab6a82d0c43dfd3d6d117eac912b"
+  },
+  "main/pota_history.c": {
+    "bytes": 51437,
+    "sha256": "04355814a8467081723abe5ef0673ab403a26fd05a1c54ed157127ea50ebb6ec"
+  },
+  "main/ui_stall_watch.h": {
+    "bytes": 925,
+    "sha256": "117acf86b9cf9a3180b7b035c0011b0123e417d263d24f8146c10ec5b2e51bda"
+  },
+  "main/spotting_integration.inc": {
+    "bytes": 1786,
+    "sha256": "30db9ea4412f8334dce81ce993914e3c7d6fc802c774dbd6d08e0a5e1ea6b6ec"
+  },
+  "main/sports_data.c": {
+    "bytes": 3622,
+    "sha256": "cc49a78a75dc78a58ccc8a9c712af08af6fdac037318c457d1bf0102c3bce45f"
+  },
+  "main/maritime_live.h": {
+    "bytes": 420,
+    "sha256": "3d4aee778b8b6a0ea940c49d1281c2447bd238872f044fde0e972c182d397c0c"
+  },
+  "main/mission_editorial_fonts.c": {
+    "bytes": 568046,
+    "sha256": "1066c30d6a7c01db708267b45d532ac4a61e84a8580a2b45ce306c082208ee84"
+  },
+  "main/solar_history_service.c": {
+    "bytes": 11592,
+    "sha256": "bc2733121f68f411ad3c1694251bb2c04a6433dd0b7c2d388915a46d5487a335"
+  },
+  "main/logbook_storage.c": {
+    "bytes": 12181,
+    "sha256": "369a2491eaadfdae80e98b466a41a2772535b8e60552c83b991f4e49351df707"
+  },
+  "main/aircraft_panel.h": {
+    "bytes": 1476,
+    "sha256": "910e8ebd09bece302061388992303fe20107229570956ab1321baef452d6d2c2"
+  },
+  "main/json_memory.c": {
+    "bytes": 577,
+    "sha256": "3eb99fa45b947002ce2c39fe4f9713af56c3defb925bb6918f9abd4f9c1043a4"
+  },
+  "main/pota_account.h": {
+    "bytes": 1247,
+    "sha256": "fcfc28b1d19c8164218a5a0aa553e65e9e38ee0427a60e8286dddc74a5a920a6"
+  },
+  "main/logbook_service.h": {
+    "bytes": 1991,
+    "sha256": "891beb2a6ba4f23ce6ed4e67d169c74aa7db9d58e318db13b1864c425414c195"
+  },
+  "main/soo_map_art.c": {
+    "bytes": 468848,
+    "sha256": "faf56962e54d86ab22e850f541b56df61ffcf789ea0aa9aae86f179e244cb357"
+  },
+  "main/weather_locked_fonts.h": {
+    "bytes": 607,
+    "sha256": "fb39381ac12ad5dda23c9897bd0204b3e952765d91cb687b02a9c98aa5dd860f"
+  },
+  "main/spotting_footer.c": {
+    "bytes": 6779,
+    "sha256": "7d86950849931ddda152424ab55888ab9206214ce584332176335b86cef2efb5"
+  },
+  "main/logbook_query.c": {
+    "bytes": 4898,
+    "sha256": "163067b17fe297bdae4bf501214097a7baa8333c1a203d03ed4144d9b59fbe6f"
+  },
+  "main/aircraft_service.h": {
+    "bytes": 4021,
+    "sha256": "03ac4d11df1aa51012e9765c30cd2f93b97d142d16ee53a802dedf522721c2cd"
+  },
+  "main/instrument_style.h": {
+    "bytes": 469,
+    "sha256": "84902a12b0d4b24e117164296ffdca5d404d2182a52536d978fccf3d26b015a3"
+  },
+  "main/pota_catalogue.c": {
+    "bytes": 9660,
+    "sha256": "5d1eeb6c10f4b4c52217787fe809f45c3d543ddf36faf439e5a52ee7e2bb16e6"
+  },
+  "main/spotting_service.c": {
+    "bytes": 45598,
+    "sha256": "7e75de005ba521deed2af294af55929152c4e15c23dae0a9460d8cccfa9a4b8e"
+  },
+  "main/weather_icons.h": {
+    "bytes": 466,
+    "sha256": "89cb679ef503a764af32182137d382960e1d5b491c15be1a2e91359914f8a36a"
+  },
+  "main/sharp_map.h": {
+    "bytes": 2118,
+    "sha256": "ab0ce7c8357a0a3348b8c95db0a6d565d9aa750d1d3ac8554b12720e4e168afb"
+  },
+  "main/spotting_codec.h": {
+    "bytes": 641,
+    "sha256": "6d7285149430a318dfb4563c0211f27ce9bd83ae25471bc9fe17449170c99e94"
+  },
+  "main/logbook_types.c": {
+    "bytes": 5579,
+    "sha256": "2ee557fcf204db89b76ba91625f1f98b57d09e07af88c3e3a1839c5bdc53f469"
+  },
+  "main/system_health.c": {
+    "bytes": 13059,
+    "sha256": "b48594d891723c405287c40ebe0a2353f043ddc2cca0710da4c5dff8839fee2c"
+  },
+  "main/weather_locked_style.h": {
+    "bytes": 516,
+    "sha256": "2e68a51678a67a243d29b87e1e317db7616455ae31041beadad303c84c9c3545"
+  },
+  "main/rf_editorial.h": {
+    "bytes": 742,
+    "sha256": "d57225f0794f550073bcc7fa0a40099e2ceb5494c958922976e4fded88d3c224"
+  },
+  "main/pota_service.h": {
+    "bytes": 4251,
+    "sha256": "d15ed3ec72d7699b62c9e2d5d0b71002660b38cd51eb038b8bfd3580b4446a19"
+  },
+  "main/maritime_overview_art.c": {
+    "bytes": 10972,
+    "sha256": "d526da65f2fdca9e55b065b436d3c9805e33d59abe9d44c301e7d8f5d9ed88d6"
+  },
+  "main/vessel_search_service.c": {
+    "bytes": 5521,
+    "sha256": "62d432f340fcafe17eb7a8446c7e2fa7e179e0584ba7f78869785b7a958b671e"
+  },
+  "main/navigation_fonts.h": {
+    "bytes": 319,
+    "sha256": "5530d7ae8c5f6d5cb83414135dc5929504653e6cbc08713c4c8714e196f661c4"
+  },
+  "main/aprs_overview.c": {
+    "bytes": 701,
+    "sha256": "e0f9af5af761cb3e457ffc1e8661d2d02da80451ed6e997e16dfdc5adbdf578a"
+  },
+  "main/ui_palette.h": {
+    "bytes": 546,
+    "sha256": "61524bff6ccc49dc4950b0312a2f581154ecfd6135b16283b67425eeb08261df"
+  },
+  "main/world_map_asset.inc": {
+    "bytes": 490639,
+    "sha256": "6311a23787adb9bdc2785d74a1301030350ac3073de9ea4cdbfdc3427e2b9487"
+  },
+  "main/feed_timing.h": {
+    "bytes": 512,
+    "sha256": "3b98178ec7b40c0de325ef876bd32c91e0196752e12a149271f166fc2a1455fe"
+  },
+  "main/pota_map_projection.c": {
+    "bytes": 2503,
+    "sha256": "1cda3c8facc678d2740c753a07242855bac8558a6944de20307fb4618de2de21"
+  },
+  "main/vessel_art.h": {
+    "bytes": 467,
+    "sha256": "71217ecbc8452c4dbb69243772d06bd2952ce9595829b4693c8ea6958a620d9c"
+  },
+  "main/air_space_style.h": {
+    "bytes": 3397,
+    "sha256": "e505112557da0bc259cb2d7ee5ed0b5b13dd25a0e1d1c02c2e796e696238d8cb"
+  },
+  "main/spotting_memory.h": {
+    "bytes": 509,
+    "sha256": "1d68e80753c3cd0c034c074ffea965f95c1e6d0c6d2288bf31151db0a265a5f3"
+  },
+  "main/pota_history_service.c": {
+    "bytes": 7930,
+    "sha256": "4336aed8cf400562a38a11e17e30ad597ede660f7a3cfee06f36161b7b8a48bd"
+  },
+  "main/maritime_map.c": {
+    "bytes": 746,
+    "sha256": "f46331cc69be6babf06e7175503198528c07876fd4c53a3a5711cf4158a0d4a6"
+  },
+  "main/recovery_art.h": {
+    "bytes": 321,
+    "sha256": "8b603a1e5ee693fc9e10d3fe445dc88928a37a75126091d424e61f49dad6a9e4"
+  },
+  "main/aprs_service.h": {
+    "bytes": 1226,
+    "sha256": "483107ae4bfb89732b30d31980c9b9e67a9e4ee699b432d6b74b81de9bdbfca4"
+  },
+  "main/satellite_colors.h": {
+    "bytes": 431,
+    "sha256": "81de642e60d0a1ec6158c9f9e4fafa616a8d444cab31909a6d4ef706ac54097a"
+  },
+  "main/mission_home.h": {
+    "bytes": 509,
+    "sha256": "917925aa9b403816867ffdd89674abdb364ed0772679bacb7a1d3e10ac657bc9"
+  },
+  "main/my_pota_art.inc": {
+    "bytes": 61736,
+    "sha256": "45a1b18e9e3b541718c08617e566b7f327920432c59a510a89e50dfe73562085"
+  },
+  "main/ham_contact.c": {
+    "bytes": 3379,
+    "sha256": "69543021bbebaf251cf6c764580fb667a061e254d4048d78cea1c9759e061206"
+  },
+  "main/spotting_panel.h": {
+    "bytes": 520,
+    "sha256": "f79412771b43af34f9b7d3ee3f73984793a31ef91b80b37c37b655c1d062426d"
+  },
+  "main/aircraft_art_bounds.inc": {
+    "bytes": 1281,
+    "sha256": "333457a09425042eb4272a832230bf8e4d7b21c7d070fc5317904f34260ec6c8"
+  },
+  "main/ham_page_style.c": {
+    "bytes": 4862,
+    "sha256": "482138cf34681b2f641165033f7dedf0b62cfdeae397bdf7cc5db10697b0bb16"
+  },
+  "main/aprs_dossier.h": {
+    "bytes": 443,
+    "sha256": "812fa9856295260b0ce92eea63980f13a32e805a05eeb019d28d5dc90f50445f"
+  },
+  "main/ham_observatory.c": {
+    "bytes": 37948,
+    "sha256": "e5297abca0377d91f3e8307e4336c57224353cfedf10e2f8b1042aaef2e2b7cd"
+  },
+  "main/typography_profile.json": {
+    "bytes": 228,
+    "sha256": "1c97da823dd883ec9159f5e0fcdfbcce24849a41f48ce0bb1cfbcfb4ff0a1796"
+  },
+  "main/aircraft_watch_model.h": {
+    "bytes": 1128,
+    "sha256": "01035f1e6c1980d943a7689c4cfc1f7869d2a9f855adaed3d4eac665f381aa81"
+  },
+  "main/splash_image.h": {
+    "bytes": 91,
+    "sha256": "cfda88824c7e39a3a0d676cee11240c71b631db916cd3a0cf1d086723f681e76"
+  },
+  "main/waterway_maps.h": {
+    "bytes": 750,
+    "sha256": "81145301a2a67d031415b3e039fad9f835c290fb98635e2af7913637689af8ea"
+  },
+  "main/pota_dx.h": {
+    "bytes": 1815,
+    "sha256": "f45a106e2e827d93b82431e40b46e264e8112aa88f4d43f88ad487bdc868cd30"
+  },
+  "main/ui_navigation.h": {
+    "bytes": 721,
+    "sha256": "0651e79350b81f749c881232ec5416df85431ca156c9936bca5ed851c5e12f96"
+  },
+  "main/wsjtx_service.h": {
+    "bytes": 2285,
+    "sha256": "e0e67ff51fc7e6fb1976c90771834104e0b30f8706319047ea92e865ca5b16a0"
+  },
+  "main/startup_splash_policy.h": {
+    "bytes": 692,
+    "sha256": "69f7bb04811544177ea5852506c178792507e2c7032e364335f7bee9e22949a7"
+  },
+  "main/mission_editorial.c": {
+    "bytes": 16746,
+    "sha256": "5327f4cb1b5ccf7b1285bd891637d799c5ab9bfd1f08b4648060b27d07e0bf64"
+  },
+  "main/snapshot_policy.h": {
+    "bytes": 673,
+    "sha256": "b5c3762ee6a3114e37883b46b513007ede0b69cde6902bfa703c7377b790c5ed"
+  },
+  "main/pota_srp.c": {
+    "bytes": 16868,
+    "sha256": "96ef840f73fccdd641ef4a692f6194d9be58613555c6767fb096a84cb42da922"
+  },
+  "main/pota_park_metadata.h": {
+    "bytes": 575,
+    "sha256": "7a6293966463b19e5ddcb0f30b910d175572dce40ab99c1726a54b9a2dbc5523"
+  },
+  "main/system_health_collect.c": {
+    "bytes": 12263,
+    "sha256": "fa7e76167538b15e789fb609e9cae8e0b47d204c1810c6e64f59015289f4547a"
+  },
+  "main/maritime_direct_model.h": {
+    "bytes": 1048,
+    "sha256": "3bc1ad19791870cce939e7aaba4f8e6b99ea8f9c63fe80c035209c664b9d58df"
+  },
+  "main/feed_service.c": {
+    "bytes": 10113,
+    "sha256": "0585fde861f99056603144e7ae0b9aaf230ada915e4ca32b61dbd12febe8bb3b"
+  },
+  "main/spotting_parser.h": {
+    "bytes": 565,
+    "sha256": "ca3b8acf002e2e6f711e1f1a84e36036e30342b060f2c923e7fc0f05f7fa44f3"
+  },
+  "main/qrz_service.h": {
+    "bytes": 1234,
+    "sha256": "a9c2ee29bb761f62498ace5363789eb11501fcc352d006649a2ecf41c534dd0d"
+  },
+  "main/solar_history.c": {
+    "bytes": 5030,
+    "sha256": "f8217785ae515d530572e674f1b1af0c00e83be54a7ed81ebda503a5b82b041c"
+  },
+  "main/sd_storage.h": {
+    "bytes": 1158,
+    "sha256": "aac8fc8eaf48c49c0fc58903a07dd923b6bd804b3446511b53696eead0b04d23"
+  },
+  "main/wsjtx_contact_state.c": {
+    "bytes": 2066,
+    "sha256": "4b19cfa68346edfad12a85ca99fa0cdc52662f6035050fe482545f78697760cb"
+  },
+  "main/pota_public_activity.c": {
+    "bytes": 20163,
+    "sha256": "7883e3bee46be8b783c82910ada9270780cea6eec12b5b67ab4e31e11e44bfe4"
+  },
+  "main/waterway_map_art.c": {
+    "bytes": 1687736,
+    "sha256": "00fc2247a5bdd0256f92aca91268b71c5d3f75ea0bb788762ebd53fd26832dfd"
+  },
+  "main/aprs_store.h": {
+    "bytes": 985,
+    "sha256": "fdfd84b5d81ec70ae91245d135267f9bd59829ac0d72bf6e5ff35ad2972e7a2a"
+  },
+  "main/ui_theme.h": {
+    "bytes": 2506,
+    "sha256": "1e4e47fb6b4af6ba7b22c8ef4c4ef41e6d527983bf8a61654b92c15f013b3a03"
+  },
+  "main/aircraft_track_panel.h": {
+    "bytes": 919,
+    "sha256": "28b29263abd009b2e18416c8815864782688de2407feac52b75d707a3ecbf84f"
+  },
+  "main/waterway_assets.h": {
+    "bytes": 564,
+    "sha256": "4cf937a5ac5e2a784979aec2e570201f7ea603bc2301b36791bd0534167688d0"
+  },
+  "main/aircraft_history_model.c": {
+    "bytes": 2128,
+    "sha256": "bc90685cbca2982c746921e3fb8d5c2fbce084fefcfd4bc5f60ce8f19272e3fc"
+  },
+  "main/adif_service.h": {
+    "bytes": 357,
+    "sha256": "0faae7a4fc866c63535b94761a61d3e8c72291b262cc0437c5bda965a18dd724"
+  },
+  "main/mission_editorial_art.h": {
+    "bytes": 528,
+    "sha256": "d7c5fe7bd60ef1106b779e22358ceedd4390d72de138cc901b9f7b99bf875fb1"
+  },
+  "main/radio_spots_service.h": {
+    "bytes": 4221,
+    "sha256": "4e145b97dbf957143978fa6bd6d172177fd9e5d1e25eb70f25e1732fa21d0d8c"
+  },
+  "main/fleet_watch.c": {
+    "bytes": 18416,
+    "sha256": "5db87625da49d27b72c67395777a20dbef9b53db05a54e751ee1c67a8748fc5f"
+  },
+  "main/main.c": {
+    "bytes": 496782,
+    "sha256": "5153d2f18e459645968d12392f572ec356dd689c0130deab4a5f5f90d9317be2"
+  },
+  "main/aircraft_geography_data.inc": {
+    "bytes": 525172,
+    "sha256": "7771fe2d108d276ae76570ca8adc6f7c2faa24b92952b2d5ec5dc35f5012636b"
+  },
+  "main/pota_history_panel.h": {
+    "bytes": 420,
+    "sha256": "6882266bfc0c4d0f05918a499d11b9bfc1b6cccb5bd42c5cb436189401419313"
+  },
+  "main/audio_alert.c": {
+    "bytes": 3365,
+    "sha256": "1679e2881cf094a59cf802fe990028a580f0996e62b2a6d290ddb9b0a3095abd"
+  },
+  "main/mission_home_fonts.c": {
+    "bytes": 748329,
+    "sha256": "2546bc423751cc9256353fee96f49741e7dd077cc2ae1e27182e2a6e5acaf1b3"
+  },
+  "main/app_state.h": {
+    "bytes": 1173,
+    "sha256": "ae15adec241d7fa8dcfa8b4033bc92fb71bf12e62d8b3c6557b2a74cc5e92ce5"
+  },
+  "main/aprs_map_style.h": {
+    "bytes": 548,
+    "sha256": "16df309c0aeaa3d117e56bed644da9d2fd0ea8b6b9d6caf96bf5c8ac8386b0c5"
+  },
+  "main/adif_time.h": {
+    "bytes": 803,
+    "sha256": "2a0eef91ff0ba32f55401a778f9bb6e9de0b291e558b55dcfce4c0b69b79b473"
+  },
+  "main/refresh_schedule.h": {
+    "bytes": 782,
+    "sha256": "fdc9f034baf07e3d6c42d8977c42771dc724813f6e2fecf91fa2a8d993795af9"
+  },
+  "main/aprs_view_state.h": {
+    "bytes": 1142,
+    "sha256": "20c393e5c4948adb6c87e3801e80e75d7e90b195f8a1529612cb67caeafcdd6c"
+  },
+  "main/solar_service.h": {
+    "bytes": 954,
+    "sha256": "42bd3e1efde32a9bcccca59ddeda28d237396f114d21b83d0668c6f7a9658cbc"
+  },
+  "main/satellite_service.cpp": {
+    "bytes": 13521,
+    "sha256": "fd6fdad3eaa726a50ac7a91994e36364bb52dd926e2343e0ededb5f3a428b8fe"
+  },
+  "main/maritime_profile.c": {
+    "bytes": 5792,
+    "sha256": "4ced6690c169c8a6069cbdd619a3139a6f9db52a2bbeb38ea0a051fff278cead"
+  },
+  "main/ham_overview.h": {
+    "bytes": 1471,
+    "sha256": "8d5c57b166052289e3745f87690bc0b3cf47aa07ae7bae492a50330d14c98912"
+  },
+  "main/editorial_widget_fonts.json": {
+    "bytes": 2265,
+    "sha256": "9047091dc2430ab06427c94e8b859bb39cc6e255418d327ffa482fac70a60436"
+  },
+  "main/aircraft_art.h": {
+    "bytes": 1259,
+    "sha256": "bd8e1f0d974c24d295088275050e38ededb6298f31962d3c7dfea2a78ed2ecf9"
+  },
+  "main/aprs_cache.c": {
+    "bytes": 3716,
+    "sha256": "07ee1bed143a90f8d5fc698fb948da80f7efd4ecee981a0200611325d87d9fdf"
+  },
+  "main/solar_detail.c": {
+    "bytes": 22772,
+    "sha256": "2e1d98e8c1a3573aa5875b7d2ea7ae7e22d37b4da9eaed52dcb0fc72312f83f4"
+  },
+  "main/app_graphics.h": {
+    "bytes": 539,
+    "sha256": "472f4b182a0008b79fa8f53e4e85fc14bdf49c9ef865727543b3f956192a21dd"
+  },
+  "main/mission_home_fonts.json": {
+    "bytes": 1834,
+    "sha256": "b82bbe9d913c33df9747befc299c9c50928d732dd2dbfb0cb46e367df0ac32b6"
+  },
+  "main/ota_service.c": {
+    "bytes": 2318,
+    "sha256": "87e4fdb0979fce044d41d947fc9b2015bbb987e5034e2f75c23bea00e13666c4"
+  },
+  "main/reach_summary.h": {
+    "bytes": 215,
+    "sha256": "a38cf30e457880e24dfc76872e5a7149fdef68bdb6cca6e6f389fa2154a2f5a8"
+  },
+  "main/pota_dx_service.c": {
+    "bytes": 16458,
+    "sha256": "2f2848ad6367c197f7c3bf43219dc62af3160b2bc6f11b21017f23887646a39d"
+  },
+  "main/aircraft_view_model.c": {
+    "bytes": 1447,
+    "sha256": "b021fb2759d80a3dc1711e2d0186b8e418ebebf2ef144c5a3f75d2664844837f"
+  },
+  "main/ham_alerts.c": {
+    "bytes": 12555,
+    "sha256": "ed287c2bfed682b857e8696337f5a651b62f3b5980a7bb486559c9741127f7b6"
+  },
+  "main/aprs_count_font.c": {
+    "bytes": 15732,
+    "sha256": "43646de1982406eed90740295e9ea883f1d6f367474b31f3bab9015ccee05370"
+  },
+  "main/stability_diagnostics.h": {
+    "bytes": 906,
+    "sha256": "71081ba53456bf2a075c2867c68861346b0a968e6ccf71c7af9f049f2f15be07"
+  },
+  "main/aircraft_geography.c": {
+    "bytes": 1552,
+    "sha256": "212a360491d1161164caf4a91875f1d095154aa0e2f98183051dc63549a1de92"
+  },
+  "main/aprs_map_palette.h": {
+    "bytes": 1228,
+    "sha256": "5eccdeae2c24e24a19f3b0b04e439fbde14ca7be4ce1759919e8b54b228d4a7b"
+  },
+  "main/world_map_asset.h": {
+    "bytes": 136,
+    "sha256": "07875ac0e9940344adcac1355ea0da1f818c2f41eb1c261c35441d31e44b648e"
+  },
+  "main/map_tile_owner.c": {
+    "bytes": 1163,
+    "sha256": "6a09556c2b861fbbf7aa486cf8773886979100fbd4463c3df5f0ee6f8ef0e35d"
+  },
+  "main/wifi_tx_backpressure.c": {
+    "bytes": 2752,
+    "sha256": "47ef94af2604800539c09d0ca879e641e00bf9900e0c599ce583e823b32547ed"
+  },
+  "main/wifi_rx_ownership.c": {
+    "bytes": 1505,
+    "sha256": "c4c24df69eee5218127daf870c175f5cc272ad936161dfc420e48d26df2a850e"
+  },
+  "main/display_frame_probe.h": {
+    "bytes": 520,
+    "sha256": "07e1fe3171ba0d9d3128aa4676079ddf76d08022c1549aff8abd9fc768f01b00"
+  },
+  "main/ham_alert_panel.h": {
+    "bytes": 321,
+    "sha256": "a86ae3b6a8a3b854176cacb182b923e4c60f7bf65008f7a7834f9c09f7dcec1a"
+  },
+  "main/solar_observations.h": {
+    "bytes": 410,
+    "sha256": "3e9857e97da9b4ac05d9e1bc49fe07b70e620770d73eb16c5d759af915f9929c"
+  },
+  "main/signal_observatory.h": {
+    "bytes": 2246,
+    "sha256": "b9b2d94882b1d9d331d47d6e7d2faec7d89a53ce7e681408443a2ea2dfb89b0e"
+  },
+  "main/settings_shell.c": {
+    "bytes": 12789,
+    "sha256": "ae0b91a0a4f55a99e71f6ed0c298e219252d5bd3d8b188c6dcc44a3b8a76e815"
+  },
+  "main/maritime_service.c": {
+    "bytes": 33416,
+    "sha256": "9c9a692c23d6e8651329497228421f0eaf59e52a466d46499913a887279577ca"
+  },
+  "main/ui_delay_history.h": {
+    "bytes": 1131,
+    "sha256": "a50b23f6329a44d0bfc449057556cfbb46de0ebc07c14f6382b331872f38f378"
+  },
+  "main/pota_qrz_link.c": {
+    "bytes": 7418,
+    "sha256": "be45339c7d77014912cbaad255c9e0d95c50be97b10ca85049c2181253e5cf61"
+  },
+  "main/weather_observatory.c": {
+    "bytes": 29066,
+    "sha256": "9a013c60a4f60594a20f4d13617da0bba944405a4f12f680c2926b71dc245a64"
+  },
+  "main/satellite_pass_view.h": {
+    "bytes": 759,
+    "sha256": "eec6c5fa5d50bf9004333b2bf288907e03f5e937f60b647ade8430aebbae153a"
+  },
+  "main/logbook_stats.c": {
+    "bytes": 6312,
+    "sha256": "88f5b4184c55a120c73871a314f84d45296e1d84db35b96fb84f19127f596487"
+  },
+  "main/radio_band_activity.h": {
+    "bytes": 468,
+    "sha256": "dc765677677b30737019097145e59ca7c828ac1a407506ea0276461526898887"
+  },
+  "main/vessel_detail_service.h": {
+    "bytes": 1474,
+    "sha256": "93250bd311ab04320f5e4cdfea40c872e095ff4b9310b97f402c17c8f250a3c0"
+  },
+  "main/camera_service.c": {
+    "bytes": 3848,
+    "sha256": "e3ed981f4e5af8fe84e9bb0d17a7661a79ae6a8f5dda41083aa17dbe1485b5ac"
+  },
+  "main/waterway_geography.c": {
+    "bytes": 8153,
+    "sha256": "7302da0f4fc6ac42ea975178cc0f7b0b056edc57d9aa00b08eec3c91f57daa80"
+  },
+  "main/profile_family_art.c": {
+    "bytes": 149064,
+    "sha256": "8cb85c5c1af27e190c78f05724dc82f0233903a823bee220cc2ea305222526a1"
+  },
+  "main/editorial_widget_fonts.h": {
+    "bytes": 240,
+    "sha256": "917f484a730e4ef68432580e41e591c0df408aa1c78d3fa8357536b5b7b97442"
+  },
+  "main/pota_history.h": {
+    "bytes": 4284,
+    "sha256": "a101d7e6462118ae4c429dae9804ca4790d7e58c64f92a38db58a53bc823501b"
+  },
+  "main/aircraft_year_store.c": {
+    "bytes": 7804,
+    "sha256": "c88ea2638925f2b4ae0c926d317c7d2c3f521f55db64cd1d8407d3ecc58f2b37"
+  },
+  "main/park_us_map.c": {
+    "bytes": 1719,
+    "sha256": "e3eeb003aa2d354126e8ce4544149eb70b53892ac55c3c4a6542e431f07d3452"
+  },
+  "main/great_lakes_projection.h": {
+    "bytes": 254,
+    "sha256": "3934103e55e20c83abb0ef7927a07c33e7e2ed97348488212637e5914c01febf"
+  },
+  "main/aprs_map_feedback.h": {
+    "bytes": 841,
+    "sha256": "0af31d9e55013873376d4f9a56b9f3dc815b847b230d969cdb6d5a550c331427"
+  },
+  "main/weather_locked_art.c": {
+    "bytes": 132636,
+    "sha256": "4361c10b8fa485df909d4a0ee94a6782a826e9ad73480d67f887e6621f401127"
+  },
+  "main/ui_icons.h": {
+    "bytes": 807,
+    "sha256": "36f804ff47791c20a980505a793dde6478eb4d7df3246dba90cf6488ca8ed231"
+  },
+  "main/waterway_detail.h": {
+    "bytes": 187,
+    "sha256": "ce7e8f0cc5874e27450198f5ca0ebbaea087e858e96da761f45b2f32f3ebd8fc"
+  },
+  "main/spotting_model.c": {
+    "bytes": 17856,
+    "sha256": "dc7c97221612e6986ca0712b3ca59d7a9648944e5c7e3d856734a0c8c6d9e67d"
+  },
+  "main/aircraft_history.h": {
+    "bytes": 1572,
+    "sha256": "4d6808a048fef7c1e71cfb0cbd45e9c08b5e57b7da4fa1a8fe486ce1819ddda1"
+  },
+  "main/network_gate.h": {
+    "bytes": 897,
+    "sha256": "6fcd6e062303e6d52c08bcbf181aafe61218537ea35852dd07508f3a5c899b95"
+  },
+  "main/rf_editorial_art.h": {
+    "bytes": 907,
+    "sha256": "137fd8f8a631570de95ea8a5676c8e49f380dea40b49a3b5fe391773794cd0cd"
+  },
+  "main/sharp_map_pack.h": {
+    "bytes": 1934,
+    "sha256": "d6e6bc9fddf6c7e3447a3d32fe29af0968333d61f90b75c389a78b2585d9fe1a"
+  },
+  "main/aircraft_history_store.c": {
+    "bytes": 9969,
+    "sha256": "7c27c826313f4744d06070fbdbb8abcab300aa8e4cdba23ed1c01d88704a5399"
+  },
+  "main/ui_render_profile.h": {
+    "bytes": 1060,
+    "sha256": "00aac9edb797dfea18944d6ba03ca70308ceec2f60d0884c90109e37f1542c93"
+  },
+  "main/pota_dx_panel.c": {
+    "bytes": 17218,
+    "sha256": "b0e94b2ffc1c63805b2bdc47428e243f21fb40fdabc132e463dc466573b412ca"
+  },
+  "main/aprs_parser.c": {
+    "bytes": 10554,
+    "sha256": "25d2af43018e918f7f7b6379bb13bb3380939d4da7e7a84baaaecb71c5785bf4"
+  },
+  "main/ham_alert_service.h": {
+    "bytes": 1590,
+    "sha256": "6871454d04a71df6c64a1d03b133cb380dfb644508080e3318a8748befd7a43c"
+  },
+  "main/contact_history_index.h": {
+    "bytes": 1624,
+    "sha256": "574b4dd0afd4fe73cef98b104f58d6e841507e14667372975bf0b6b6e5722265"
+  },
+  "main/observatory_dossiers.c": {
+    "bytes": 15339,
+    "sha256": "368d7097fc70406c4c7521ad0c653330cd4189362c569d4975c2b5d21e8c6b63"
+  },
+  "main/weather_service.h": {
+    "bytes": 2335,
+    "sha256": "91d614d15d722d4e6cb4c2d882e1f064e34dc701c03d0ca4091414e77bcbddc4"
+  },
+  "main/aprs_dashboard.c": {
+    "bytes": 12284,
+    "sha256": "70d48bc3d51ab634d196bfc1e75b329bdb03f06ae4a8f09786508e6a76ccdfb5"
+  },
+  "main/editorial_widgets.h": {
+    "bytes": 2836,
+    "sha256": "0bdb379174986beab2595525ad0106653f74d779d9dec77b34d2a25c37de0830"
+  },
+  "main/radio_spots_xml.c": {
+    "bytes": 3262,
+    "sha256": "460ed9adc2fbfeb72a93891ddce0257103e8005ce3e0e469afe4175c7dc48f22"
+  },
+  "main/spotting_country.c": {
+    "bytes": 4181,
+    "sha256": "64f667ee3ed52219a3a3422eea57e30da92b3f58db5d921ddb098d2a7b1feb78"
+  },
+  "main/ham_opportunities.h": {
+    "bytes": 589,
+    "sha256": "f857e7f32e1b0b7eefff1c84bf189e4171ad4ca2ea414071cc769d87db428d26"
+  },
+  "main/satellite_radio.c": {
+    "bytes": 2805,
+    "sha256": "3800a7be81a97a0d58b88244bd31112dcf6824e3701ce20f824e4274c257f376"
+  },
+  "main/maritime_viewport.c": {
+    "bytes": 2974,
+    "sha256": "35816c224d193553df4ee02dc0b5bb25aa259f3d4b0d926aef6cfefa9353a3d8"
+  },
+  "main/satellite_panel.c": {
+    "bytes": 11567,
+    "sha256": "169b4826e4cc2de621af84720e59156783336e7513460676ced43cfdb78a62b7"
+  },
+  "main/satellite_colors.c": {
+    "bytes": 1150,
+    "sha256": "e250cc16758642938aafaef1c8e40074c79fc93622f6a326b9413dba882a1397"
+  },
+  "main/weather_locked_fonts.json": {
+    "bytes": 3249,
+    "sha256": "e3776e60c21a3649228119069095f042cdbd8cfec1c084ee965ef496c1340d47"
+  },
+  "main/aprs_service.c": {
+    "bytes": 18818,
+    "sha256": "977a6bcb946060412e1ad57380a41d8834bbfbbe71241e72447ea2063a64bc2a"
+  },
+  "main/recovery_art.c": {
+    "bytes": 13277,
+    "sha256": "5c94675e5dfe5f945dbb6539f8f6482bbc66f1f7f9fc7128f3f186f4d9c1b42d"
+  },
+  "main/spotting_panel.c": {
+    "bytes": 60676,
+    "sha256": "d29bac87f7a5774ebf34216d44f2cab1207d8a33b5b97e032b286165815717f0"
+  },
+  "main/ham_contact.h": {
+    "bytes": 1222,
+    "sha256": "9dbab27ea6da1d2b9b3b455d6d49341bb92abfccf3d500612970f73103b6faee"
+  },
+  "main/mission_editorial_fonts.json": {
+    "bytes": 2776,
+    "sha256": "e3e909d0acfb7f49fac2bb963f59264a3c8362de6fffb85f80489a266ae3afa2"
+  },
+  "main/maritime_map.h": {
+    "bytes": 89,
+    "sha256": "9db55335aeab5de05406893f686a82fcad4e57d1a094927324852ba6e879d844"
+  },
+  "main/pota_history_service.h": {
+    "bytes": 445,
+    "sha256": "679bcaf67ab90c0ce23cbada67ba727c14256a44723d91e4bf1cef5867254c32"
+  },
+  "main/spotting_memory.c": {
+    "bytes": 445,
+    "sha256": "bc37edc629c83ac1473aee55d7ca44de33ff10398d56f18b937995844e730b97"
+  },
+  "main/mission_home_assets.c": {
+    "bytes": 93256,
+    "sha256": "1a67bb2812207e3935fae98cb7194a138d92571cd0b47c280c0e60a5f1d8c610"
+  },
+  "main/vessel_art.c": {
+    "bytes": 2270,
+    "sha256": "d11e2dfb82562c1fd7c9c6d6cd3bcf8e776e518e700258516cc9bce5c6e7814c"
+  },
+  "main/satellite_service.h": {
+    "bytes": 1310,
+    "sha256": "5508837631cf9f1c927a3082a9692d2f012712c62fb147c2e237e1081a5628af"
+  },
+  "main/system_health.h": {
+    "bytes": 1324,
+    "sha256": "775b30f8c0ad55996665acd7f1ccc0f67befb16baa1807c5adef89f2d711d387"
+  },
+  "main/navigation_fonts.json": {
+    "bytes": 815,
+    "sha256": "07715be5e6e6ef5b8d5716b819018b159889de01349fb63c67e2c2e5901f1969"
+  },
+  "main/logbook_types.h": {
+    "bytes": 3933,
+    "sha256": "3fe7e2d5d7034416f341c1901f098c5dfcc5f6e359270da68a53c89f0cddd99c"
+  },
+  "main/spotting_codec.c": {
+    "bytes": 7844,
+    "sha256": "9d16d4aab546e9cff38de106189c80db46b9e1cd0e474e88ae1504a779858a12"
+  },
+  "main/aprs_overview.h": {
+    "bytes": 340,
+    "sha256": "6371d558c914f699b13f525c7e5b99cccf3dd979d4c8e91ddb0ace3feba1b9b8"
+  },
+  "main/navigation_fonts.c": {
+    "bytes": 202144,
+    "sha256": "9d76208b15e50e0b1f7a8033f2e17a9bc5d2d90e265218740f4d781ee36895c9"
+  },
+  "main/vessel_search_service.h": {
+    "bytes": 658,
+    "sha256": "208c909c847a5547692071b6c1b6ea9e22e509cf9666e3bc99f2194bd251a4df"
+  },
+  "main/Kconfig.projbuild": {
+    "bytes": 655,
+    "sha256": "afa916387efc023c753521dbe6dc5f0970c8542cb55b2bef72c97f38d14c20f5"
+  },
+  "main/pota_service.c": {
+    "bytes": 36525,
+    "sha256": "f719a40caf10bc30f4f5c40386a0361a7d05bde658148f2605cc7692a0e3327f"
+  },
+  "main/rf_editorial.c": {
+    "bytes": 14344,
+    "sha256": "bb480a7202d207c43529a1ed340a2ebe97448a8d58638c374defede9570c9dec"
+  },
+  "main/logbook_service.c": {
+    "bytes": 19037,
+    "sha256": "663d0be62ecef74b393f7944bba209171feab66e88090fb0599cf3878d08b1d5"
+  },
+  "main/json_memory.h": {
+    "bytes": 191,
+    "sha256": "e0c7e9a23861315ac5a2cdb9a3849cc439f0fb9ef72eeeca47b27549194cf733"
+  },
+  "main/pota_account.c": {
+    "bytes": 40449,
+    "sha256": "72b86938821e3980c239e50c6e46a66ae968c415376fe83d8a8d8caae573cfa8"
+  },
+  "main/logbook_storage.h": {
+    "bytes": 1747,
+    "sha256": "fbc75c5576e94bdf80a2c38a5c244ef8c62a098355f631b9bb010933b236d64d"
+  },
+  "main/aircraft_panel.c": {
+    "bytes": 15591,
+    "sha256": "dc2651906cf036452ccd304a2e3299b88572835f0d801c31edfe877869cf55c7"
+  },
+  "main/mission_editorial_fonts.h": {
+    "bytes": 513,
+    "sha256": "f165ea975a0737760987c540c26a3882d301921bb090077630b962b43b5886e7"
+  },
+  "main/sports_data.h": {
+    "bytes": 1841,
+    "sha256": "92b95658d0ed6b9046fda106654c59ac70c5cb42bd6c6ebf52139833d5d161b4"
+  },
+  "main/maritime_live.c": {
+    "bytes": 33699,
+    "sha256": "b1ed6c0f1979fefdb8e3796a9a4794a3242e26c6e5308b936015780bf7926571"
+  },
+  "main/sharp_map.c": {
+    "bytes": 24230,
+    "sha256": "7fb7e3aa128fc08ff6e275dacc573b6f97c7763a10b4ba3946af542671c904ed"
+  },
+  "main/weather_icons.c": {
+    "bytes": 3880,
+    "sha256": "831872c8b95631a9121a7806e28aa4c906e99501dd4da9ec5cf84bad4d355d43"
+  },
+  "main/pota_catalogue.h": {
+    "bytes": 908,
+    "sha256": "e732f7fb98969a653ee0c4a9f9a3de46b031d04986c41dd5f32ff0e274d49118"
+  },
+  "main/spotting_service.h": {
+    "bytes": 3123,
+    "sha256": "07571b41d4c41c32130a830ac3eaa2538b8ffc78a83eb613a3398af29d9b4153"
+  },
+  "main/aircraft_service.c": {
+    "bytes": 51726,
+    "sha256": "d89e52a7e8fb1368524950d1732c0c6ad6cf00cb46a5bca90870e23157a792e6"
+  },
+  "main/logbook_query.h": {
+    "bytes": 519,
+    "sha256": "85aad46f711e5e2b813e8f69ae1a74b857dae69ca812403c480636130ce7e59b"
+  },
+  "main/weather_locked_fonts.c": {
+    "bytes": 709830,
+    "sha256": "0302008e1f1d47d4f08c60f3a99c83a5954c385006d13eac5dbeae3ab7b7e2ec"
+  },
+  "main/spotting_footer.h": {
+    "bytes": 300,
+    "sha256": "b48e97d98f3664f9a0b1838ad38d12e394b85825ba6cb44a2785b29d76dae12e"
+  },
+  "main/assets/dashboard_park.svg": {
+    "bytes": 393,
+    "sha256": "dddcc95446d7f16bf6a82a733c1a09a2d67c0c07176cbcf826b219df9977e29a"
+  },
+  "main/assets/vessel_laker.png": {
+    "bytes": 12033,
+    "sha256": "859d3ca9d7ef7252b29d6f853168c2300da7317d87db2f76f37d5e59e83af944"
+  },
+  "main/assets/mission_tile_4.svg": {
+    "bytes": 674,
+    "sha256": "f3a00c364997afa10268683ee8f767c630eeb55cfa471bbfe83cb46960439784"
+  },
+  "main/assets/dashboard_search.png": {
+    "bytes": 1457,
+    "sha256": "be2db5de5286e45489d5a7addfbcb4835be1a3960450a49c01549d7c504075c6"
+  },
+  "main/assets/vessel_tug.png": {
+    "bytes": 11577,
+    "sha256": "218040b52b611dc40391244173eea2b1ae1a3bee537cdc379cfa30cd57c442fb"
+  },
+  "main/assets/profile_passenger_generic.svg": {
+    "bytes": 10164,
+    "sha256": "8682597807945d671ac63eea80a5965df355fc34013b113b88d5e211398bba50"
+  },
+  "main/assets/great_lakes_shorelines.geojson": {
+    "bytes": 112469,
+    "sha256": "865a87a9e36bc08cc63795ebfa0449ca8821ecf5b2ec69c37b6129ad7e73dbea"
+  },
+  "main/assets/my_pota_hunter.png": {
+    "bytes": 6978,
+    "sha256": "9d677d9075ec4038b6f08836f270eb1a0a9304afea05a6b4725ea5effc0d2e33"
+  },
+  "main/assets/dashboard_ship.svg": {
+    "bytes": 450,
+    "sha256": "cfb96d9bcf22c6d6824de0eef77cc3ae0cf87d2acd8c1febd92b34f0404b2cb4"
+  },
+  "main/assets/profile_tanker_generic.png": {
+    "bytes": 5932,
+    "sha256": "022d147813a8df3e62ff4c9eefbc1c56f7bda08bcb319eeb38d05d90117cfae0"
+  },
+  "main/assets/world_map_editorial.png": {
+    "bytes": 53632,
+    "sha256": "0e6be0b285aa2e1a400746a31635a66ee1c7fdf1175b571272d502c7829b1b03"
+  },
+  "main/assets/vessel_profiles.svg": {
+    "bytes": 5028,
+    "sha256": "9ede3c06c0f30e2d577505f60fea395ff6e0b19417d7e35d1742872a7265a874"
+  },
+  "main/assets/vessel_sail.png": {
+    "bytes": 9877,
+    "sha256": "de50389e6315d310339dd7f6f3b525c6989146897cf8a68146d4179b0e55a2ed"
+  },
+  "main/assets/dashboard_satellite.png": {
+    "bytes": 4028,
+    "sha256": "5bf5eb36cf2a76d78319913318e91f869fbb4dcabe6209f83711daa81cf9aa0d"
+  },
+  "main/assets/dashboard_sun.png": {
+    "bytes": 740,
+    "sha256": "78bcf0bb8f318a509ad1ef037650e14faa97a03ef52e82dcb0470c882679be45"
+  },
+  "main/assets/my_pota_activator.svg": {
+    "bytes": 1247,
+    "sha256": "f12fc7ca7e07e9c42d3f24cfcc9db93ec8dc7bb228adebd467fe10b6d4b390b5"
+  },
+  "main/assets/mission_tile_3.svg": {
+    "bytes": 812,
+    "sha256": "997f7b83f6852ac5bc3e563847becd7e14f88b5dfe1f092fa5bed49d8c0f457d"
+  },
+  "main/assets/mission_tile_2.svg": {
+    "bytes": 608,
+    "sha256": "d232bef3bd5c5358fe2f045f16c226539d7035f6d94d1afe4044c88e2149f311"
+  },
+  "main/assets/profile_tug_generic.svg": {
+    "bytes": 4979,
+    "sha256": "b581670f4464bc8f7e832b4853ed358ac7ec533855ae1b0e6e64b9c6729a3a44"
+  },
+  "main/assets/dashboard_book.svg": {
+    "bytes": 377,
+    "sha256": "5c3acdda7bfa74ad099871e54e6c37f60b16593a83c4a901f4e29614645360a4"
+  },
+  "main/assets/mission_tile_0.svg": {
+    "bytes": 740,
+    "sha256": "8522d2f21f579c4b14a1c032a5590122a1bd1b90cd5dba275677cd1addb96ae5"
+  },
+  "main/assets/mission_tile_1.svg": {
+    "bytes": 736,
+    "sha256": "04c4ec26a64ede8b7a726fb0d22567f79a1643503697d1ed37eb579bae122a7a"
+  },
+  "main/assets/vessel_passenger.png": {
+    "bytes": 13635,
+    "sha256": "0c5abc4b469faeecfe9b46229c29ce8fab75540135dd0fb207383ae91876d27a"
+  },
+  "main/assets/dashboard_bands.png": {
+    "bytes": 640,
+    "sha256": "feedf4c68af765d3a2977000ac5cb685649f4fe581c0ce42ebd9711e483813c2"
+  },
+  "main/assets/dashboard_bands.svg": {
+    "bytes": 473,
+    "sha256": "1439fefefbe0e69c242a69e9e71cb0f732dfc4200cd412e167580a2a7da9f30e"
+  },
+  "main/assets/mission_tile_1.png": {
+    "bytes": 3001,
+    "sha256": "4b95c75f028026d3976201f5a5e9882ba0552deb261dd3dc7bd3d8b9f77eeec4"
+  },
+  "main/assets/vessel_tanker.png": {
+    "bytes": 11264,
+    "sha256": "a417444548f1f64d3ef78668dff496abd0d4ccc2179e55c5d5288ca5aa82bf11"
+  },
+  "main/assets/profile_family_registry.json": {
+    "bytes": 1511,
+    "sha256": "b3334721c80eff9c25487aea834473305fc0a832b99176b4e76bd572687a7721"
+  },
+  "main/assets/mission_tile_0.png": {
+    "bytes": 3052,
+    "sha256": "bbd968fae6d940943619850f59376085ce38ff6ea2b7bf2dfeef0db6bf73cf17"
+  },
+  "main/assets/dashboard_book.png": {
+    "bytes": 1252,
+    "sha256": "175410c2cbbc538391df2c0e1f02dccd077054cf2a6269b3754ac9d5206cddde"
+  },
+  "main/assets/cargo_profile_generic.json": {
+    "bytes": 379,
+    "sha256": "5f5db52353a78aade49ef00e2cef20b72c2e54187b58e49d10fae186a913ece5"
+  },
+  "main/assets/mission_tile_2.png": {
+    "bytes": 3034,
+    "sha256": "7acc17fb1a8d73835dde90ac5b483d01606483f3d0a552ac33eee29340c8f81a"
+  },
+  "main/assets/profile_tug_generic.png": {
+    "bytes": 8550,
+    "sha256": "099046912fdb107f4867358384f8e261bc5adcb78fdf658a1bc3e7492aea67d5"
+  },
+  "main/assets/my_pota_activator.png": {
+    "bytes": 4258,
+    "sha256": "85b4d66ead8d1a6b6367be610e699463e2f60cfc600ccd787b88790b144873e5"
+  },
+  "main/assets/dashboard_sun.svg": {
+    "bytes": 406,
+    "sha256": "b4e686ca6aa6bbb1ae9f0c37f131dfe21ef0827f61ff68576ea45fa6c6bb3099"
+  },
+  "main/assets/dashboard_satellite.svg": {
+    "bytes": 476,
+    "sha256": "2bdffeba0f6e13eeb10692ab04ca424025e133c44de87f230a06de6fcfa81e53"
+  },
+  "main/assets/mission_tile_3.png": {
+    "bytes": 5678,
+    "sha256": "e04058882b7d4c8a99c68f6172b1453bd72b19b35b2dc031180536d0609b4a46"
+  },
+  "main/assets/world_map.png": {
+    "bytes": 79550,
+    "sha256": "6edcc787b9110048fc6847d595950243ad2d848dcb7ab6199b7a35448ab328fa"
+  },
+  "main/assets/my_pota_hunter.svg": {
+    "bytes": 1327,
+    "sha256": "2a8e4bba51659ed987ea16ad79e84e39db65e4e0d1477d6680cc760b73f48e81"
+  },
+  "main/assets/dashboard_ship.png": {
+    "bytes": 2312,
+    "sha256": "14095412da55dd712e8f571acb85f1ae30f3cb91fa96b33884adcd62e95e143b"
+  },
+  "main/assets/profile_tanker_generic.svg": {
+    "bytes": 4515,
+    "sha256": "1e31715408061869b855668fbd66ae7da6aa81cb14f814ef12eabe3487cc547c"
+  },
+  "main/assets/mission_control_splash.rgb565": {
+    "bytes": 1228800,
+    "sha256": "c4b881b4908498456b7a589448581dd5a55ab19074140eaf9dfce164914897d5"
+  },
+  "main/assets/profile_passenger_generic.png": {
+    "bytes": 14201,
+    "sha256": "32d85de3f47acbef84110c72680f34b5b9e02d6c32fa555cc8fc8565a2b9f2b4"
+  },
+  "main/assets/dashboard_search.svg": {
+    "bytes": 460,
+    "sha256": "c0ef2c5abb7bc413348f2c6cfe77b9f7cede91c4c4a710517844606aa7a11b46"
+  },
+  "main/assets/mission_tile_4.png": {
+    "bytes": 3572,
+    "sha256": "f212a6b93a59018116f2ab84e74cba97dab2e8065af777d2044a73fde793f35a"
+  },
+  "main/assets/dashboard_park.png": {
+    "bytes": 1450,
+    "sha256": "f4d1ece52aa9b2511bcb9ff24d8d4580a4a5082a701065ad7fd3c3584ee446c0"
+  },
+  "main/assets/ham_tile_3.svg": {
+    "bytes": 592,
+    "sha256": "adf7ca6c42af24733891ec30a15f7a52e4def9f5ccca9611ff3d8c45439f60d7"
+  },
+  "main/assets/dashboard_station_5.png": {
+    "bytes": 933,
+    "sha256": "8c2f7b68620f6811e4f28e3f79c55e7f696174e3482e9327599ca78de4e81619"
+  },
+  "main/assets/mission_home_1.svg": {
+    "bytes": 390,
+    "sha256": "21061d8c4c4b82c54b972e7d3e1a7568c65a9b09c9d6bf2d1069cbb2226d56a9"
+  },
+  "main/assets/dashboard_reach.png": {
+    "bytes": 2224,
+    "sha256": "1c8b3c5fec6bd58e8212dacca2a3d9ba917d3b93782b7208918f8bfacac50552"
+  },
+  "main/assets/mission_home_0.svg": {
+    "bytes": 389,
+    "sha256": "5a4ba9d6e656fdb96a2fe5e729290e64a4cae32721962e6c21895552b840db75"
+  },
+  "main/assets/ham_tile_2.svg": {
+    "bytes": 652,
+    "sha256": "bbf8b806b5dbf1cac136a465fc17d7fa3fed3fc2c8018f969b2ae8caaac88bbe"
+  },
+  "main/assets/ham_tile_0.svg": {
+    "bytes": 1030,
+    "sha256": "dfc498d7baf3caf8ab29ca746d1969107b06c3e262b592dd16721a22e532b75e"
+  },
+  "main/assets/profile_unspecified_generic.svg": {
+    "bytes": 4861,
+    "sha256": "c703d5009252e21eba9c08427fdd4b3efedfa594ca6aa47378bf34f6dd2123a9"
+  },
+  "main/assets/dashboard_station_6.png": {
+    "bytes": 701,
+    "sha256": "45614c7029b24fb53f092175b4c2c1cff155c21b11ffa5910789794234db4d6e"
+  },
+  "main/assets/cargo_profile_generic.png": {
+    "bytes": 51991,
+    "sha256": "7cd5158f1b090dd3a1f9205c545dcffc61eb9cac38763a3bb1d7a22e772d93c6"
+  },
+  "main/assets/dashboard_radio.svg": {
+    "bytes": 358,
+    "sha256": "716e49569eb4bfbc09886bf71bb4212daf0ecc19b314a42780e1bb5cfec9b80b"
+  },
+  "main/assets/dashboard_weather.png": {
+    "bytes": 1988,
+    "sha256": "82b650a56a87a6443735f51de636a49dce7c5bd70da666a39c306203e3eaa6f9"
+  },
+  "main/assets/mission_home_2.svg": {
+    "bytes": 362,
+    "sha256": "05f3b535ee6971a9466c8b304d059145bfb1a3eabf8c8ce203f6e5193f6247f6"
+  },
+  "main/assets/profile_sail_generic.svg": {
+    "bytes": 2316,
+    "sha256": "17c207b3e036074c85d65209caa9a098ff02f2442e8263c3a1bd14fd70faeaa2"
+  },
+  "main/assets/mission_home_3.svg": {
+    "bytes": 465,
+    "sha256": "2f191fae5871c3baea4c60aff987f0e51114c448472326c636b631acc4f27487"
+  },
+  "main/assets/dashboard_spotting.png": {
+    "bytes": 2067,
+    "sha256": "d0897ee22b7f96cdab7585869e58c5fdc94c39f13f2d05afad5d71688935a207"
+  },
+  "main/assets/ham_tile_1.svg": {
+    "bytes": 884,
+    "sha256": "439bbac325b33641a30c96b39bba55b8815fefa18751a1a4896c49edef1aa918"
+  },
+  "main/assets/ham_tile_5.svg": {
+    "bytes": 676,
+    "sha256": "ba0915bf3e3f4ebb34ce10db42cc140faed2e6a9cb9c3d1524299dd2460cd508"
+  },
+  "main/assets/my_pota_operator.png": {
+    "bytes": 5875,
+    "sha256": "782d42b28a8bd9bbee4419727aa6b0f38f26f23e94a18dbb094bf92272a9a6bb"
+  },
+  "main/assets/dashboard_mountain.svg": {
+    "bytes": 370,
+    "sha256": "3c5665bd6ee9eea14d93cb3772cf0b46e8b0d6310c630fed427d9f2eb59f19bd"
+  },
+  "main/assets/maritime-overview-cargo.png": {
+    "bytes": 3027,
+    "sha256": "e8f6274952a2f56a248e1d82bba474960cad69309eb47a4d4c54a4252d846f17"
+  },
+  "main/assets/mission_home_6.svg": {
+    "bytes": 305,
+    "sha256": "3ca81d76e7579eb914333e2f48d07a202c6413146e8c4e7d89caf72df2cfba4a"
+  },
+  "main/assets/ham_tile_4.svg": {
+    "bytes": 846,
+    "sha256": "d1e1b2ae040ce9f063287558e9122deb512984f910c89e3bb97c66da756dc62f"
+  },
+  "main/assets/great_lakes.png": {
+    "bytes": 65400,
+    "sha256": "efd13df13e0c57002fd874adccca325a9ad974fab7ca85119897637c16a2dabe"
+  },
+  "main/assets/ham_tile_6.svg": {
+    "bytes": 526,
+    "sha256": "64388e80126dd714bc89a5a18ed726f7b68be70337e4f416bec07425b88a7da1"
+  },
+  "main/assets/mission_home_4.svg": {
+    "bytes": 359,
+    "sha256": "0e7a43f1817c568637732f46961344914bb6e7c1b481e11d1841f37539c52970"
+  },
+  "main/assets/mission_home_5.svg": {
+    "bytes": 361,
+    "sha256": "06833f94a82faa4f383dee4673c3903299419673a94e92f30784c2443fdf40ed"
+  },
+  "main/assets/dashboard_aprs.png": {
+    "bytes": 1214,
+    "sha256": "990f3c6bc0e013391a0ea1c1669246c3004bc853ee865cec829dfb4dec96b4bf"
+  },
+  "main/assets/vessel_cargo.png": {
+    "bytes": 9579,
+    "sha256": "96365529d9d90101626cd9d818a9877a66adeb016f0a96eb995f7be8490b14c3"
+  },
+  "main/assets/dashboard_aircraft.png": {
+    "bytes": 2834,
+    "sha256": "1af1be4a0489bb7517b406f48474981a7d982934f483493d55ce957037ce9616"
+  },
+  "main/assets/ham_tile_7.svg": {
+    "bytes": 722,
+    "sha256": "42b3455cfb5698e3d08997ae0819dddbb392557eb3dc0272de18a7c5d6fbc7a9"
+  },
+  "main/assets/great_lakes_map.json": {
+    "bytes": 434,
+    "sha256": "73b593fc1d6dd9f33af1c7ef63269edb8fc95bc20759ea18f1cc867ac60c327d"
+  },
+  "main/assets/ham_tile_7.png": {
+    "bytes": 4037,
+    "sha256": "04605003aa0a502280ae58782e1d9bd98dfb2b776a21534a2875fa509fafbc75"
+  },
+  "main/assets/dashboard_aircraft.svg": {
+    "bytes": 414,
+    "sha256": "bf335156ad55bedce6c36f128a213b042a1add8caa3b35d7e1d55250640a28dc"
+  },
+  "main/assets/dashboard_aprs.svg": {
+    "bytes": 423,
+    "sha256": "f32d9a8312431c6617b20f7737377e141c5e7cbf3a5bab292ed58ead14582df1"
+  },
+  "main/assets/mission_home_5.png": {
+    "bytes": 1671,
+    "sha256": "b16f4cd2db193640e5f896ddf3acb266a3fcb8f91f63d0757e12da468924923c"
+  },
+  "main/assets/mission_home_4.png": {
+    "bytes": 4003,
+    "sha256": "f54cfb593ae6f7d7b5a72e44d230d0226876798652c23c7a8d3c07ea8076e08f"
+  },
+  "main/assets/ham_tile_6.png": {
+    "bytes": 2441,
+    "sha256": "7d0d4257e92cbc61326efffdb1e6dd44736dd847aa9486dd2ba2ce36be6bb656"
+  },
+  "main/assets/great_lakes.svg": {
+    "bytes": 64235,
+    "sha256": "d47b84c6877c4ddfb4a7a3c1c4f490401e209f29a72f237021749a4a403624ed"
+  },
+  "main/assets/ham_tile_4.png": {
+    "bytes": 4094,
+    "sha256": "803db85bed8a8409746d868058563d6faf71b9ff561190221f49cd5ec3cb84d9"
+  },
+  "main/assets/mission_home_6.png": {
+    "bytes": 1624,
+    "sha256": "8d7eb33597e44b9823586d79ebbd6b9d59341594f1210e3c45be13e353d443a1"
+  },
+  "main/assets/maritime-overview-cargo.svg": {
+    "bytes": 1479,
+    "sha256": "14f09f69e9695a0b6f061308025c0b4f9aa56026ffec10245a343c26279ea33e"
+  },
+  "main/assets/my_pota_operator.svg": {
+    "bytes": 1332,
+    "sha256": "743a3a5a10e45723c7c8306375aeb6d40fe5d78807c2b06140f02ba248228752"
+  },
+  "main/assets/ham_tile_5.png": {
+    "bytes": 3572,
+    "sha256": "f212a6b93a59018116f2ab84e74cba97dab2e8065af777d2044a73fde793f35a"
+  },
+  "main/assets/dashboard_mountain.png": {
+    "bytes": 1425,
+    "sha256": "93b371cf9283c940b7460f8577f596771f42939c31b3cbd9f9b1fb5e980bd4b6"
+  },
+  "main/assets/mission_control_splash.png": {
+    "bytes": 1144592,
+    "sha256": "47be350a320e97b60dce2d62175aafbbf8811b3a0c3494f16e6c6046b8ee5317"
+  },
+  "main/assets/ham_tile_1.png": {
+    "bytes": 773,
+    "sha256": "9742ccd4f8a4c4964eb9915197a0ebaede3c05a2e7b8326e9563a5be897d99fb"
+  },
+  "main/assets/mission_control_splash.jpg": {
+    "bytes": 267759,
+    "sha256": "364e0acde196826bc168113a5e240b95a3c06ed202101da6733b8605a71da7b1"
+  },
+  "main/assets/dashboard_spotting.svg": {
+    "bytes": 533,
+    "sha256": "f9cfe517176e016c19301b8de70e77d30bc87bd62aaf69ccb9ba52d298a2c828"
+  },
+  "main/assets/mission_home_3.png": {
+    "bytes": 6526,
+    "sha256": "d3aa48f7e6c607ab233271fdff7842fdb377f118e2188b09d00e3446622a10fe"
+  },
+  "main/assets/mission_home_2.png": {
+    "bytes": 4625,
+    "sha256": "915723eda4dc74ae7d9866f3e1ef7cb82f2e503770246de6ca08558f13427e00"
+  },
+  "main/assets/dashboard_weather.svg": {
+    "bytes": 483,
+    "sha256": "c6f285e7dbc8f80f2cb5bbcdaadaa29ad2670492b39ef2e868509f612ad88fe4"
+  },
+  "main/assets/dashboard_radio.png": {
+    "bytes": 1675,
+    "sha256": "28c00782ebdbbe6611f652b7a4a8e6a7227adea4d77c2d91787f75376d5ae286"
+  },
+  "main/assets/profile_sail_generic.png": {
+    "bytes": 5333,
+    "sha256": "f5b93546b04fc631360af590171228f1f0ea873e670174aa39ed549c431ac4c1"
+  },
+  "main/assets/ham_tile_0.png": {
+    "bytes": 2112,
+    "sha256": "937f3a7ee0f191d2cad3cbad0fcb85317d8838e1f53c83981a684ff39f9edd00"
+  },
+  "main/assets/profile_unspecified_generic.png": {
+    "bytes": 8079,
+    "sha256": "5a976ab7564a6d8aa1b45f524ad4845334e2e1923084b4eaa31bf989d7e8b6f1"
+  },
+  "main/assets/dashboard_station_6.svg": {
+    "bytes": 305,
+    "sha256": "3ca81d76e7579eb914333e2f48d07a202c6413146e8c4e7d89caf72df2cfba4a"
+  },
+  "main/assets/detroit_river_map.png": {
+    "bytes": 187158,
+    "sha256": "8db739b01b50ab473e016e9b6827082afb7c583d7d8daf547069f1abf8d977d3"
+  },
+  "main/assets/ham_tile_2.png": {
+    "bytes": 3280,
+    "sha256": "34e4901ca24b44ee4979a99a287ad3fa2ef9e08e0f504c44a03932d790d34a07"
+  },
+  "main/assets/mission_home_0.png": {
+    "bytes": 4964,
+    "sha256": "0b211be81be38c95ae85d9f4b0b00191ba71b0d083e35698a6ba97a90ca28377"
+  },
+  "main/assets/mission_home_1.png": {
+    "bytes": 3944,
+    "sha256": "a8763d7954db70723b27e7d997ad0c833e1be6ce6f37b0c84dbb51da452f77ba"
+  },
+  "main/assets/dashboard_reach.svg": {
+    "bytes": 527,
+    "sha256": "9ae5a6c4bd2ed4f9f9062448704b8c6eec04e785413d99b2b20d7a0b06b454a0"
+  },
+  "main/assets/ham_tile_3.png": {
+    "bytes": 3456,
+    "sha256": "3fa1815813bd71910a4da65adb2c1beea398b63fa67acce869fa3c5d381a17aa"
+  },
+  "main/assets/dashboard_station_5.svg": {
+    "bytes": 361,
+    "sha256": "06833f94a82faa4f383dee4673c3903299419673a94e92f30784c2443fdf40ed"
+  },
+  "main/assets/rf-editorial/contact.svg": {
+    "bytes": 4780,
+    "sha256": "c381719eecd85b8c8b24abdac5dff9d6a9795fc5b63349455c243eab58b63763"
+  },
+  "main/assets/rf-editorial/reach.svg": {
+    "bytes": 10592,
+    "sha256": "93c6b674d45e237972348b6a11122e608a3fde19817f0f38a6c8757e751ef296"
+  },
+  "main/assets/rf-editorial/bell.png": {
+    "bytes": 591,
+    "sha256": "07a3e507690ffb29fb50f5ec2179dae6a0cf52da879a4244e7327399ae6158ca"
+  },
+  "main/assets/rf-editorial/traced-geometry.json": {
+    "bytes": 2572,
+    "sha256": "f66fbb50275975d6e7bc2664488380d34739f4a023fdf512283dbaf794dab29a"
+  },
+  "main/assets/rf-editorial/bell.svg": {
+    "bytes": 1697,
+    "sha256": "21455c9a1aaa951b6669d64b5032779c173d8c497481a497f2c09a5f49ca1742"
+  },
+  "main/assets/rf-editorial/reach.png": {
+    "bytes": 2276,
+    "sha256": "0b5331b8396e0d77e4092569d96a11c1ced793e4d8616071c93bd883b77e533d"
+  },
+  "main/assets/rf-editorial/contact.png": {
+    "bytes": 1155,
+    "sha256": "8575d5353a5c3acf092da1fea2fcb323d52166db5d224380829230d9b71c10ef"
+  },
+  "main/assets/rf-editorial/solar.png": {
+    "bytes": 1189,
+    "sha256": "ff5d0ea8981e4380b3527ce8572a63cfc05e6e757211ab6618659d7b387e59d3"
+  },
+  "main/assets/rf-editorial/logbook.svg": {
+    "bytes": 5659,
+    "sha256": "b6b9a8e8ac696a309f64a28b29b6f5b1470b617d6773fd115ad6f6d8de6e8380"
+  },
+  "main/assets/rf-editorial/aprs.svg": {
+    "bytes": 4314,
+    "sha256": "e321486b256db1ba1423405ed673bf0eddf13302554e167f5a266c07dba51739"
+  },
+  "main/assets/rf-editorial/spotting.svg": {
+    "bytes": 348,
+    "sha256": "1c43f12d71bd272ad8accdced98d125c312bb7e96886e7108b774c0af485d116"
+  },
+  "main/assets/rf-editorial/manifest.json": {
+    "bytes": 3479,
+    "sha256": "1fc804006e8b3074e0e1acd9a702c6f793578d7116f33fcc00ddcf73873bc95a"
+  },
+  "main/assets/rf-editorial/bands.svg": {
+    "bytes": 997,
+    "sha256": "191b82a43273e21a2479084de4afda5b3580b4ac489a6f82d7612284f0997523"
+  },
+  "main/assets/rf-editorial/parks.svg": {
+    "bytes": 6795,
+    "sha256": "0068d49686e8bf3e2eddad26b0ff05a3b7944b89ef90d777b50aa755c5d7b498"
+  },
+  "main/assets/rf-editorial/parks.png": {
+    "bytes": 1711,
+    "sha256": "53e1e42483cf90b20af34838e781312f565f77b4290f5bb5ebf64b7f571628fd"
+  },
+  "main/assets/rf-editorial/bands.png": {
+    "bytes": 501,
+    "sha256": "0af291d8aef06136dbdff05adab1fd208d313a3bead28c895aa16489bc8533c9"
+  },
+  "main/assets/rf-editorial/spotting.png": {
+    "bytes": 1808,
+    "sha256": "b00e75c2454816166b3615201549b50466f6ff2bdf09e02b009b6d68aea5b6ec"
+  },
+  "main/assets/rf-editorial/aprs.png": {
+    "bytes": 1301,
+    "sha256": "d8b6c834ea1f1515fb814f1da47328809d95f1f902acca4734e2bd09ca0e0499"
+  },
+  "main/assets/rf-editorial/logbook.png": {
+    "bytes": 1479,
+    "sha256": "12ccd0c1dcc0e68c4e7f5558b1e8dc59fe8e96e0440493edc2fb7e96802b9910"
+  },
+  "main/assets/rf-editorial/solar.svg": {
+    "bytes": 5175,
+    "sha256": "ff4df211058476bc3ba2858e72b47c42cd54018e0cfe38bdea28610d262005c3"
+  },
+  "main/assets/waterways/soo-pilot.json": {
+    "bytes": 1984,
+    "sha256": "0c519635001b808b9f0e2fc20059fb0850ba25d853ce2941b5732eec1eccb9d7"
+  },
+  "main/assets/waterways/seaway-detailed.png": {
+    "bytes": 87487,
+    "sha256": "7469d71e518af4b6bc803d15ea08717805473733732e9dd46de3e59e1e40a298"
+  },
+  "main/assets/waterways/seaway-search.json": {
+    "bytes": 21479,
+    "sha256": "46d6141f170e9fd25ce81ff260b289403631f1ef16eba37c8b53210b4fb08b42"
+  },
+  "main/assets/waterways/stclair-detailed.svg": {
+    "bytes": 1100110,
+    "sha256": "8a3eb08a79b8ae673b874a0543dc19dc50982b28c5722e00bd5935c04deb0995"
+  },
+  "main/assets/waterways/seaway-focus.png": {
+    "bytes": 84934,
+    "sha256": "7d2a564d414d2d5af0dfee2ff1529a76a2df568cf720dc0a55d1ae303ecdb196"
+  },
+  "main/assets/waterways/stclair-detailed.json": {
+    "bytes": 2786,
+    "sha256": "66a61695bebc0f7e780c56563893046cf37f2fbd0c7e667f10d712af07b29b7d"
+  },
+  "main/assets/waterways/natural_earth_rivers.geojson": {
+    "bytes": 7307743,
+    "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
+  },
+  "main/assets/waterways/seaway-focus.svg": {
+    "bytes": 2307002,
+    "sha256": "51f1b76a584425774597c25bfe5a236db532fb358ece7ee35235486a3bd1758b"
+  },
+  "main/assets/waterways/detroit-search.json": {
+    "bytes": 3992,
+    "sha256": "8a7077a03e86b9faab8791d8b3423a309eb81f5398883e6a0d8879a2fa5bd43c"
+  },
+  "main/assets/waterways/stclair-detailed.png": {
+    "bytes": 75400,
+    "sha256": "e4597b5ac0dedd9fc5f3eb1094900940d02e4d1ca077b44ecc7a3496b09cd70d"
+  },
+  "main/assets/waterways/seaway-detailed.svg": {
+    "bytes": 2306902,
+    "sha256": "2c128f1dd4d0fd7d2e31f0336b4d49a8e7a74ad62bb3ba17d6cbe1cc6642296c"
+  },
+  "main/assets/waterways/detroit-detailed.json": {
+    "bytes": 1879,
+    "sha256": "ad6a3f05444d9d20e00044fb607b109b46348194b3dbcc78062c6db9dec1719f"
+  },
+  "main/assets/waterways/welland-focus.png": {
+    "bytes": 57863,
+    "sha256": "68e0ae9a87a2f0431c4c5581dadc0ec6daa1913dce2a710eb5e1830c9ec6fe84"
+  },
+  "main/assets/waterways/welland-detailed.svg": {
+    "bytes": 1149066,
+    "sha256": "b30c4c58cc7cc587c2017d2c951c559543d3730fc47e0f6bb23172ec7dd4bff3"
+  },
+  "main/assets/waterways/stclair-search.json": {
+    "bytes": 23162,
+    "sha256": "2eb638e64f00fe67600b9dbea478f82b39cd14645ee5d3a67b890a611ebbed89"
+  },
+  "main/assets/waterways/seaway-detailed.json": {
+    "bytes": 6536,
+    "sha256": "729f64bdcf24e02562631c6e0355268dfb1cd72673bb41080a2fc193b4962c98"
+  },
+  "main/assets/waterways/detroit-detailed.png": {
+    "bytes": 64294,
+    "sha256": "08064a8ea8553156fd3c351d55546c2f44685f162874d5f130a2556b18033f4c"
+  },
+  "main/assets/waterways/soo-pilot.svg": {
+    "bytes": 117418,
+    "sha256": "9dd3cd4401b616d149e735cc0ac61348f21d0703d2e1e3d90d58a69d14a790dd"
+  },
+  "main/assets/waterways/detroit-focus.svg": {
+    "bytes": 199221,
+    "sha256": "237d714fd3475bf01b58cccedce44aa068dab7602734d5e1e2b72bcca9f2f5dd"
+  },
+  "main/assets/waterways/detroit-focus.png": {
+    "bytes": 57369,
+    "sha256": "4778a52ea268d7f2953cd2207f753ccd74e2b80db82272a02b823a5c59262eaf"
+  },
+  "main/assets/waterways/FALLBACK_PROVENANCE.json": {
+    "bytes": 1052,
+    "sha256": "3628c2e9c281e2ec64a1d90141a484cbac22e7000a4dbc804b9cbe9fa2b22dba"
+  },
+  "main/assets/waterways/soo-pilot.png": {
+    "bytes": 132647,
+    "sha256": "54017a39646486610c5ef28f0d00a1510079c1a5f578afdebc1eb0244802a110"
+  },
+  "main/assets/waterways/detroit-detailed.svg": {
+    "bytes": 199109,
+    "sha256": "2c551c6c413665b00f43d4016848b9a6bdcb9cb6a484bfd738c1a6cef78f8d8c"
+  },
+  "main/assets/waterways/welland-detailed.json": {
+    "bytes": 2394,
+    "sha256": "5217d405d78e50f45eee11f623fae198953377e713385b945aef7a2ac3e73aca"
+  },
+  "main/assets/waterways/welland-search.json": {
+    "bytes": 7038,
+    "sha256": "847d0f3fb48ae9a4863fd3a5621a374824266084cc977a40b41b72ff3f333b40"
+  },
+  "main/assets/waterways/welland-detailed.png": {
+    "bytes": 61879,
+    "sha256": "90d8c0d94e830cbe207053eb6ae12c5975a41381007e00b3bc3442eb52a0176a"
+  },
+  "main/assets/waterways/welland-focus.svg": {
+    "bytes": 1149175,
+    "sha256": "074981888116f1eef806927a1a53af2b67223831ae1e73042087b6986c7b1b23"
+  },
+  "main/assets/recovery/family-master-manifest.json": {
+    "bytes": 21117,
+    "sha256": "678c8d451908d6ebac4e6e2ff532da00d476c534fa8065f65c169dd0448024a6"
+  },
+  "main/assets/recovery/README.txt": {
+    "bytes": 1960,
+    "sha256": "c19c20b286450b4c1f74eadc454ee106591d8b577c2b2c7bf8b6d0c73ad09884"
+  },
+  "main/assets/recovery/satellite_generic.svg": {
+    "bytes": 14551,
+    "sha256": "42ef4fcb6f22eab9b3db95fdcb6db35fe631c8ea43b079e270b67851f0193eeb"
+  },
+  "main/assets/source/maritime-laker-profile-art.png": {
+    "bytes": 699072,
+    "sha256": "a037f87e9f5d78c155f86d2fadcc498b189e72b0767a1803a940aa1667e6c89f"
+  },
+  "main/assets/weather-locked/wifi.png": {
+    "bytes": 624,
+    "sha256": "f6a4285db129a6260178e9e08bc2a57ba5243a6b65cff6ce35597497c5d51d69"
+  },
+  "main/assets/weather-locked/wind.svg": {
+    "bytes": 281,
+    "sha256": "e1eb2fbef0cd90d75b4b650615da7826d75027ba3ec218cd23d99cbb5c60e973"
+  },
+  "main/assets/weather-locked/rain_forecast.png": {
+    "bytes": 1056,
+    "sha256": "835d57afacf199ad8155d9fdc01dbb22770d7c391e885ccf0b0767056b3667d2"
+  },
+  "main/assets/weather-locked/sunrise.svg": {
+    "bytes": 281,
+    "sha256": "3a47689d25ca4737cb916f587e1759be51ffd99282aab355f3e2af8ab6913b23"
+  },
+  "main/assets/weather-locked/snow.svg": {
+    "bytes": 508,
+    "sha256": "b2bc3ea7940a04ba8372e220193f7a5d3c6c6b5edf242575fbaf1e7c9bd5ed94"
+  },
+  "main/assets/weather-locked/bell.png": {
+    "bytes": 689,
+    "sha256": "6aec0e46d9316a1371e49eb392aac376831206f7245b35b25f4ee7b810c20de5"
+  },
+  "main/assets/weather-locked/fog.png": {
+    "bytes": 2789,
+    "sha256": "4826bb13e328cee5cffdcbf2d7d8d328f1a8ca42f0c51b2319659c530cf0922a"
+  },
+  "main/assets/weather-locked/clear_night.svg": {
+    "bytes": 181,
+    "sha256": "1197f5baf70bfbdb5e75b2451b46b1b6376f55e059727a681bd23e84c6279d79"
+  },
+  "main/assets/weather-locked/partly.png": {
+    "bytes": 3946,
+    "sha256": "40560dcb0c1ac7b0e83cac662f01554dd4245e33db347d7f22e16b63a3bf3ed7"
+  },
+  "main/assets/weather-locked/unknown.svg": {
+    "bytes": 267,
+    "sha256": "425c423be2f54ef42f43b122d502d15e58cf8616c1501b5b9fbd3d1d1a1e43a5"
+  },
+  "main/assets/weather-locked/unreported.svg": {
+    "bytes": 214,
+    "sha256": "1af30911af879168eda37e98f715335689bde35758f4661c72a5e92c5090d1e0"
+  },
+  "main/assets/weather-locked/unreported.png": {
+    "bytes": 276,
+    "sha256": "ff3d8a4b37ee13076e64e80914dd52ccdeb73c8be63637aa83a010c2665c52de"
+  },
+  "main/assets/weather-locked/partly.svg": {
+    "bytes": 983,
+    "sha256": "f8da47394dfee636c7807d50b30e328094dae8a7f4ef5d204855a65c45cff994"
+  },
+  "main/assets/weather-locked/unknown.png": {
+    "bytes": 1608,
+    "sha256": "eb5809c91bba332e81f67d0a60876af192923ee52ce0165da0392f4cd801a2e1"
+  },
+  "main/assets/weather-locked/clear_night.png": {
+    "bytes": 2364,
+    "sha256": "9d18ca0a97ab0aaa97e4df20d1b1f832e40b8647e9be4f35944af3a9f62ba4b5"
+  },
+  "main/assets/weather-locked/fog.svg": {
+    "bytes": 389,
+    "sha256": "d699a77794a9ae577033092c79a6e7586bc7e5e69666ff892265fdc9dc6f9861"
+  },
+  "main/assets/weather-locked/bell.svg": {
+    "bytes": 298,
+    "sha256": "7610cffa622742161f607a8faab7e85e00ff7adf07ca54b018e79fe274e7b1bc"
+  },
+  "main/assets/weather-locked/sunrise.png": {
+    "bytes": 700,
+    "sha256": "4e803e30847e6b31fb1e002a55705b3613dda4897e172c59666fb72788361975"
+  },
+  "main/assets/weather-locked/snow.png": {
+    "bytes": 2961,
+    "sha256": "d6a031d840325d415c3e95cecc2157c297e9be3f60c2e4489bd629a6c0d9fade"
+  },
+  "main/assets/weather-locked/rain_forecast.svg": {
+    "bytes": 478,
+    "sha256": "9325eb6f5ea837c2106131f06980ace80a7607a797b9f9d18d411a424a297bd5"
+  },
+  "main/assets/weather-locked/wind.png": {
+    "bytes": 859,
+    "sha256": "b832064280989d4bd975727d358c458640d20d9d10731b97af1487655a93f393"
+  },
+  "main/assets/weather-locked/wifi.svg": {
+    "bytes": 297,
+    "sha256": "6160360cb183f249b34893ce4d7aecae595889302524f5a3f0ae8848bb77b721"
+  },
+  "main/assets/weather-locked/storm.svg": {
+    "bytes": 309,
+    "sha256": "c69153c348f9c0c7a81ea209961584e886b413ca350cff39f2585b96e68a2cab"
+  },
+  "main/assets/weather-locked/moon.png": {
+    "bytes": 880,
+    "sha256": "c6ca1a82df832202aff676d427eb65a97d748d6581d05317678f7e1d8a6310a9"
+  },
+  "main/assets/weather-locked/rain.svg": {
+    "bytes": 474,
+    "sha256": "0875d9008832a43c3472500922bb989a92af0affa335614dc46140a7c03eca2d"
+  },
+  "main/assets/weather-locked/partly_night.png": {
+    "bytes": 3341,
+    "sha256": "a4f87a9e179383060931661b8397ff482b9f4306c329b63fd1aab3a8b32d4a2a"
+  },
+  "main/assets/weather-locked/menu.png": {
+    "bytes": 210,
+    "sha256": "3855ebfb571d18a4885d8a536632b2731bfa0f7bdb9d184314a1373e33ccc69c"
+  },
+  "main/assets/weather-locked/humidity.svg": {
+    "bytes": 259,
+    "sha256": "9c12dd625686705a54e4e23879661f7b53f9a9773843a842c05eaa252ae344cc"
+  },
+  "main/assets/weather-locked/cloud.png": {
+    "bytes": 2678,
+    "sha256": "56291afea386daca7a0399053fbd2bd816ffb6c590caf43cef0619c675ee4224"
+  },
+  "main/assets/weather-locked/leaf.svg": {
+    "bytes": 268,
+    "sha256": "b4b12dda81f0a367ad2cfe8fab983af1fa3f91701ad0a7fbc23772981a94767c"
+  },
+  "main/assets/weather-locked/sun.svg": {
+    "bytes": 736,
+    "sha256": "dea4e0bbffdd8952721e7314246ecb86ecc83a52626e35c8453340c6fdc42f9f"
+  },
+  "main/assets/weather-locked/manifest.json": {
+    "bytes": 3340,
+    "sha256": "933b4d5419420a2da813caf40414d6ef205840dbced95d1f85d1ed3e5fc08f81"
+  },
+  "main/assets/weather-locked/sun.png": {
+    "bytes": 2580,
+    "sha256": "d852d705bfdcaaa91cd0fba488800dfcd4cbc62cecca09483db2d720fa46a584"
+  },
+  "main/assets/weather-locked/leaf.png": {
+    "bytes": 1648,
+    "sha256": "4af497a73c8b43b4ed097b9df0ee2577ac37c461380d73a3ef10ef9669637276"
+  },
+  "main/assets/weather-locked/cloud.svg": {
+    "bytes": 245,
+    "sha256": "89f842ae31ba767bc1103fcbe78329506ce8c176a8422131dbcee8aaec5b1ba5"
+  },
+  "main/assets/weather-locked/humidity.png": {
+    "bytes": 1069,
+    "sha256": "7d071b8148d6b52c8a0b85b2ea96d04094e467472c412eea5a6342edff17ba58"
+  },
+  "main/assets/weather-locked/menu.svg": {
+    "bytes": 226,
+    "sha256": "f4576c50156e9fc2a0931e910de8a8e38fcd5bf42d5cedb4ac0b8433f9638230"
+  },
+  "main/assets/weather-locked/partly_night.svg": {
+    "bytes": 376,
+    "sha256": "636ce97685f83416acdcb1d642c407b7d66fc91557486ce39e7389205314120e"
+  },
+  "main/assets/weather-locked/rain.png": {
+    "bytes": 3224,
+    "sha256": "45639a4c1039ffa4f42c6bccbffc49e0f1049f80dbc126a8d896b6241594bfa8"
+  },
+  "main/assets/weather-locked/moon.svg": {
+    "bytes": 259,
+    "sha256": "d1f6fa5a96bd4cb5971b7734b34fe96e7e891b036be1436edc6929e1a5525751"
+  },
+  "main/assets/weather-locked/storm.png": {
+    "bytes": 3257,
+    "sha256": "6210808ccbca9246eec2becbfed1c143565c551a374de3398940d4ef03325762"
+  },
+  "main/assets/aircraft-geography/countries.geojson": {
+    "bytes": 838726,
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f"
+  },
+  "main/assets/aircraft-geography/provenance.json": {
+    "bytes": 859,
+    "sha256": "7138a2d40078d44f69c21e54d65d70b68904403def57767982ab2c5afe92af86"
+  },
+  "main/assets/aircraft-geography/README.md": {
+    "bytes": 1210,
+    "sha256": "d9436e91e4e658c5ee499010fec8814124c2813711adcc437a1b4471a042e1b5"
+  },
+  "main/assets/aircraft-geography/states-provinces.geojson": {
+    "bytes": 2325694,
+    "sha256": "69a0e06e640b2d505858ae1cb63034e4677f3000b35a98e16312932b98c426b9"
+  },
+  "main/assets/mission-editorial/traced-geometry.json": {
+    "bytes": 1441,
+    "sha256": "38a15b8c36b80931adde8401b67b9df83ff5656a967fd6398bcd1b2c99ff272d"
+  },
+  "main/assets/mission-editorial/satellite.png": {
+    "bytes": 3241,
+    "sha256": "6d12d2e2e556887e6983b5962b595a2827ed8c4e052d2c48c42cc650eee56932"
+  },
+  "main/assets/mission-editorial/radio.png": {
+    "bytes": 2801,
+    "sha256": "3aef9bd501feda7540d52a3000623b103c7e71ada207fd5ce9479f60a067da19"
+  },
+  "main/assets/mission-editorial/ship.png": {
+    "bytes": 1211,
+    "sha256": "0a3c2a5958c4005d6537d451eb930002435dfc9b18cfe15bef4c5eb38ff3df75"
+  },
+  "main/assets/mission-editorial/ship.svg": {
+    "bytes": 3410,
+    "sha256": "a765f68ecadd10836503aac2ad8cee56bbefef128bfc3f0f54e83759488470f6"
+  },
+  "main/assets/mission-editorial/satellite.svg": {
+    "bytes": 12791,
+    "sha256": "73e7d06a1a69b29ac57a2e04d3f1dd9f672ceb6390a26b94ed1755baf0420673"
+  },
+  "main/assets/mission-editorial/radio.svg": {
+    "bytes": 11370,
+    "sha256": "cee3fe08b6660ebb7a9ec62833f79587ff4555a32b79a9dc79dd923dffc8562d"
+  },
+  "main/assets/mission-editorial/cloud.png": {
+    "bytes": 2442,
+    "sha256": "f7a92372fc34aa0314511123a3de9a79238cf58ec0f72c5d3841068762dfcd28"
+  },
+  "main/assets/mission-editorial/manifest.json": {
+    "bytes": 1946,
+    "sha256": "5915849b6daf4d7a12d939ba27f33770ca35f46d5e5766b576e13ac792011184"
+  },
+  "main/assets/mission-editorial/aircraft.svg": {
+    "bytes": 5703,
+    "sha256": "a78b470382b4bbf88e61cad6cb38ad0a79dc11f2c33e091c2f2f7ac8def13918"
+  },
+  "main/assets/mission-editorial/aircraft.png": {
+    "bytes": 1686,
+    "sha256": "5405efa285b7b8e31d35638e6b4cf7e8b962627fbc1ea60120f0e044d79b2346"
+  },
+  "main/assets/mission-editorial/cloud.svg": {
+    "bytes": 6796,
+    "sha256": "f9a0804383c730627ac653855373ef02ca6ccab2536019da0c35675ca710e007"
+  },
+  "main/assets/recovery/aircraft-hd/crj.png": {
+    "bytes": 567252,
+    "sha256": "803559619ad70a562f77b04b271515e7c9b3d9fb4003f9843788d25e44418c95"
+  },
+  "main/assets/recovery/aircraft-hd/embraer_ejet.png": {
+    "bytes": 695248,
+    "sha256": "62cdd7bcb733ae2251e9698908191662d655c75b905088eb2cae366950540981"
+  },
+  "main/assets/recovery/aircraft-hd/dhc6_twin_otter.png": {
+    "bytes": 867779,
+    "sha256": "3642373c41fa5d6cfea5c48a067cb4668d72f09b7c5fe55a7b848279da31b8ea"
+  },
+  "main/assets/recovery/aircraft-hd/beech_baron.png": {
+    "bytes": 1205010,
+    "sha256": "fa4bb6419e3670d90ddcc9bdccb962938b8f2240617198c3aa00d015b756b2da"
+  },
+  "main/assets/recovery/aircraft-hd/piper_seneca.png": {
+    "bytes": 835209,
+    "sha256": "4f8963c5b4b00822a773f053284056381f7ba0d480d80631b4185dc6cba7aeba"
+  },
+  "main/assets/recovery/aircraft-hd/piper_mclass.png": {
+    "bytes": 836539,
+    "sha256": "74f69f6f514ab6530e9c9d7801c562e85ed831818f2484fde355e9507d66dd33"
+  },
+  "main/assets/recovery/aircraft-hd/dhc2_beaver.png": {
+    "bytes": 857989,
+    "sha256": "9d0dd4d4cf044ff21bd7b1000525c58666d839178590ea622c5527b148f19b38"
+  },
+  "main/assets/recovery/aircraft-hd/turboprop.png": {
+    "bytes": 626680,
+    "sha256": "ce1ef7e454b53017bcd4252b3f68bdb0684451cba672433e80920a1e2a23f006"
+  },
+  "main/assets/recovery/aircraft-hd/helicopter.png": {
+    "bytes": 897532,
+    "sha256": "840cc5d5f73bbdfdc3f33d63fbce4eba94542989c4d1de7bbc787dcf95b03f5e"
+  },
+  "main/assets/recovery/aircraft-hd/boeing_787.png": {
+    "bytes": 660474,
+    "sha256": "c350183fd9b1ccdc02268bb4f4bf014647c052822520c9f079333c770d273426"
+  },
+  "main/assets/recovery/aircraft-hd/light_aircraft.png": {
+    "bytes": 900549,
+    "sha256": "6316e0a6ef9151b31172fd324894d9003f73b95788d33c29e81ca979a3f31479"
+  },
+  "main/assets/recovery/aircraft-hd/boeing_747.png": {
+    "bytes": 665299,
+    "sha256": "8322a484e820112e4bf037be47f79b4f2562c000e2bef610c616e63182855819"
+  },
+  "main/assets/recovery/aircraft-hd/citation.png": {
+    "bytes": 646245,
+    "sha256": "73de991f7e9768a51820af7be4f18ca1a72d78b58358514deb00e562d2abf7a8"
+  },
+  "main/assets/recovery/aircraft-hd/widebody.png": {
+    "bytes": 481000,
+    "sha256": "9c36a5b4645672ce41e691df239ffb854e27edf70669742c2ffbab07012aafb2"
+  },
+  "main/assets/recovery/aircraft-hd/cessna.png": {
+    "bytes": 912339,
+    "sha256": "0496a0dac9c86667991383abe78a1fae45148441db56d5eddcb9db00566f9854"
+  },
+  "main/assets/recovery/aircraft-hd/business_jet.png": {
+    "bytes": 542724,
+    "sha256": "5a39890ba5070cd53594a4222fd5f026110324526d89746005d01ee16cc40673"
+  },
+  "main/assets/recovery/aircraft-hd/dash8.png": {
+    "bytes": 616351,
+    "sha256": "024062fe7aea1ec76f4e437efe8bcf9408a0382559b5249f4733ae3446d707b1"
+  },
+  "main/assets/recovery/aircraft-hd/long_narrowbody.png": {
+    "bytes": 568568,
+    "sha256": "32a2bcbe32ba4324adba07b6dbb237ca2204c95750928e18eb823b23289ad337"
+  },
+  "main/assets/recovery/aircraft-hd/beech_bonanza.png": {
+    "bytes": 1278119,
+    "sha256": "ba698b138d695046d6d29b749a9a527b264ee40e62fa5c2c7eaa50f4617cb0c3"
+  },
+  "main/assets/recovery/aircraft-hd/atr.png": {
+    "bytes": 686275,
+    "sha256": "7d13503b44519d60dda5e6b4a9c26a4bc3b28b33bc7e89949f90c6ac68b016a0"
+  },
+  "main/assets/recovery/aircraft-hd/boeing_777.png": {
+    "bytes": 600340,
+    "sha256": "d440efa57a3a695c2b0f65e5758c99ade1d00885399a6c1115c253e9a8cdceca"
+  },
+  "main/assets/recovery/aircraft-hd/beech_king_air.png": {
+    "bytes": 901253,
+    "sha256": "3475bc7518e11ef463ab94081913aff34fd6b9ca5c55a2c2c91b87b74c5e7193"
+  },
+  "main/assets/recovery/aircraft-hd/piper_super_cub.png": {
+    "bytes": 1490276,
+    "sha256": "c71b0fc427b9d889e1931f1bc1d86977fdcb17d7d386d69ba83dd21448a515a8"
+  },
+  "main/assets/recovery/aircraft-hd/beech_vtail_bonanza.png": {
+    "bytes": 857684,
+    "sha256": "ea5d7810f534ae4d98a40612329288a9d5b5d3228b3c369e109e7fe012804ce9"
+  },
+  "main/assets/recovery/aircraft-hd/high_performance.png": {
+    "bytes": 596363,
+    "sha256": "f4c9a8d9a28efd9245b592466d8437c3a7c31d0dbe2ba9d85a57cd14a7b14ed8"
+  },
+  "main/assets/recovery/aircraft-hd/airbus_a350.png": {
+    "bytes": 611657,
+    "sha256": "2b4ae2a9d891f9ba62e24928b72aa1d1bd778b7ab48eaa25f00b922eddfb88a7"
+  },
+  "main/assets/recovery/aircraft-hd/gulfstream.png": {
+    "bytes": 591678,
+    "sha256": "e09070cfcc62deda42afdcbdaa66e4136567ba86bd8e6e7f8513eb571201d1e3"
+  },
+  "main/assets/recovery/aircraft-hd/airbus_a380.png": {
+    "bytes": 723179,
+    "sha256": "08d764435205b6b16a91f5e44c0a4fac16a3a1c564ae209eddb23f5ac124a572"
+  },
+  "main/assets/recovery/aircraft-hd/regional_jet.png": {
+    "bytes": 535425,
+    "sha256": "cf0e660ee185dde5d87543966368d732e9076835627c427eb0d2c79a5b11e26a"
+  },
+  "main/assets/recovery/aircraft-hd/piper_cherokee.png": {
+    "bytes": 837030,
+    "sha256": "8ce699dfd2f79a6cc293aba0feb8de8a21714eec770fd5d0a1459774c12dfaf6"
+  },
+  "main/assets/recovery/vessels-hd/unspecified.png": {
+    "bytes": 1404941,
+    "sha256": "df64d229ade2c2e9f93a30cbfa1bd69e788011285de8ab27aaef6b4d606c0586"
+  },
+  "main/assets/recovery/vessels-hd/tug.png": {
+    "bytes": 1419939,
+    "sha256": "d687eaf481b50d080a577236f83dd8f9f821754406201b6cc6d7c6ad5cefeab6"
+  },
+  "main/assets/recovery/vessels-hd/sail.png": {
+    "bytes": 1034226,
+    "sha256": "ca2bfbbb05845f478968dbf222aee6adedf713af4a95624efa565eca00c939ae"
+  },
+  "main/assets/recovery/vessels-hd/passenger.png": {
+    "bytes": 1475953,
+    "sha256": "d61b11c7e28849facc11a2604122100a8fff1b3e26abe46f2ee436f67683ce65"
+  },
+  "main/assets/recovery/vessels-hd/tanker.png": {
+    "bytes": 1133758,
+    "sha256": "a85d2517dcf4501d19d72cf0958112dda7644317af44af8faa3a7d713fe9b0b5"
+  },
+  "main/assets/waterways/stclair-source/relation-9171413.osm": {
+    "bytes": 297061,
+    "sha256": "af0ae8ac933846eb5e0fd1cbfbcfbd6250234fc513fd5e0a4e068513e242bc8f"
+  },
+  "main/assets/waterways/stclair-source/relation-17868999.osm": {
+    "bytes": 34789,
+    "sha256": "8e29dacefe28a7b1401535961c34cf0cf2666bc3c9419ee531968da4a80dc0b5"
+  },
+  "main/assets/waterways/stclair-source/relation-2824246.osm": {
+    "bytes": 238198,
+    "sha256": "4a3a3eeb0a7815609bf3382b7cbfabaf8e437b893c93b42447173c9cabd22c76"
+  },
+  "main/assets/waterways/stclair-source/relation-4228055.osm": {
+    "bytes": 10254622,
+    "sha256": "465dd59c79a61d4acf8d01534b6fedc8f4ae5ff133a7956c029f0faaac9a3afc"
+  },
+  "main/assets/waterways/stclair-source/relation-2824231.osm": {
+    "bytes": 842282,
+    "sha256": "4e9568999f5f2c74a36c4558358a2a8e9fadfb9a2ea394c9a52efae9f10fed45"
+  },
+  "main/assets/waterways/stclair-source/relation-18059676.osm": {
+    "bytes": 63254,
+    "sha256": "fda092902d1bf684d3a6891f76b7c77b6878a24d774440d82b670c17f0fbf6a6"
+  },
+  "main/assets/waterways/stclair-source/relation-18029805.osm": {
+    "bytes": 55184,
+    "sha256": "f01f51395c6343ea3c3e81e52b6b7c1a6c52f8073cc19bb25de335b4a3d7e6aa"
+  },
+  "main/assets/waterways/stclair-source/relation-4229869.osm": {
+    "bytes": 185439,
+    "sha256": "c9582b8aa5800e4125a2f6c75ee10b7e5e4dff9195d00b3d2627dce621f2a8a4"
+  },
+  "main/assets/waterways/stclair-source/delta.osm": {
+    "bytes": 8483192,
+    "sha256": "7fec16565cb69f259e6f91b36ff453965115a760a6c4de335b2dd873ee47d406"
+  },
+  "main/assets/waterways/stclair-source/context.osm": {
+    "bytes": 8951225,
+    "sha256": "e76d1cadf0c5c7d9775b09f866c712b32f377907d10ae1e29d45232ab20c1d72"
+  },
+  "main/assets/waterways/stclair-source/relation-18071989.osm": {
+    "bytes": 162509,
+    "sha256": "48a3e96e68df533b2930355905168614613a174f59ab7c9290da313dba741f97"
+  },
+  "main/assets/waterways/stclair-source/relation-14349365.osm": {
+    "bytes": 572699,
+    "sha256": "9c70b6d66260a993d24e0ee535576b0d714e6a937683d7daaa98774772082744"
+  },
+  "main/assets/waterways/stclair-source/relation-4229750.osm": {
+    "bytes": 750943,
+    "sha256": "88bc9d15ae5bd3d2bf8c5313a9d4350a628e937d78b18c5f0342894e314918ca"
+  },
+  "main/assets/waterways/stclair-source/relation-11162817.osm": {
+    "bytes": 753648,
+    "sha256": "64f0d606e58a7ceb15236c6561b37d6779c84d46a9bad289b047c81f70143eac"
+  },
+  "main/assets/waterways/detroit-source/relation-19763502.osm": {
+    "bytes": 20920,
+    "sha256": "e90db28c86d1678d0e3ad9cdbdeb6b73935d33dc98627edbe23255f5b3fe12b3"
+  },
+  "main/assets/waterways/detroit-source/relation-7730524.osm": {
+    "bytes": 38080,
+    "sha256": "64d6c3e4349bb217a1e895d8145cdf65630020f9fea19833a647b9ee9ccd82cc"
+  },
+  "main/assets/waterways/detroit-source/relation-5678328.osm": {
+    "bytes": 2125789,
+    "sha256": "82b91e7a0f392a76a6beee5c421d4a9883a2790800a88b6f53b1544cd8ed1939"
+  },
+  "main/assets/waterways/detroit-source/context.osm": {
+    "bytes": 14277776,
+    "sha256": "0b3395cc45b63edb141319acbabfa37f554ed154556e22f846c9331ea0a61de1"
+  },
+  "main/assets/waterways/soo-source/cell-1-3.osm": {
+    "bytes": 1876837,
+    "sha256": "5b9290837cbcdd352a102b26fbf0f53c1976938fa15bc28d178f78d1da3c94a9"
+  },
+  "main/assets/waterways/soo-source/cell-1-2.osm": {
+    "bytes": 3051908,
+    "sha256": "da0dfb5cd77a029b1ed5224ec410764b3aded7050479c9091f085f8e8ea3807c"
+  },
+  "main/assets/waterways/soo-source/river-west.osm": {
+    "bytes": 651886,
+    "sha256": "9c7b29855152a2976ccff04ff35bdec169d17fae3098a894d7dd5861d8a954f2"
+  },
+  "main/assets/waterways/soo-source/cell-1-0.osm": {
+    "bytes": 901110,
+    "sha256": "dd93f09886be04788c991dd05a2617ccef0edf0d3386ddfe150374b0a506548b"
+  },
+  "main/assets/waterways/soo-source/cell-1-1.osm": {
+    "bytes": 2346921,
+    "sha256": "b9aa530eb08a1aaaea8baa0c0f2f870d834b71f398445023867870287340560b"
+  },
+  "main/assets/waterways/soo-source/river-east.osm": {
+    "bytes": 372943,
+    "sha256": "9b1883f5c480174ab8e3bad4576980d2215a5edb581de1834ee58975ca087450"
+  },
+  "main/assets/waterways/soo-source/cell-0-0.osm": {
+    "bytes": 730329,
+    "sha256": "39e17d9e3b85e501da51d19da207f578800fb5ab60b29043e54f9065f2bee1a6"
+  },
+  "main/assets/waterways/soo-source/cell-2-2.osm": {
+    "bytes": 2758941,
+    "sha256": "4c86a23f2e5ec29f31363f85ae7fbc23baae9224fdf083d8d38a3368e464716a"
+  },
+  "main/assets/waterways/soo-source/cell-2-3.osm": {
+    "bytes": 1276689,
+    "sha256": "577adfa382cbf4c118d98422a9c682fcb08b17e9ac9bf268deb59f483cfb1fc4"
+  },
+  "main/assets/waterways/soo-source/cell-0-1.osm": {
+    "bytes": 2922525,
+    "sha256": "424aba43b995d0f4df318e47d08bad3a3e4bade580656e2594d909c4c2764890"
+  },
+  "main/assets/waterways/soo-source/cell-0-3.osm": {
+    "bytes": 2065450,
+    "sha256": "8518507748650f44587259cf90f8d42b39fbc8eba2be559c9b8ccc4aed513c77"
+  },
+  "main/assets/waterways/soo-source/cell-2-1.osm": {
+    "bytes": 1093021,
+    "sha256": "f610e8417646d1768072e04099aa1b4352d2709a192d3a04f672fb0aafcc18f2"
+  },
+  "main/assets/waterways/soo-source/cell-2-0.osm": {
+    "bytes": 317370,
+    "sha256": "f030a11554caa5884af25efcd5dfdd1dc584356885ae7a34fc49523911dfb3ec"
+  },
+  "main/assets/waterways/soo-source/cell-0-2.osm": {
+    "bytes": 3553401,
+    "sha256": "f05e46a8e33202b5e46c987ce78cc48a0b392290acd6cbe2cdcfb21517a3c62f"
+  },
+  "main/assets/waterways/welland-source/relation-1726697.osm": {
+    "bytes": 28710,
+    "sha256": "38b7df0013e3586f4596164dd0f86a6b6f6bb5fe4d6a000a5288846af2288631"
+  },
+  "main/assets/waterways/welland-source/south.osm": {
+    "bytes": 5425345,
+    "sha256": "f41131027f458b67be111e18bd88c6a984f4cb3d596cc0e147706b565bc85d97"
+  },
+  "main/assets/waterways/welland-source/relation-13077048.osm": {
+    "bytes": 26478,
+    "sha256": "606a6d5ff3f300da7aa74e08b27ba09ff5061a04da482619673447451b6e4dca"
+  },
+  "main/assets/waterways/welland-source/relation-1124369.osm": {
+    "bytes": 1188771,
+    "sha256": "87542c038f518186473c96004467055a58d4f06cfb7b3a486eaee01024fd2ffe"
+  },
+  "main/assets/waterways/welland-source/north.osm": {
+    "bytes": 179332,
+    "sha256": "74fbf4f5573d5b77f986596fdc3bcb7760fe3b551e689401b7e0e3f504be6535"
+  },
+  "main/assets/waterways/welland-source/relation-2653111.osm": {
+    "bytes": 142976,
+    "sha256": "e9969bcefad43627d900e026ddb3663cf48f382bfb99618f14ddd2877c144fe3"
+  },
+  "main/assets/waterways/welland-source/relation-1206310.osm": {
+    "bytes": 13226731,
+    "sha256": "14ccfb67f3dd38b766f678377ba5e98cc1dcf4d22f707f79030c75714ae716d5"
+  },
+  "main/assets/waterways/welland-source/middle.osm": {
+    "bytes": 3580771,
+    "sha256": "3c23f7cd3f7f156ce9325c78f8da48dbfef96e90c3014d88887cf6cbccb8a903"
+  },
+  "main/assets/waterways/welland-source/relation-3794578.osm": {
+    "bytes": 63152,
+    "sha256": "50dd4b8aca8cc4ff0b0576af1ab110ec30c77a023694ecb37ef3f7f22ff1f20a"
+  },
+  "main/assets/waterways/welland-source/relation-7762554.osm": {
+    "bytes": 23011,
+    "sha256": "9acc75b335d512cd6dea719583b95a0232d51a9bdb959aa4350777263ddb3886"
+  },
+  "main/assets/waterways/welland-source/context.osm": {
+    "bytes": 10104095,
+    "sha256": "3e6255bf5d01ae5e1b7ac5924079783e9a4c4338aa522c672bccab692b18f143"
+  },
+  "main/assets/waterways/seaway-source/relation-14042253.osm": {
+    "bytes": 691845,
+    "sha256": "cf44782d24b6b4ea98055630f44b80ab600e740bb925bfcff365b9529ad3b3e5"
+  },
+  "main/assets/waterways/seaway-source/relation-14037369.osm": {
+    "bytes": 284888,
+    "sha256": "00c44ec268e335749701cb3a56501353233937fc2c430201e18984e8474f55b1"
+  },
+  "main/assets/waterways/seaway-source/relation-2781223.osm": {
+    "bytes": 36251,
+    "sha256": "15ee4f93355a9a4d0926e06b926cbfddc7148ff6df26ccbaf6b0946f5cb05ff2"
+  },
+  "main/assets/waterways/seaway-source/relation-1124369.osm": {
+    "bytes": 1188771,
+    "sha256": "813d1e09392b6cb27c081f8a304db8dc33f4f8bfd8d60a8d9175060e470014fb"
+  },
+  "main/assets/waterways/seaway-source/mallorytown.osm": {
+    "bytes": 6211653,
+    "sha256": "aa2951108d49f477b81d649935648edf208a7f203b96a40cbad4be0b50cded96"
+  },
+  "main/assets/waterways/seaway-source/relation-2781222.osm": {
+    "bytes": 19851,
+    "sha256": "2db7a81cb17d4ca8f8f91e0969359dae882f3afa7f7a8402cd49dd833f54e60c"
+  },
+  "main/assets/waterways/seaway-source/brockville-part3.osm": {
+    "bytes": 5382324,
+    "sha256": "9eeb2f72d8fb1c014e36a561272840acf6791c9ecf9f9cf7de101b658ef883e8"
+  },
+  "main/assets/waterways/seaway-source/relation-14036016.osm": {
+    "bytes": 382334,
+    "sha256": "fe3058358ff0b2515239a1c0f101f5e234dea71867fbd8bd9f56d6e2402a05e2"
+  },
+  "main/assets/waterways/seaway-source/relation-14045832.osm": {
+    "bytes": 444785,
+    "sha256": "a4888e07a8ced4827c87ad9e5a49b830afef278da3f2c0cef2e8726e775926c8"
+  },
+  "main/assets/waterways/seaway-source/relation-19345321.osm": {
+    "bytes": 60498,
+    "sha256": "92cc395ec27f6df63ada019cd39a4d10da267596f395330775d5af9d4025f212"
+  },
+  "main/assets/waterways/seaway-source/relation-7841728.osm": {
+    "bytes": 8796,
+    "sha256": "e7c65d264400c0a035b0185862dd65fc5e6d0e440cbd3d3fe429e880dd68e72c"
+  },
+  "main/assets/waterways/seaway-source/relation-14029453.osm": {
+    "bytes": 288648,
+    "sha256": "9b41f2b962aabd55ba367364c12102356c8300abe21c78cd5820926bcf4ce603"
+  },
+  "main/assets/waterways/seaway-source/brockville-part2.osm": {
+    "bytes": 16119360,
+    "sha256": "8d8d52b8d37975ccce54f43c5c8fe67c570f511762fc3c28814d9445dfd9b7aa"
+  },
+  "main/assets/waterways/seaway-source/brockville-part0.osm": {
+    "bytes": 2966414,
+    "sha256": "3a2dba12743e059f8dd773ac21c5c7ba7e4750185630041ed8bce4637b4aaebf"
+  },
+  "main/assets/waterways/seaway-source/relation-14031801.osm": {
+    "bytes": 332193,
+    "sha256": "f4a80d8fe0970c1ff30ee192c961179e9801fcc28463b6a87becbb0d624a6898"
+  },
+  "main/assets/waterways/seaway-source/relation-14040791.osm": {
+    "bytes": 159020,
+    "sha256": "68e24e578aed5a1f5233b4e93dbd338447818baf8e6bcdde5ad16d7f99c3217e"
+  },
+  "main/assets/waterways/seaway-source/relation-1231418.osm": {
+    "bytes": 14434,
+    "sha256": "ae69fd985032ffcf357323f3ffa2e102ca84b77da80285acb8403738ff0b36cb"
+  },
+  "main/assets/waterways/seaway-source/relation-14040790.osm": {
+    "bytes": 203397,
+    "sha256": "3648e405e4ed3d2f6f184c305a8adb9f184b4c06f06da26d73f8295d2d841294"
+  },
+  "main/assets/waterways/seaway-source/brockville-part1.osm": {
+    "bytes": 700482,
+    "sha256": "db7fe3de983a43e1637fb3d5e7c13cdd87df0d0c6d7d47c0121918eff8681e71"
+  },
+  "main/assets/waterways/seaway-source/relation-14035280.osm": {
+    "bytes": 259814,
+    "sha256": "462a0d18e4337d4a3145bf174118489e38465804ffe0663c21fd1913d6e271db"
+  },
+  "main/assets/waterways/seaway-source/relation-14048280.osm": {
+    "bytes": 1181833,
+    "sha256": "9478b55bec423a10556fd291481d96ab92773444e0e7d04735a6b0a0ae6346e0"
+  },
+  "main/assets/waterways/seaway-source/brockville.osm": {
+    "bytes": 22970838,
+    "sha256": "734bcae9d804d55285fc39ea1a339b5e539c20523deb25a2857126bb05f35ca9"
+  },
+  "main/assets/waterways/seaway-source/cornwall.osm": {
+    "bytes": 2672363,
+    "sha256": "658b5626f1cfd340d7c8946984e81b89541aa60f7c58006571d3a5a24fcfde0c"
+  },
+  "main/assets/waterways/seaway-source/relation-14052783.osm": {
+    "bytes": 6397,
+    "sha256": "d0eceaf7fa25e2c26e017b451e254a7536f7885d0730443fb2c9937220f79f1d"
+  },
+  "main/assets/waterways/seaway-source/relation-2781081.osm": {
+    "bytes": 64552,
+    "sha256": "0fe482d1bd34e91422f4bc003a409fa7a20ff8514b09516ff42c61c0dd354399"
+  },
+  "main/assets/waterways/seaway-source/relation-2784516.osm": {
+    "bytes": 3867,
+    "sha256": "c18bcdc008e4ae2436f35961a895f30985443a8707e25d21b09e6c6eab47cfc0"
+  },
+  "main/assets/waterways/seaway-source/relation-6122656.osm": {
+    "bytes": 181618,
+    "sha256": "9be6fb2ca75922284d3056ad4d17db1ff4adb45f7a742f07adb8e73476d940b1"
+  },
+  "main/assets/waterways/seaway-source/relation-2781080.osm": {
+    "bytes": 100073,
+    "sha256": "dc796f59da46f0998763cd5bcbe7eaf84a81c1670f49ec74f92ccfab7dd1bb93"
+  },
+  "main/assets/waterways/seaway-source/relation-1206310.osm": {
+    "bytes": 13226731,
+    "sha256": "354aaf8668279b889413a8b04afdbd2bad2c02d924bf52a1ad118d49dbb55d02"
+  },
+  "main/assets/waterways/seaway-source/relation-5454477.osm": {
+    "bytes": 625192,
+    "sha256": "063cfaff213c4b90976a9d67f50a18447ac1ae51af0280b887b86ededa4e6d9b"
+  },
+  "main/assets/waterways/seaway-source/relation-2785599.osm": {
+    "bytes": 18444,
+    "sha256": "503ae8a3c25fd64bed14d41044f39e0d53b4e753442c1b886baba942b3e266f5"
+  },
+  "main/assets/waterways/seaway-source/morristown.osm": {
+    "bytes": 5911658,
+    "sha256": "f7539df09bec277a0de54bb30847505ed205b880097cae810ddb129b4c58935a"
+  },
+  "main/assets/waterways/seaway-source/rockport.osm": {
+    "bytes": 8374869,
+    "sha256": "1c0daf4d8fc8c6979862af7b83d55212c7a40a0fc4b51e85a628a26746d6bdc7"
+  },
+  "main/assets/waterways/seaway-source/relation-2781675.osm": {
+    "bytes": 17596,
+    "sha256": "e47ac77c5085b19d95baaeb31cd1726a78f33b434dabc8017fb28d409be53f88"
+  },
+  "main/assets/waterways/seaway-source/iroquois.osm": {
+    "bytes": 6691854,
+    "sha256": "2734a41061898e2b8fba6d8f850ae3cb67be51c870136e5404d0c400bf3218a9"
+  },
+  "main/assets/waterways/seaway-source/morrisburg.osm": {
+    "bytes": 7321771,
+    "sha256": "5fdd1e6ea4220e5d5d75ccfaa10189c1aa9de78716040594bfe9a0f9c3e1f900"
+  },
+  "main/assets/waterways/seaway-source/relation-11563382.osm": {
+    "bytes": 5735536,
+    "sha256": "9124f016127b65c5c140467e6b1a38f3af58d014a7751317aded7e358025f1d0"
+  },
+  "main/assets/waterways/seaway-source/brockville-part2-part1.osm": {
+    "bytes": 6603193,
+    "sha256": "d4b01ac8e96963776a0e602025fda0d7810c64d607fdb34c5fc712fa136f00a3"
+  },
+  "main/assets/waterways/seaway-source/brockville-part2-part0.osm": {
+    "bytes": 2478620,
+    "sha256": "5702aacf3d9b365aca4e9a2740bbf62cbfcb3fe2c21b6095bd4713ff77953926"
+  },
+  "main/assets/waterways/seaway-source/islands.osm": {
+    "bytes": 4078138,
+    "sha256": "29e29f928e7a4cacf12725e6fc6eb234b0091248bf7bb14b5e6d617d4bd1b207"
+  },
+  "main/assets/waterways/seaway-source/context.osm": {
+    "bytes": 8460908,
+    "sha256": "2307d7df40f555e107648d4ed8314cd47d4ab7dacca0b1c7c2e4ddcbf8ace5b2"
+  },
+  "main/assets/waterways/seaway-source/brockville-part2-part2.osm": {
+    "bytes": 4952392,
+    "sha256": "6b463a8ab213ba03ea8cba3a1d0aa20639996cb80fcc740991f87bc3f4270234"
+  },
+  "main/assets/waterways/seaway-source/brockville-part2-part3.osm": {
+    "bytes": 3285037,
+    "sha256": "d1a2b94c9a1ff687b57264d414ba588112fa46fa2aaa1aafd7a0ceffc4478156"
+  },
+  "main/assets/waterways/seaway-source/relation-19840550.osm": {
+    "bytes": 10762,
+    "sha256": "1484c9bd6b3f95733db0826157ec761ed9412073b2f86173cc469f9bcaebb941"
+  },
+  "main/assets/waterways/seaway-source/relation-14039201.osm": {
+    "bytes": 450059,
+    "sha256": "efa53c92bedd7cc04463d7ea3e0db13ac3ecee456f3e2848e7d4536bd7ae8f9a"
+  },
+  "main/assets/waterways/seaway-source/relation-14062946.osm": {
+    "bytes": 4894417,
+    "sha256": "ff8035446f1391b88ccf106ddcb9a5921626b23f5369be3002543ae4c18a9fa1"
+  },
+  "main/assets/waterways/seaway-source/relation-2781823.osm": {
+    "bytes": 308438,
+    "sha256": "27b329c10d6bb06ab351c064bd807cf9c859c816cc56fc377d820313a00c7550"
+  },
+  "main/assets/waterways/seaway-source/relation-5493155.osm": {
+    "bytes": 17531,
+    "sha256": "94530f15b33f7827cb3dca433ddc6a553c9d0de330c8e580d85e422623003af1"
+  },
+  "main/assets/waterways/seaway-source/relation-1727341.osm": {
+    "bytes": 121936,
+    "sha256": "ecb32cb2d2ed9c8eccec4a60396ab30f11c2c9810e69382783796761d8ebefe0"
+  },
+  "components/sgp4/sgp4coord.cpp": {
+    "bytes": 11674,
+    "sha256": "b89e1ac52d2409e5e601a0cbda16e5e3d0b5f0aed7b14ddba70a47bb4ec0edb6"
+  },
+  "components/sgp4/sgp4coord.h": {
+    "bytes": 1292,
+    "sha256": "e1c8c4c1cfa6261dd98343ad72edd9cb83c97d5d705940e28e6e08a73771fa6a"
+  },
+  "components/sgp4/CMakeLists.txt": {
+    "bytes": 244,
+    "sha256": "55fe58fde6aacd58e37ce4eadc8b6a37ef3018aa4e49db2bbd58f4741e040ec6"
+  },
+  "components/sgp4/LICENSE": {
+    "bytes": 1066,
+    "sha256": "2cb1d5fde9ca1ebab1e23d5f29d2462dcc5532a9cb296cc9ddc8b5d1e3ce9bac"
+  },
+  "components/sgp4/sgp4ext.cpp": {
+    "bytes": 22598,
+    "sha256": "9ffa23bb6e71181df5fa752e726586fc6508a2b204cf8e128c1affa82cbc6a16"
+  },
+  "components/sgp4/brent.cpp": {
+    "bytes": 5462,
+    "sha256": "b0ec909692ce729cf9ee5bcbaf6c7a39774f61fece4a88a65859d8d4d5c351b6"
+  },
+  "components/sgp4/sgp4io.cpp": {
+    "bytes": 12360,
+    "sha256": "7da75591eb2c4ca219cf3ae62a75c742f7e537bdfee9ebefa79ce2ec73cc263a"
+  },
+  "components/sgp4/sgp4io.h": {
+    "bytes": 1435,
+    "sha256": "13109317c552eda72e2be7f9678710a303cfd21e1f15e7d1a5a44bce1bb29a1b"
+  },
+  "components/sgp4/Sgp4.h": {
+    "bytes": 61,
+    "sha256": "878e52ad1c32a9a9ea9b86f5d3954dd84876a1aa32fe7a0a1cb652be5bf1b664"
+  },
+  "components/sgp4/visible.h": {
+    "bytes": 546,
+    "sha256": "878b1bc483abcda6bd72e5b1dab439dde3507e51906a586e677e23976606fd08"
+  },
+  "components/sgp4/sgp4pred.cpp": {
+    "bytes": 8002,
+    "sha256": "ffa4a2cddfd7e2bc8e96a4313f2762c571ee9e09e09fa542fa62d5db59039196"
+  },
+  "components/sgp4/sgp4ext.h": {
+    "bytes": 2075,
+    "sha256": "f3a0eff3268296c839c5830c59e524dfb9f3a1b1a1eae3c723ad9517c6c7b8ab"
+  },
+  "components/sgp4/visible.cpp": {
+    "bytes": 6809,
+    "sha256": "31691a24870b74f89a688e1ccba09b63516368a85a87c9c86b9fb2df476ebcb3"
+  },
+  "components/sgp4/sgp4unit.h": {
+    "bytes": 4158,
+    "sha256": "c1f841cf380bc60a8868c20467b4724d21f094a43e8331c2f59d80e3486a2352"
+  },
+  "components/sgp4/sgp4unit.cpp": {
+    "bytes": 73131,
+    "sha256": "b482b692c6c1405c65c91ebd0995dceb1016e54efd0c069d9c5e509424ad7391"
+  },
+  "components/sgp4/brent.h": {
+    "bytes": 838,
+    "sha256": "bbce60dd47d6e5a40192f39b95ac8b2a54d7fd7f0848a3706f102251494e7c9a"
+  },
+  "components/sgp4/sgp4pred.h": {
+    "bytes": 3344,
+    "sha256": "acab0178ad6bcad5a99e3174e7217d98cbd42a52ac434024b546cb4a0b2c5f3f"
+  },
+  "test/host/generate_weather_locked_art.cjs": {
+    "bytes": 4865,
+    "sha256": "5d10103cf22a4efc47ff72338c2d584d8000954604310e0520a98ca424e1844c"
+  },
+  "test/host/test_hf_directional_antenna.c": {
+    "bytes": 5016,
+    "sha256": "e4b235f3a1d0a9a7a0e8fb1936941678ec268f690792a886a17f3ff3ccbded10"
+  },
+  "test/host/prepare_maritime_overview_art.cjs": {
+    "bytes": 858,
+    "sha256": "d25eabd3d18162ecb50a2d11e439135052420e4b99041b5b0f98e7b5f3235f6c"
+  },
+  "test/host/run_hf_diagnostic_worker.sh": {
+    "bytes": 1551,
+    "sha256": "924d0f00efcdf785a354b6379878ac9313f7e2df6941c2b6182e94b3cc4e639f"
+  },
+  "test/host/waterway_map_catalog.py": {
+    "bytes": 2438,
+    "sha256": "f1050c8cc0f4161c1ed58a4b3688d8e55043a54110a5bcc4fee75e39b0e38240"
+  },
+  "test/host/test_hf_grid_layout.c": {
+    "bytes": 2738,
+    "sha256": "9718959c54d5c08d46b87d3aebb407e8e8df8ed1cec3ee6a993be3edc6ee62cb"
+  },
+  "test/host/test_contact_history_worker.c": {
+    "bytes": 10813,
+    "sha256": "98b5e4fd6052d46510c83bfe02dd67d98d078a2c2fcd6f9f88ac972fe87b3d81"
+  },
+  "test/host/ITU_FEASIBILITY.md": {
+    "bytes": 22117,
+    "sha256": "9d549819be741efdc9b6a16c5a05a34ac02269354d88785726c783a714a20e76"
+  },
+  "test/host/test_satellite_radio.c": {
+    "bytes": 946,
+    "sha256": "47146238bc2d701712c5de65949485879bdbad9b6387a39bda51dabdf4bfa3c3"
+  },
+  "test/host/compare_editorial_recovery.py": {
+    "bytes": 5724,
+    "sha256": "f40d7b5193c20dc5ac4bb1489f0d7f0805b3e96d7e6c7286256e79eb53a0ee91"
+  },
+  "test/host/test_aircraft_year_store.c": {
+    "bytes": 3699,
+    "sha256": "ae815ce42478e626c2ebd99d055544c2a477a7fe058b55c3fe1b1908206fecf3"
+  },
+  "test/host/test_aprs_cache.c": {
+    "bytes": 1409,
+    "sha256": "e56d8953197ae00953b23ade951f83183a1d1d0b4494f1d055ab2920ab51f23d"
+  },
+  "test/host/test_pota_recovery.py": {
+    "bytes": 4488,
+    "sha256": "2f1c4d7c8ed8cb20b9a9a439aefb4a281dc420f2830dae46811d64ba5ef44d14"
+  },
+  "test/host/run_editorial_recovery.py": {
+    "bytes": 1992,
+    "sha256": "36bad4ee3ee5283c7dc71b2f59bbf03e10915712c44e1fb9c4452d2ef237e60e"
+  },
+  "test/host/test_psk_xml.py": {
+    "bytes": 3207,
+    "sha256": "796d61e63650f7bb72b973979aa80efa742dd624110983446332b87ae757f1c5"
+  },
+  "test/host/test_hf_request.c": {
+    "bytes": 6910,
+    "sha256": "15a8cf607eb5b557ddd676dd77c472020b7b9fc8b3a749168f1fe5956b7be2d4"
+  },
+  "test/host/hf_fixture_trace.h": {
+    "bytes": 149,
+    "sha256": "c925cc032ecec184c8ec75e3b8787512f5abdf50f241a6a60d44f6058fa7ff7d"
+  },
+  "test/host/test_health_models.c": {
+    "bytes": 1071,
+    "sha256": "313a338873ae78c94c04794881c21d858fc117167f81aa6901ab9566c3babe2f"
+  },
+  "test/host/test_pota_history.c": {
+    "bytes": 6302,
+    "sha256": "84efec5c1920e72d2db4b4447052416ad08f97dfd7b4bfad81e80f7533862370"
+  },
+  "test/host/compress_shared_fonts.cjs": {
+    "bytes": 2524,
+    "sha256": "40d26fd29dc37be948d665f32e7cea6e14a0fe3d27573d9fe7cd234770420aeb"
+  },
+  "test/host/test_ham_alerts.c": {
+    "bytes": 5210,
+    "sha256": "3c6ce2435bc1da2b75daa9dd6429985811232bf7080dc826ed7d0b0bb8446ab7"
+  },
+  "test/host/test_pota_public.c": {
+    "bytes": 4294,
+    "sha256": "913eb9c5d8a5572989995e8f04ec55bd3aeb876a1f885b97416a8c82b4bd0e1e"
+  },
+  "test/host/test_pota_qrz_history.c": {
+    "bytes": 4272,
+    "sha256": "75b01008ec8e06ed2d44b569d754ad29761c4cd2b9220c84488f433427226630"
+  },
+  "test/host/test_reach_publication.py": {
+    "bytes": 894,
+    "sha256": "c7ca44fe8e28f413f9bda5a732c1a4c3679e0eb02f95ecc5c5d143156477eae5"
+  },
+  "test/host/test_maritime_live_gateway.py": {
+    "bytes": 2056,
+    "sha256": "d7e8e4b7493904fe8f8838fe0af329abd4528acc99c3af190182af93f20f0247"
+  },
+  "test/host/run_next_polish_models.py": {
+    "bytes": 1460,
+    "sha256": "b88a9cd3055082fb8cf0e0d613f9732aedad9d42abb706d15e82048ac1c98583"
+  },
+  "test/host/rebuild_logbook.c": {
+    "bytes": 3337,
+    "sha256": "9783f407147d922899b26b816bdcc2a177e3faade3406c72755a83d7506fcafb"
+  },
+  "test/host/hf_antenna_preview.py": {
+    "bytes": 2637,
+    "sha256": "1de3e4ed901285c06d674c92f75fd7fe60e20779cabe03ba4f1795127f6fdd7c"
+  },
+  "test/host/test_hf_multiband_reader.c": {
+    "bytes": 1977,
+    "sha256": "1a1a24fc72e0baefe9c6ce258e07153091c0d61ee206b62762e6ce69d9638f48"
+  },
+  "test/host/generate_great_lakes_map.py": {
+    "bytes": 1744,
+    "sha256": "9fda5c3020aa0120c6c179c301fb3a23443e6514d273e91e349d5ea0fe19058a"
+  },
+  "test/host/test_hf_pilot_check.c": {
+    "bytes": 6804,
+    "sha256": "5df54a804240e26a2318a969308269f13eef46bfdf8e5a20f76b977bc172e87f"
+  },
+  "test/host/regional_editorial_palette.cjs": {
+    "bytes": 366,
+    "sha256": "6114e1ab00c475d5732afa1a770263739302d252d6994cf0e159841703e3bd8e"
+  },
+  "test/host/trace_rf_editorial_art.py": {
+    "bytes": 3424,
+    "sha256": "f042284c427d8d987d382a893c5476524eb862a2ccb10a6f48053057d703e03d"
+  },
+  "test/host/run_detail_refinements.py": {
+    "bytes": 2850,
+    "sha256": "e0c22078efaffd6a2e2cf6640d378c7a29b0184447e80433b8221b65cf37fc43"
+  },
+  "test/host/render_borderless_gallery.py": {
+    "bytes": 2149,
+    "sha256": "e3ef48b8d1affb1e5f27898768484541cf457f95b74030d802f8a8021582de2d"
+  },
+  "test/host/test_spotting_edges.c": {
+    "bytes": 3427,
+    "sha256": "1d047b0ea96c8a48089b4a074fc5849e5b6c4cdbc9cbd3581864dbfc6d39e711"
+  },
+  "test/host/capture_panel.py": {
+    "bytes": 2219,
+    "sha256": "49e0e3e8670c9f2de2849dce38c5b54eb84e76f61b5197e5423b0a6e89371828"
+  },
+  "test/host/download_waterway_gap_sources.py": {
+    "bytes": 2510,
+    "sha256": "412abad6af157b8919457683f9e3e80d3333dd72435b0a3668e3400305019a7c"
+  },
+  "test/host/test_hf_mode_policy.c": {
+    "bytes": 1430,
+    "sha256": "11ccc7e39e892812b4ce9c393d0983f20969dba182626131a13ab1f384a388e9"
+  },
+  "test/host/package_detail_refinements.py": {
+    "bytes": 4338,
+    "sha256": "8cbc6a706f0549de28e3a7930d7eb26786792a1cf4fef37e2d5437e40c425559"
+  },
+  "test/host/test_aprs_map_style.c": {
+    "bytes": 5021,
+    "sha256": "2105aa3bebfc99e93b601008f21b31ece91f79eabc8d4e9f36f766bf99ba4baf"
+  },
+  "test/host/test_hf_antenna.c": {
+    "bytes": 5837,
+    "sha256": "246887eeeb9aeb5a11e8b261b9bbbf7c8f9d4b75cba4585793106a63a72a48d8"
+  },
+  "test/host/package_overview_fidelity.py": {
+    "bytes": 6671,
+    "sha256": "7582b279a1d71291f758227027fc79c32178b00352ac1727868c5c66093ed88f"
+  },
+  "test/host/test_hf_directional_snapshot.c": {
+    "bytes": 3987,
+    "sha256": "225f360b1afc8dabf9a344c5713ac306f3b959eff11b622a04eec910b5114979"
+  },
+  "test/host/test_pota_official_service.py": {
+    "bytes": 4004,
+    "sha256": "43601856b0a9d99204ba5532b71535509e526b50ddb21651cfe8b6c531bda175"
+  },
+  "test/host/render_ham_art.cjs": {
+    "bytes": 2128,
+    "sha256": "48d5f44cbb68ed95c055662161c98a32d82dc47e45eb3ec3526bd925d7b4c05c"
+  },
+  "test/host/test_spotting_alert_worker.py": {
+    "bytes": 4148,
+    "sha256": "47b6efdf6175e5deaeaf9fe01a8e9b4c12ca2cb5ad4c50392b92ac9b7e5c417e"
+  },
+  "test/host/run_health_map_checks.py": {
+    "bytes": 1494,
+    "sha256": "9dd635dc8f42b10b0fcf9ca791386ee16c818217d983c48a5d6100982f32c8a6"
+  },
+  "test/host/audit_display_cache_safe.py": {
+    "bytes": 4414,
+    "sha256": "e648305d9d72331cfa626e49b7a378add57d180ada3fe285f639d78f971e0610"
+  },
+  "test/host/run_overview_fidelity.py": {
+    "bytes": 2894,
+    "sha256": "970a45cc30c70da17fab89c95bd25378266602184aba363952ef1dfe4971aa02"
+  },
+  "test/host/test_spotting_memory.c": {
+    "bytes": 1306,
+    "sha256": "a6a1b855d229b0f56d3734c4923962e5fa046e17c0853330d649f49213aa1f83"
+  },
+  "test/host/test_aircraft_geography.c": {
+    "bytes": 1765,
+    "sha256": "c0ab11b330ec45a22abb81b0cee107321caa42719a31bc247f40b8b5a876fcd5"
+  },
+  "test/host/test_pota_account.py": {
+    "bytes": 20431,
+    "sha256": "9023e38a10f8c917c1b423db6ee8e865c48803d7188158079fdf154aa0e8d68a"
+  },
+  "test/host/test_hf_height_preview.py": {
+    "bytes": 2591,
+    "sha256": "78b6ff18d66d91c44d6624182bfdee3dc646b0556366b40c65e11647537c2e96"
+  },
+  "test/host/test_satellite_overview.c": {
+    "bytes": 1107,
+    "sha256": "4350ea295b46ab5e294619547847b49c108db6fb15be7fd0913822f8387c95e8"
+  },
+  "test/host/test_aircraft_watch_model.c": {
+    "bytes": 2328,
+    "sha256": "5825707e8f48f01aad003c6a3ede2ebb0ed1c371da181ebe87e24a02b31f3ad4"
+  },
+  "test/host/test_hf_asset_verifier.c": {
+    "bytes": 3246,
+    "sha256": "0484883675d231e1135d0b55e7c33ada080bc44c63c665f9c5a1cd62eeecab31"
+  },
+  "test/host/test_hf_antenna_selftest.c": {
+    "bytes": 1196,
+    "sha256": "ec8f165b3062e51f782009377db5439f35461031f013489f374916e3767ff24d"
+  },
+  "test/host/generate_editorial_widget_fonts.py": {
+    "bytes": 2920,
+    "sha256": "07befd7888110d13de7cb54ab0ba11e99f96bc9e261ce09bf09ab431c9f0ddfd"
+  },
+  "test/host/download_soo_osm.py": {
+    "bytes": 944,
+    "sha256": "c6d99aea9b77b27067e272b10adfd6757668c5a479aa7edf67f12b6d3100a79f"
+  },
+  "test/host/prepare_waterway_preview_points.py": {
+    "bytes": 1332,
+    "sha256": "2b34671203cda3a8fbb1c56f08732568ac272b5e80357bd12ef68f05e376e88e"
+  },
+  "test/host/test_wsjtx_contact_state.c": {
+    "bytes": 2653,
+    "sha256": "fde07a7642d7d3871eba24384577d0d302e1f972b1b7c841843d9d156503b984"
+  },
+  "test/host/hf_azimuth_preview.py": {
+    "bytes": 3223,
+    "sha256": "328ec267c384cc6b3eff0fedd393325b50c19fcc4702d6449f6bbc41b70a79d6"
+  },
+  "test/host/test_adif_service.c": {
+    "bytes": 3577,
+    "sha256": "bd8c780c04cd6b0bdf9cdaa4efbdb95c8c9ecc09520e2497586e512330a78ae4"
+  },
+  "test/host/test_reach_publication.c": {
+    "bytes": 2844,
+    "sha256": "7d8d5a15fad0ca3a6a3b498fa9974bbbd37c680f1fb3874a7187525adde7783c"
+  },
+  "test/host/generate_weather_locked_fonts.py": {
+    "bytes": 4111,
+    "sha256": "781e479dfde6facea23d50a7b80cd8803d468664589540e103b3aba9e06c444f"
+  },
+  "test/host/download_seaway_final_section.py": {
+    "bytes": 2211,
+    "sha256": "9ec94f68c368dcf67216bda7dce6e4d1717078d68986eaa1d554dc1323ce1946"
+  },
+  "test/host/download_waterway_sources.py": {
+    "bytes": 1328,
+    "sha256": "11649d9991a46fa2458aefcd25c96df74b226945ed2566bdbd69f9404fdcfdcd"
+  },
+  "test/host/test_spotting_config.py": {
+    "bytes": 3630,
+    "sha256": "77dd46d27e3938541b5f94d0eb3757c12e78f58681eb6a0018f1e87d9d08c4eb"
+  },
+  "test/host/hf_band_preview.py": {
+    "bytes": 4123,
+    "sha256": "ac28ba8112dfed6ea0fc8dd8bc9dd82701d6b73ace68fe2725e23698b665e4c3"
+  },
+  "test/host/test_hf_diagnostic_worker.c": {
+    "bytes": 6953,
+    "sha256": "172e0c079570a9c91ad5fb28fb8c352b494d547aebc21e53ffe077cfacdc6bf3"
+  },
+  "test/host/finalize_editorial_recovery.py": {
+    "bytes": 16902,
+    "sha256": "24865fe9c4d22bea0b794aa8f0c883322caefafa74893156a5f7491cc9f760e8"
+  },
+  "test/host/test_hf_nec_patterns.py": {
+    "bytes": 3538,
+    "sha256": "3038a227d00d968c304ee2fd732fa526c2bb2cf00b0042e3905d040ff189ac44"
+  },
+  "test/host/run_fleet_background.py": {
+    "bytes": 1042,
+    "sha256": "84f02eaf1dbed33493ec17c6767dac27dfa910d239c76ddbe3f991c09eb1c72e"
+  },
+  "test/host/hf_multiband_audit.py": {
+    "bytes": 3340,
+    "sha256": "8dce5830d312c54a2d2aff6f05c63e229202ba5fe42e958c4c70e721d74584de"
+  },
+  "test/host/test_hf_antenna_settings.c": {
+    "bytes": 4400,
+    "sha256": "4dc91fb30d58a8adf21a4d35510d2ca88a9f4470b9baad6b3188ee7815055df1"
+  },
+  "test/host/generate_rf_editorial_art.cjs": {
+    "bytes": 1489,
+    "sha256": "7cdf7059b55c1e0a47ac816b9beb98f18dc6d4893f72cecf815230fe7433d911"
+  },
+  "test/host/capture_panel_passive.py": {
+    "bytes": 1823,
+    "sha256": "1e0743de0b62b3436116a0053c96590ac4d6734cdb994f362c0114e479edefe3"
+  },
+  "test/host/test_solar_history_storage.c": {
+    "bytes": 4246,
+    "sha256": "b9c2a90888578c4f88d7990599f8d57115c4cb97730d532b9a0a71ff3d9794ed"
+  },
+  "test/host/run_borderless_ui.py": {
+    "bytes": 214,
+    "sha256": "e39498b7bb866a0afdf93a5d60230edf94678d0a8b2c4bafda6275207b64756e"
+  },
+  "test/host/test_logbook_stats.c": {
+    "bytes": 2804,
+    "sha256": "895a97fbacf6f4c026465b9b2961b56f746f819fef62d6d0a1f576fd41a1d5dd"
+  },
+  "test/host/run_next_polish_ui.py": {
+    "bytes": 1988,
+    "sha256": "951a11ac25df83a35e2a8134d0178d79cc4c34ca918475c82cc6312de8cd4bd5"
+  },
+  "test/host/test_spotting_endpoints.c": {
+    "bytes": 1151,
+    "sha256": "76a393cf293a5862dda0a9e9c6322ef2b56f091d4a1f058d6431d90ce0cc88c1"
+  },
+  "test/host/test_contact_storage.c": {
+    "bytes": 2482,
+    "sha256": "e0cea2bfe2746a5d2cb3bbe23bad438349c8a9abf9192de5a821b906e0830cbf"
+  },
+  "test/host/test_hf_model_settings.c": {
+    "bytes": 2722,
+    "sha256": "527035cda20290323e6c0bc006ac516ff97a167ae5e462a0fda07fc74d6a3ea5"
+  },
+  "test/host/test_hf_variability.c": {
+    "bytes": 5000,
+    "sha256": "9726199857e55cbd198dc1f9d2285e2ecdba3a9f6271e163ec169bba504b4bea"
+  },
+  "test/host/test_hf_pilot_inspector.c": {
+    "bytes": 2388,
+    "sha256": "544de31b578ba8f6f937708dcbeb70640d8739dcd2285553a77c0d47cb59b060"
+  },
+  "test/host/prepare_recovery_art.py": {
+    "bytes": 5223,
+    "sha256": "3d4d0e3f23ec92b8782e9789581f0e4d8aa1aa5544c36464577993cb20fcbb32"
+  },
+  "test/host/render_mission_home.cjs": {
+    "bytes": 5805,
+    "sha256": "ec63c89390062a4155e199ab1468629243d5a22d3117dbb1ac3cec62a8410e10"
+  },
+  "test/host/test_hf_asset_service.c": {
+    "bytes": 13275,
+    "sha256": "98bd55f801d9c2208ee70b05f8718394af99ad205a3009426872a5e10fd38c56"
+  },
+  "test/host/test_aircraft_view_model.c": {
+    "bytes": 1729,
+    "sha256": "09e3b3c18bb277134cd07fbcbb128d8088d2e944598e0a1704acdc78f3db0184"
+  },
+  "test/host/esp_heap_caps.h": {
+    "bytes": 218,
+    "sha256": "08efa9c2160b26b3999785ab9eece57cde40fdf83cdc32f9a520b8ffcb8396e4"
+  },
+  "test/host/generate_mission_home.py": {
+    "bytes": 5338,
+    "sha256": "779092681a4c6b04e7207226fa050c230aa2896dd1295d903d69a1549c26dfff"
+  },
+  "test/host/prepare_aircraft_geography.py": {
+    "bytes": 2858,
+    "sha256": "0d57c4e956752fcdb51a309e72bfd9d5cfbe3b11b2b69d58e14bd5cf48ad04c0"
+  },
+  "test/host/test_pota_dx.py": {
+    "bytes": 750,
+    "sha256": "114361f29e19a07ba3435bd4a4e442ac2cf85370976e5273c8e178b247c7baca"
+  },
+  "test/host/hf_p4_sizes.c": {
+    "bytes": 445,
+    "sha256": "5e5e14ed3072b70d167f710ffe3a6bed951940ac8717dba5bc7b24b79d2e46fa"
+  },
+  "test/host/test_spotting_country.c": {
+    "bytes": 1523,
+    "sha256": "3a32a15ceb93e37db986b13c11d92f60a5f3f7bf01958325842d85384918381f"
+  },
+  "test/host/test_pota_srp.py": {
+    "bytes": 4243,
+    "sha256": "bbd0c3be8920a57c8f43d82488de7667ca23e7094ae613a06ef8a9f0814cd7ff"
+  },
+  "test/host/test_wifi_rx_ownership.c": {
+    "bytes": 2064,
+    "sha256": "de26346498dc6a2a56565350dcf892c6b25bb40d32aae128c58277e029f12016"
+  },
+  "test/host/verify_editorial_recovery.py": {
+    "bytes": 2986,
+    "sha256": "bac57c84e5df24bc75ef514e72a89990a493c1352c05d9239abccaeec8ec05cb"
+  },
+  "test/host/test_hf_cell_plan.c": {
+    "bytes": 4166,
+    "sha256": "ee5070a0887464cda557bf3fbd8ccb3f8b088315dd875ea219f09c70d92c9dab"
+  },
+  "test/host/hf_asset_bundle.py": {
+    "bytes": 4315,
+    "sha256": "8589d04483c77aea2aa6f10f65489c77e937ba82c5cc33bde0bd205c5cd7bb20"
+  },
+  "test/host/prepare_profile_art.py": {
+    "bytes": 1456,
+    "sha256": "e938231da56edbe65cb1f4bff09ce4bef06bd6accaab18eb0251c107ce760264"
+  },
+  "test/host/test_hf_multiband_audit.py": {
+    "bytes": 2014,
+    "sha256": "32adb49a60034128817235616d409f07419d40f3b7c31ce36d56e0d2eb389b6d"
+  },
+  "test/host/test_ui_render_profile.c": {
+    "bytes": 1509,
+    "sha256": "810d23ab1022e770ee82cc60eb2987fd0b9cf4d34e43b1413d4c61efe1d79ac5"
+  },
+  "test/host/test_map_tile_owner.c": {
+    "bytes": 2738,
+    "sha256": "db1fcf5ca4f2a5ab6417370812558d50c44b2269f623788dc7c49ac6e85649ad"
+  },
+  "test/host/README.md": {
+    "bytes": 665,
+    "sha256": "6111c3bfafb210b20c475a75e5ac52b6a0d1516b939c8b127aeff71b14e63e36"
+  },
+  "test/host/test_radio_band_activity.c": {
+    "bytes": 1754,
+    "sha256": "2d987d2831c53c5675dd9023a84e98024d0cbc85cd3634f39319993692a6cf9e"
+  },
+  "test/host/test_reach_viewport.c": {
+    "bytes": 1621,
+    "sha256": "001a6307e13115a83fee20b821739cf1857e341aba770205bc350250d3a3fba2"
+  },
+  "test/host/test_aprs_semantics.c": {
+    "bytes": 1586,
+    "sha256": "f7f47220e25010550a712aaaf1521c24f5a603d3d776dafe99d6fc0c2b657f04"
+  },
+  "test/host/test_hf_vertical_preview.py": {
+    "bytes": 2176,
+    "sha256": "65d3538980f928fdf12393aeccf64de8697fc88a4fe9655c5c32b6d2b33d6ab2"
+  },
+  "test/host/test_ham_opportunities.c": {
+    "bytes": 2684,
+    "sha256": "cfb45782ac72fc5d5e868a45da153a973bcc7ab999de1ab17980a91682c4f8d5"
+  },
+  "test/host/extract_contact_worker.py": {
+    "bytes": 529,
+    "sha256": "a48ec0a20298601e9214b8996408169e4749854f0657841cd4ee206b27909b2d"
+  },
+  "test/host/hf_directional_fixture.S": {
+    "bytes": 338,
+    "sha256": "08b8ef327ca7b6bf30d7d6dd2fbcf7b0ce798d66dfe1634fdd377e00779b836f"
+  },
+  "test/host/test_reach_dot_draw.c": {
+    "bytes": 1755,
+    "sha256": "ad454f3b61d566d6eba6ee968dc52e5c69b05071c7cfad4c2b9b2ba53e41865b"
+  },
+  "test/host/test_hf_azimuth_preview.py": {
+    "bytes": 2031,
+    "sha256": "1a272234ab7570c54a6b57ddb0db9aad716fcbaef177858f8d378802c11fac19"
+  },
+  "test/host/validate_hf_assets.c": {
+    "bytes": 1447,
+    "sha256": "b9e11049aacfabefbc2e9593821ad4b40c24b2e6b859838c08253eb4ba3c619a"
+  },
+  "test/host/HF_PHYSICAL_ANTENNAS.md": {
+    "bytes": 23125,
+    "sha256": "da2a93c0079b42a8ead06854f7ee41b119b2441ddd8c20ab670a918b2c781a5a"
+  },
+  "test/host/download_waterway_extra_sources.py": {
+    "bytes": 1431,
+    "sha256": "876df57bdac8818752cdc4c25895d8495b91d6c77ab40b56c59fe17351e2b054"
+  },
+  "test/host/generate_hf_fixture.c": {
+    "bytes": 9349,
+    "sha256": "aed4888e682088b98c3491f1dc875c04428aa239cd38d28af5bc5e516346c726"
+  },
+  "test/host/test_waterway_rollout_registration.py": {
+    "bytes": 2411,
+    "sha256": "dd38ef202b2e8c6a572c190b7ef2afa100965dce2cfa5f1f8cb5f99b5219097b"
+  },
+  "test/host/test_aprs_map_feedback.c": {
+    "bytes": 920,
+    "sha256": "0e2e57936269185e2cbde901d963db031046ad06607f8ab306243de4dbc1b7bf"
+  },
+  "test/host/test_hf_circuit.c": {
+    "bytes": 13069,
+    "sha256": "a75b95b26aad6066c6c6130a419403ee2aeb1493b92a83dc4a89e5040347afff"
+  },
+  "test/host/test_pota_dx.c": {
+    "bytes": 7869,
+    "sha256": "0f485be9430c3d84bb18e3c68293e921691c259ca764fe95baaf43376cfa5be0"
+  },
+  "test/host/test_hf_azimuth_layout.c": {
+    "bytes": 519,
+    "sha256": "6b55e9750e8e5bff74a2b49565e8ea1e039b03bcf5b50e5c7a60be908cf32468"
+  },
+  "test/host/check_hf_p4.py": {
+    "bytes": 4281,
+    "sha256": "32becb13fb57ea9399152fb34bc66e84e7e121ff3ae808f1e02d574279f490d1"
+  },
+  "test/host/test_spotting.c": {
+    "bytes": 7026,
+    "sha256": "caea8e9dd08be3ae1cc62e20d07d5cd0ddea892f683ee38f9bc795e58dc9582e"
+  },
+  "test/host/test_refresh_schedule.c": {
+    "bytes": 1327,
+    "sha256": "6c83e0a3e15d42d0e3e7d2bd6b72507382450d7671c3db9e3192820c0abaea71"
+  },
+  "test/host/HF_REQUEST.md": {
+    "bytes": 40051,
+    "sha256": "8c4e9fa1a004e1fc1d44c05d69947044f198aec456eeae275ed618c5859a6b21"
+  },
+  "test/host/run_hf_cell_probe.sh": {
+    "bytes": 1447,
+    "sha256": "ff092b9ce2990dfd0e58255761510a64b106dfb97ba0f2e5c21e013c8ca04587"
+  },
+  "test/host/test_solar_observations.c": {
+    "bytes": 1795,
+    "sha256": "064f13b6e4672767daad963b5dbe68407695e0b67fe2efd31b62318855f7b948"
+  },
+  "test/host/compare_coordinated_editorial.py": {
+    "bytes": 4483,
+    "sha256": "e4bf4715808eac8be58d669500412cbff1a06f279166c866dadcd0bbb63bf19c"
+  },
+  "test/host/test_hf_coeff_snapshot.c": {
+    "bytes": 3211,
+    "sha256": "d6810b98d0610f0650e270facfceac131d3bb25c7785516e58a1f66889da6e43"
+  },
+  "test/host/test_ham_contact.c": {
+    "bytes": 3590,
+    "sha256": "74bcd768577d31f91f53c698deeddb88c5ee5f012ed8df90c8ee5ce07c04fe6a"
+  },
+  "test/host/test_weather_location.c": {
+    "bytes": 15029,
+    "sha256": "a6b887e07a4fcf9f73f14e18d6eba923e1c74f0744819725e797e2513a6230e9"
+  },
+  "test/host/prepare_soo_map.py": {
+    "bytes": 3904,
+    "sha256": "87bf78aa5c2eeb9e2fc976a139ea598deb44751819f362d52c6f5b32746cd3c2"
+  },
+  "test/host/audit_ui_theme.py": {
+    "bytes": 2989,
+    "sha256": "f657d2886bf245b3bf6159a750f608a762fa175ce0eb3d1a0d55e73b1608017d"
+  },
+  "test/host/test_hf_noise_data.c": {
+    "bytes": 7583,
+    "sha256": "10a8166adf35f40711b90c46cb562ec6f451807d8d4356c6fe4081b3b865ea6b"
+  },
+  "test/host/test_pota_map_projection.c": {
+    "bytes": 3788,
+    "sha256": "d3a7613cefde96da45d35c8fd7bcfbc6ed1a05c6056d9f9f4cddd2e6a4ce1640"
+  },
+  "test/host/package_next_polish.py": {
+    "bytes": 3911,
+    "sha256": "3eef2fb3c63b74a0703c531d0e08733da14e0c4ab0a29d63cf6796e21badfd95"
+  },
+  "test/host/test_hf_directional_circuit.c": {
+    "bytes": 13539,
+    "sha256": "3d78db64a2b391f1c3a7e48372c3debb8719ef57473ef6ff6f9052e7a3853b5a"
+  },
+  "test/host/test_aprs_overview.c": {
+    "bytes": 1497,
+    "sha256": "f5063bcd1708622caaddcda28a3266dd5f32aa2f207579eb7fcf878559f5d6bc"
+  },
+  "test/host/run_consolidated_next.py": {
+    "bytes": 2256,
+    "sha256": "79e0c1ec77abe96880968cb6124495261094bd634782a5cd88c296170c2a595b"
+  },
+  "test/host/generate_mission_editorial_fonts.py": {
+    "bytes": 5400,
+    "sha256": "fb6cf736dd24446dc52a1d8f48169fcb0673f57e28ebbd481f2035ae4c5babad"
+  },
+  "test/host/test_spotting_footer.c": {
+    "bytes": 4641,
+    "sha256": "21a1481ce155e9af083a02e896beb3021ee10e7c7aee28634ffc2bd74d35729a"
+  },
+  "test/host/test_startup_splash_policy.c": {
+    "bytes": 1158,
+    "sha256": "ad7566eff2cc327bc30de785526620eccd118152b4be021650830f4b7ed6793e"
+  },
+  "test/host/test_spotting_persistence.py": {
+    "bytes": 6520,
+    "sha256": "74dbcdb3411450c7cc127ff2a8c4861b51989d2278f8a36058c304180918226b"
+  },
+  "test/host/test_json_memory.c": {
+    "bytes": 3035,
+    "sha256": "27edefffb6b3a359ef5a9937a04418b239de5d87ea3c8f4d84414311a434c125"
+  },
+  "test/host/test_logbook_query.c": {
+    "bytes": 4588,
+    "sha256": "73061f87e760180688ef7bacb6cdfd48b1fa1a7b4a951c201f595bd3fbb5c13d"
+  },
+  "test/host/test_deploy_logbook_recovery.py": {
+    "bytes": 2008,
+    "sha256": "a0337bd31d150f95cf003e0a5c623e98a59fa64dcbde268c6fdb840b308abb38"
+  },
+  "test/host/render_font_comparison.py": {
+    "bytes": 1382,
+    "sha256": "0a75e063086f957d04e540245d7d6e1f22125433368b90f98b921fa7a60718d8"
+  },
+  "test/host/esp_err.h": {
+    "bytes": 116,
+    "sha256": "42e626bd5ecce94d5d19bc8155f33fec8e30a551b8c0d5c6351e861ae1187adc"
+  },
+  "test/host/test_spotting_socket.py": {
+    "bytes": 5813,
+    "sha256": "b62c99e94a2f1151863e8fb7c4d5502ed3fb2d9c4f9110464e78e5822b89fae1"
+  },
+  "test/host/prepare_vessel_family_art.cjs": {
+    "bytes": 3942,
+    "sha256": "3060201998ea931e46c2de01368277e234f959fac59e1774e4a53e4a9e90ae96"
+  },
+  "test/host/prepare_waterway_fallbacks.py": {
+    "bytes": 2591,
+    "sha256": "8e17d1e44365b6232db0d7c515c3b5b2612ce2b0c994aa8cb0e826decae32526"
+  },
+  "test/host/generate_mission_editorial_art.cjs": {
+    "bytes": 1511,
+    "sha256": "e5ede6f1f8874b934066da4f85d58b6b80794d81c970ed3220c800746b7b083d"
+  },
+  "test/host/test_aprs_store.c": {
+    "bytes": 3499,
+    "sha256": "09d3d464df65c67a06238f45e7a6b026c4c52cb96ec984bd33b40522c1df791b"
+  },
+  "test/host/prepare_waterway_maps.py": {
+    "bytes": 3173,
+    "sha256": "a223bc45581b26341e7cd9198217a5de1ddb3ba13e8871f08896d3aa55c1cd29"
+  },
+  "test/host/test_snapshot_policy.c": {
+    "bytes": 657,
+    "sha256": "ef62a89a9b6e5f3570a295204b8a766dab0eefa97f90fb75d17263ec18f9d89f"
+  },
+  "test/host/test_hf_directional_fixture.c": {
+    "bytes": 4519,
+    "sha256": "d140164b9dfd12dc60d6c29684492cd130122e3472fb95f1424804f598ad5e84"
+  },
+  "test/host/install_editorial_sd_assets.py": {
+    "bytes": 4883,
+    "sha256": "e21cb987854c6cb65685ab4f3537e426e6f55f1c6096befd38c80896b51cdc1d"
+  },
+  "test/host/trace_mission_editorial_art.py": {
+    "bytes": 2951,
+    "sha256": "fe0f9f30bb2d24c0c864b31f326668d10c9f854ba1deca14a9a856956e3e5e6b"
+  },
+  "test/host/render_my_pota_art.cjs": {
+    "bytes": 1057,
+    "sha256": "39476be683f0b9d08f5aaf075d30f1050b537728c9c133c02ca01a705d9a3cf4"
+  },
+  "test/host/generate_navigation_fonts.py": {
+    "bytes": 1935,
+    "sha256": "c65bb2dc3829bfc0a56ebc86e07cc80588485e28d52ecb743eb0b534e8d04f90"
+  },
+  "test/host/test_hf_ionosphere.c": {
+    "bytes": 10079,
+    "sha256": "f0d48fd6e171bee34a7113afd83a8b3cac2632f7f21ed6d202c84993e3d00e55"
+  },
+  "test/host/compare_weather_locked.py": {
+    "bytes": 2593,
+    "sha256": "5af61bea3a7cb4a2b4559f9bfb170f06838f07c2bd292b014509b947d171390b"
+  },
+  "test/host/generate_ham_art.py": {
+    "bytes": 6802,
+    "sha256": "046a7731596c6aca9aa5bed1fb7e6d258ae4fa7f9dbfdd77df99cc35563a2957"
+  },
+  "test/host/deploy_logbook_recovery.py": {
+    "bytes": 2859,
+    "sha256": "829f03fd731081931f5cea0d7295aefc2720bce4d1720cd9d7621f4f1f19d6ed"
+  },
+  "test/host/hf_height_preview.py": {
+    "bytes": 2876,
+    "sha256": "88015b9ca6fdd1fa5f7ecd03df901010375aab020b7e2e0e7cebb721870acead"
+  },
+  "test/host/package_reach_aprs_polish.py": {
+    "bytes": 6485,
+    "sha256": "51d473f35b87a7ac54a216c68d19bf14351abd899245df5bc67498b5fbbf5772"
+  },
+  "test/host/render_soo_map.cjs": {
+    "bytes": 892,
+    "sha256": "53de4389005695bca550412a10a64ff4b8a5985c2ff52955eb4561900be43209"
+  },
+  "test/host/prepare_waterway_rollout.py": {
+    "bytes": 7336,
+    "sha256": "75265e6c7deddf1312afc194d6b5b4e4a93e76b2caea62b7f9f62ea0b5016ec4"
+  },
+  "test/host/run_reach_aprs_polish.py": {
+    "bytes": 2112,
+    "sha256": "4493c88e82a35b1248da17703a70e70908f6251024968c9cafbdfcb3b95082cf"
+  },
+  "test/host/test_hf_asset_bundle.py": {
+    "bytes": 2163,
+    "sha256": "2141f96574e57aae3a84edabe7455ab620a431cb1481f4f971d1e45a9382f4c8"
+  },
+  "test/host/test_spotting_network.py": {
+    "bytes": 3675,
+    "sha256": "d743fdcddbc7aa12980ea34f65f670073b755d2282342699aa8c99f4746002f7"
+  },
+  "test/host/itu_smoke.in": {
+    "bytes": 781,
+    "sha256": "7203fc39217190802a5278047e70881f5c3216a259e2a65a8777d2970b7d91b6"
+  },
+  "test/host/hf_vertical_preview.py": {
+    "bytes": 3254,
+    "sha256": "eb6e754344ebeb31d775cb3ab37df0b6fd4d6fd0b7b01dd761584bc237471071"
+  },
+  "test/host/test_hf_antenna_model.c": {
+    "bytes": 1565,
+    "sha256": "f15cbcc5e5af5c018e08660be1c40987cacd2af89704bd9c1069372f36ffbdfc"
+  },
+  "test/host/test_waterway_assets.c": {
+    "bytes": 1090,
+    "sha256": "8e805dbde76de46468d175d49c6e022f22551c25dd375f286454b4494458063d"
+  },
+  "test/host/check_editorial_widget_fonts.py": {
+    "bytes": 2490,
+    "sha256": "831bf9b87f411ccdbee8b2fead9de7fd900bc9f013bd88b80b8a51f32c4ac57f"
+  },
+  "test/host/run_weather_location.py": {
+    "bytes": 1505,
+    "sha256": "7cc36995c78415b0a8e8e885c0477a772a633d94380686035ccd713617aa7d59"
+  },
+  "test/host/render_waterway_rollout.cjs": {
+    "bytes": 2103,
+    "sha256": "1bfcbd42540d5405fb54b6077cac3c719f2745cd911ff8553c94975e38adea36"
+  },
+  "test/host/test_wifi_tx_backpressure.c": {
+    "bytes": 3377,
+    "sha256": "c045c4f0f7a12eca084322764a9b4f9c762ff9e683635b64caab99bd8519a4d7"
+  },
+  "test/host/test_aprs_view_state.c": {
+    "bytes": 1361,
+    "sha256": "21a1012f19fccdfa3cfe67c5458b4be394e69ab40da85a4d95a1e55f50e396e5"
+  },
+  "test/host/test_hf_cell_probe.c": {
+    "bytes": 14945,
+    "sha256": "62214c22408eda499471ceb3f2ca8d527bf0c62d5ff8e380b70e109ac1b04ca7"
+  },
+  "test/host/test_reach_summary.c": {
+    "bytes": 1660,
+    "sha256": "1b871588b20cf75eff74c90b1a0ed20331cedae06d09a83f4464bc7b890212d9"
+  },
+  "test/host/test_fleet_history_store.c": {
+    "bytes": 6776,
+    "sha256": "a23fbcb6c8de3e6c8e7b8425c04325201e042413f69e976e9a0e47c35f610f89"
+  },
+  "test/host/test_spotting_context.py": {
+    "bytes": 2469,
+    "sha256": "1990593970ec3fb890d9d467478c7d27acf818dd0ee066e12003a45bf57fcd63"
+  },
+  "test/host/run_mission_editorial_font_roundtrip.py": {
+    "bytes": 3033,
+    "sha256": "490e8db3630e6c2b672ca60853b634eb87b4f728ce158a26be724f12a6aaf572"
+  },
+  "test/host/render_next_polish_gallery.py": {
+    "bytes": 2877,
+    "sha256": "afaf02bd9e40aa95a209167584bb716ae2ded627653132c4fe316138c00bfbaa"
+  },
+  "test/host/test_display_frame_probe.c": {
+    "bytes": 5478,
+    "sha256": "993b31d8f37b61694eeeca15fbe3c3e49e5a15d2edc158be083787d7e0d03541"
+  },
+  "test/host/test_hf_band_preview.py": {
+    "bytes": 2734,
+    "sha256": "940ae94ac9bf56ec91ed64d00fd9b88c968704a8e775d0b7c7838812657943e9"
+  },
+  "test/host/test_hf_fixture.c": {
+    "bytes": 5148,
+    "sha256": "aadbd8847ccd0b95326eabf2dd4996c18c6d6f2d436535e3fc241aaf0cd76d8f"
+  },
+  "test/host/test_feed_timing.py": {
+    "bytes": 5579,
+    "sha256": "6dee82d0459e87632af65124ebffd2b94fc444074ebff01d428c8f6046f915e6"
+  },
+  "test/host/prepare_overview_map.cjs": {
+    "bytes": 1112,
+    "sha256": "82596254348bc9d1ce18bf3d1a02d189e3711d900a8737e1bf0e09c098c05df4"
+  },
+  "test/host/test_hf_antenna_preview.py": {
+    "bytes": 1342,
+    "sha256": "706d296c99d94dbd17593c305b6942f6a6ab7eaf32d63b745171624653371983"
+  },
+  "test/host/test_soo_map_registration.py": {
+    "bytes": 1232,
+    "sha256": "140766b92dd2b4563aed8593911d168b5c061f9667cf96a68239e26c099e53ed"
+  },
+  "test/host/test_spotting_sources.py": {
+    "bytes": 3986,
+    "sha256": "7bda36ff9c9114e67954ae3d00593c3eba067ae9a53b15219fd23d9e1396a16b"
+  },
+  "test/host/test_satellite_pass_view.c": {
+    "bytes": 2499,
+    "sha256": "0a00ea499a3a8c6c932fa7a780a690a93556c0645ee25c3c3adf01e1aa1ecd46"
+  },
+  "test/host/hf_nec_patterns.py": {
+    "bytes": 5616,
+    "sha256": "8957e90658f39366edcca4624a2d3939d6999cf77a411e8940ddebef64f74eb3"
+  },
+  "test/host/test_pota_dx_cache.py": {
+    "bytes": 3882,
+    "sha256": "c7aa5ab39dd7c7371d6e1631c6e57d8f1806b1d58e8a7bb00b1f096619c7c70d"
+  },
+  "test/fixtures/README.md": {
+    "bytes": 5368,
+    "sha256": "e005b3a4625181cae8bb6c70e3e8b5c1841bad1416e0977c0b4d84ba1ca83abd"
+  },
+  "test/fixtures/hf_directional_october.bin": {
+    "bytes": 250496,
+    "sha256": "73454ac8696e460d45ab0531b9043cd5dc8775ca60e2276dee2ba41bf15e44c1"
+  },
+  "test/fixtures/hf_october.bin": {
+    "bytes": 250496,
+    "sha256": "387261262504e290eb0cf3764d0525e1bf31e7459f36ce419a60d0a39e52db6e"
+  },
+  "test/data/sample_logbook.adi": {
+    "bytes": 1439,
+    "sha256": "1a5813cc2a082d3e2a2e4eedf15080c06c2f959f1b69d278299f7ddb6fecea8a"
+  },
+  "test/itu_port/InitializeNoise.c": {
+    "bytes": 684,
+    "sha256": "0312370930f4cb24d2613cb884150693a88a2894f9b7cd401df959f453409dfb"
+  },
+  "test/itu_port/hf_port.h": {
+    "bytes": 998,
+    "sha256": "fb7bf0b40d944ab566af3917888edd7654412ccd240923d01ef9171a77b10e11"
+  },
+  "test/itu_port/Noise.h": {
+    "bytes": 8247,
+    "sha256": "7e2215b319943e2bc10ea2328dddf57812836908517836d72697add21d982f07"
+  },
+  "test/itu_port/InitializePath.c": {
+    "bytes": 9319,
+    "sha256": "2df39d620e9fa05326386ce5eecb2b531fb6c0f214fd79a561ed7370d5a43a6a"
+  },
+  "test/itu_port/hf_request_bridge.h": {
+    "bytes": 218,
+    "sha256": "9789851b1e8232f8c196e0e04cfcacef49ef07fe6f4e484caa0fc5a7b4be41d1"
+  },
+  "test/itu_port/Magfit.c": {
+    "bytes": 6009,
+    "sha256": "5e22a83ed96359fe1b0ed7f7d301067b8ef8ed15d4d6cf449aef7a6f91f125c4"
+  },
+  "test/itu_port/MUFOperational.c": {
+    "bytes": 4645,
+    "sha256": "1de7e9b822f55287e1cc943820be99c24bfe993d8f60bbc0b2604c65d91c5d91"
+  },
+  "test/itu_port/MedianSkywaveFieldStrengthLong.c": {
+    "bytes": 31203,
+    "sha256": "f201c5f5300f2f5ddc3f45dcbd1fdb2a73b7960b52727c19fddfbb7cc1286a91"
+  },
+  "test/itu_port/MUFBasic.c": {
+    "bytes": 14905,
+    "sha256": "bf12dc55a14a0eca7853afd80d8259a4fb9851b425c385221d75230ae1c9e808"
+  },
+  "test/itu_port/hf_fixture.c": {
+    "bytes": 5257,
+    "sha256": "203c383a8369685809362ca3ce54b363694de986a13131700cb06a50a567885f"
+  },
+  "test/itu_port/P533.h": {
+    "bytes": 25494,
+    "sha256": "d1faa467a57fa94f28e3ca3dacc5049bc33570aa172a75b4cfc08b4092b7e091"
+  },
+  "test/itu_port/Between7000kmand9000km.c": {
+    "bytes": 1906,
+    "sha256": "9f1e9b25ef904cd7344e446b2746d7f91a63674c0aa837fa1a000cc09ba527e4"
+  },
+  "test/itu_port/MedianSkywaveFieldStrengthShort.c": {
+    "bytes": 45102,
+    "sha256": "7d1073055b75bfbb7edd99674098fc507be219f7846094814b8fb5c63415a66f"
+  },
+  "test/itu_port/MedianAvailableReceiverPower.c": {
+    "bytes": 6409,
+    "sha256": "2d9ed7f0a66531c8e4123e03a62ae093b98fc35ef28f1d44ccc12a98f430de67"
+  },
+  "test/itu_port/Geometry.c": {
+    "bytes": 4002,
+    "sha256": "9415dda6f45096935445b470f2c99349542004adbaacbdddd87547624c7e91fe"
+  },
+  "test/itu_port/MUFVariability.c": {
+    "bytes": 7923,
+    "sha256": "8679ec54601eed65eaab4d133f6ce5a9b99c70f113b5f8c6b3f4bbeab1581eaf"
+  },
+  "test/itu_port/ValidatePath.c": {
+    "bytes": 3359,
+    "sha256": "1672b7ccb3b0df83cdcf5fe03cc8813219bdd9573ad93d5603ef0cc6176f62e5"
+  },
+  "test/itu_port/hf_request_bridge.c": {
+    "bytes": 1177,
+    "sha256": "e83ab9ffca1aaf934e491a54572128dfd62519e705291573def600192e30e8f9"
+  },
+  "test/itu_port/hf_port.c": {
+    "bytes": 4007,
+    "sha256": "a96a390d7c3c0a78e9cdaccbc1421e5079cb57a8976dcf53eb082164adad0cbb"
+  },
+  "test/itu_port/Noise.c": {
+    "bytes": 26177,
+    "sha256": "b39bed8ca137065c320a6a700cdfcf574bccca099b8c6b9b150013d67863deca"
+  },
+  "test/itu_port/Common.h": {
+    "bytes": 632,
+    "sha256": "60b0c12f2875bc99e5dbafc47ae5b4894ea6516750fcd73abfb58a12d77f9819"
+  },
+  "test/itu_port/ELayerScreeningFrequency.c": {
+    "bytes": 6000,
+    "sha256": "3796eb95458992e656d39366c6e41455263b4a99f08af9e499e216eb63a9dc85"
+  },
+  "test/itu_port/hf_fixture.h": {
+    "bytes": 865,
+    "sha256": "850f7b028cfc3175588b8b1f4437acdf3db969eff6f917e2876bc65bec42c8a9"
+  },
+  "test/itu_port/CircuitReliability.c": {
+    "bytes": 34065,
+    "sha256": "9d23f0e054a18115825fbfa0458421ff2f0085fc8088ba04e5b4da5cb24c51e8"
+  },
+  "test/itu_port/NOTICE.md": {
+    "bytes": 4396,
+    "sha256": "0722b4cf67e2a8e290b78d6d0b87f621821aed57dfb8dff9c480a74ca34e07c6"
+  },
+  "test/itu_port/CalculateCPParameters.c": {
+    "bytes": 15296,
+    "sha256": "f812fa024d3f96cc309c26dcfaa3dfaf50e2184c7d628b101ceee79696e4e2c6"
+  },
+  "test/archive/removed-maritime-demo/maritime_command.c": {
+    "bytes": 8506,
+    "sha256": "a5b4a46d8b2aa2b0a39a6aff1f61d867df181b393fc7e4d90b063c49728ff531"
+  },
+  "test/archive/removed-maritime-demo/maritime_demo.c": {
+    "bytes": 2841,
+    "sha256": "f96f3dbfb50ae714412aab750cc083a231ac4cbd4003b1ccb68ac9463500093e"
+  },
+  "test/archive/removed-maritime-demo/maritime_command.h": {
+    "bytes": 217,
+    "sha256": "4513e734f70c8150264b54ac5ad2b8a50766b67083582a55618f60d221475d37"
+  },
+  "test/archive/removed-maritime-demo/maritime_demo.h": {
+    "bytes": 662,
+    "sha256": "f16445a77836013f28f3f7cddc2c9ddef1b264899e7c0c332bda563f111d968c"
+  },
+  "test/archive/removed-hf/hf_antenna_selftest.h": {
+    "bytes": 531,
+    "sha256": "d56103785790e3e2fbf601061b3e941ea3b7f10839764da246eb2ffc8636ad04"
+  },
+  "test/archive/removed-hf/hf_mode_policy.c": {
+    "bytes": 1099,
+    "sha256": "f8950ffab8ad2c418ae1e8e011b7f3409c18421770e2d88a6f33fe2b24fcd0c5"
+  },
+  "test/archive/removed-hf/legacy-overview-art.c": {
+    "bytes": 161979,
+    "sha256": "df7ef25d6a9ad502e67f855136c539a76de9398383440341ec7502c421e79725"
+  },
+  "test/archive/removed-hf/hf_diagnostic.h": {
+    "bytes": 628,
+    "sha256": "ec239410f32fdf7f5d25044d2ace4a647c4f95c276185dc6724444dc575c5911"
+  },
+  "test/archive/removed-hf/hf_asset_verifier.h": {
+    "bytes": 2024,
+    "sha256": "50c42f7aa7d4099cff65b9a660982cb105b2a35d58ec295b9b2f6fae2427881e"
+  },
+  "test/archive/removed-hf/hf_directional_snapshot.h": {
+    "bytes": 936,
+    "sha256": "df1ad853057da24cf7785dac21a47a98a5ab17de58a9f7e5757e6671fc652882"
+  },
+  "test/archive/removed-hf/hf_height_preview.inc": {
+    "bytes": 2885,
+    "sha256": "a295b666efc99b289d81f23d8c0280b2fb62d479564fc1a09d4735470a4e13d3"
+  },
+  "test/archive/removed-hf/hf_pilot_check.c": {
+    "bytes": 5592,
+    "sha256": "dec5130750eed7873583c1551e8732733c3df1122cde2146f1cea46ff96ce528"
+  },
+  "test/archive/removed-hf/hf_antenna_settings.h": {
+    "bytes": 2123,
+    "sha256": "a247c2b87ba77201d967ea70e35522ab76abab8d4947badc8176fbf46040bb1c"
+  },
+  "test/archive/removed-hf/hf_antenna.h": {
+    "bytes": 880,
+    "sha256": "55f53e729bc015b8c77b4bfb04be7d9a59b76b949fca3787ac4a0a6a6d475aac"
+  },
+  "test/archive/removed-hf/hf_ionosphere.c": {
+    "bytes": 5720,
+    "sha256": "6636e952c94ca24a937da641bf922ab49296f9c5bc4a9ae98757b88857e916f6"
+  },
+  "test/archive/removed-hf/hf_cell_probe.c": {
+    "bytes": 14163,
+    "sha256": "4f9b5ef7acaa0664b5f22f679c7ad322a39ce10aee7e71e65c3d99f97147fa87"
+  },
+  "test/archive/removed-hf/hf_azimuth_preview.inc": {
+    "bytes": 13053,
+    "sha256": "535c5ec1d2e797feecf2ca99f73d53665d319051baf2661cc25745b15d335fa3"
+  },
+  "test/archive/removed-hf/hf_request.h": {
+    "bytes": 1962,
+    "sha256": "3322a39c66f2fea589530542c256287290fcdafcb48d21f4a58479b0709474b1"
+  },
+  "test/archive/removed-hf/hf_cell_plan.c": {
+    "bytes": 2866,
+    "sha256": "cc34b7dd3a637055a11013d3b64db1040809f7c59b21eb64c5ad317a67143e93"
+  },
+  "test/archive/removed-hf/hf_model_settings.h": {
+    "bytes": 1467,
+    "sha256": "3815e41457a0f5e2adb4e5475e72fb849c1f8842008a06ffdd98583ecbcd7d11"
+  },
+  "test/archive/removed-hf/voacap_settings.c": {
+    "bytes": 1165,
+    "sha256": "6b17f4d8a0545f1d7e46df0b1cd755a31626f3acba5859bcc775f71e83381d02"
+  },
+  "test/archive/removed-hf/hf_grid_layout.c": {
+    "bytes": 1699,
+    "sha256": "b9fdd3344698e47d72a0e22fec9badc32d9e8e9c9d91fffbeb989e0ded0f506a"
+  },
+  "test/archive/removed-hf/hf_directional_antenna.h": {
+    "bytes": 1070,
+    "sha256": "d2df5c680b2d2608a2b1b0a1a509bbc85f3ffa767b201f9a73af35fa9d45fbc0"
+  },
+  "test/archive/removed-hf/hf_asset_service.h": {
+    "bytes": 2084,
+    "sha256": "660d34a9f5538983a39773a59d3ece2836aadc7dbd40315950b339a0d71cba5a"
+  },
+  "test/archive/removed-hf/hf_variability.c": {
+    "bytes": 5361,
+    "sha256": "edf344d5114dc58a30785c7fc7788154cc2b4d656bfbe3523844c1f9534cb843"
+  },
+  "test/archive/removed-hf/hf_directional_query.c": {
+    "bytes": 743,
+    "sha256": "73af4b5f12f6d3a6a5b023595aa0ca5ed71fe65bb4961974baf881888d0599ad"
+  },
+  "test/archive/removed-hf/hf_coeff_snapshot.c": {
+    "bytes": 2423,
+    "sha256": "02956875cc50378503973e8296ad2bae1de77accac01f843559a386ae34039ba"
+  },
+  "test/archive/removed-hf/hf_noise_data.c": {
+    "bytes": 3124,
+    "sha256": "c3db0b589fb790bb9a677791956c9209932febb0eb64164a534806938a262087"
+  },
+  "test/archive/removed-hf/hf_antenna_model.c": {
+    "bytes": 958,
+    "sha256": "49f4f3f1912496f1cc5d6787f59fdc8b324b40541996c06bb8d5fc821c2567cb"
+  },
+  "test/archive/removed-hf/hf_pilot_inspector.h": {
+    "bytes": 1703,
+    "sha256": "5860e917229cdb1a8106bd037b1b48e778728989eb3517a5438be70111b578c5"
+  },
+  "test/archive/removed-hf/hf_ionosphere.h": {
+    "bytes": 2347,
+    "sha256": "077964d21d27d196fcdf63a87578bb72526c02fab1e879f7558ccd30c2369f04"
+  },
+  "test/archive/removed-hf/hf_antenna.c": {
+    "bytes": 3661,
+    "sha256": "9580861f1cce281dfd00eebceb06403843721f20df3462db06032466cb9e9dd1"
+  },
+  "test/archive/removed-hf/hf_antenna_settings.c": {
+    "bytes": 1145,
+    "sha256": "86d4a99df5252d9650ada707a2c06fb442217c9e96e871d2d04aa0a1a884d2ee"
+  },
+  "test/archive/removed-hf/hf_band_preview.inc": {
+    "bytes": 9804,
+    "sha256": "54f04ca6b4c4fa62f26996f0665525b5d58f4e773119af2e9c676a06694432d7"
+  },
+  "test/archive/removed-hf/README.md": {
+    "bytes": 264,
+    "sha256": "0fd5bfbced68654f6a777ec3d9878369474c451f7581a9a9d2ef8034a7ce33f9"
+  },
+  "test/archive/removed-hf/hf_directional_snapshot.c": {
+    "bytes": 1781,
+    "sha256": "a9f7c73640933380b8eec14bb305622df13f0202a491b589c294da4190319d76"
+  },
+  "test/archive/removed-hf/hf_asset_verifier.c": {
+    "bytes": 3234,
+    "sha256": "e1173a796e92793ce6236c32106e3c42d612bff0ec573301f49ac6ff08a34a7c"
+  },
+  "test/archive/removed-hf/hf_diagnostic.c": {
+    "bytes": 15438,
+    "sha256": "b88439a336e1156bbe0b66c7d718e7923184b8ebb9804144676b4f6c13150435"
+  },
+  "test/archive/removed-hf/hf_pilot_check.h": {
+    "bytes": 1606,
+    "sha256": "cbf4111459d3d090b7ed5c1a9bc5dd3a62dd6359b8ca4928b0dc1acb467a37ac"
+  },
+  "test/archive/removed-hf/hf_antenna_preview.inc": {
+    "bytes": 3135,
+    "sha256": "71ebfff349fc7e19a7d4457ff84c015567ed95fd6f86d7c9a469c51ed3094859"
+  },
+  "test/archive/removed-hf/hf_mode_policy.h": {
+    "bytes": 604,
+    "sha256": "a799aa041cbe17e8d26084f2b456f509ead50d309776238866e18aa99f00eb2a"
+  },
+  "test/archive/removed-hf/hf_antenna_selftest.c": {
+    "bytes": 3440,
+    "sha256": "1af73966dedd906f1f7ca8173bfeb697a2b3b3e4220c3ad8ba766d4da7b1c55a"
+  },
+  "test/archive/removed-hf/hf_model_settings.c": {
+    "bytes": 1201,
+    "sha256": "05787ce1fc8d488dbfa36eb8b75567c32ad2123bebc884f3e60fbddf218f9f47"
+  },
+  "test/archive/removed-hf/hf_request.c": {
+    "bytes": 4004,
+    "sha256": "93cb71fd4fac51430b0a310470c8834a9ef61e4ab05b845c1ca0d697adb5095a"
+  },
+  "test/archive/removed-hf/hf_cell_plan.h": {
+    "bytes": 540,
+    "sha256": "e622427c96c7ed308a8b24c5568b9d483f98fbf7095c99977a0ef2c1a61d0a64"
+  },
+  "test/archive/removed-hf/hf_grid_layout.h": {
+    "bytes": 783,
+    "sha256": "f056cddd90ac3c442a9df0d2cf07a1747018f3b008c10f1cfec411f560227aaa"
+  },
+  "test/archive/removed-hf/voacap_settings.h": {
+    "bytes": 1742,
+    "sha256": "7fca5394f0bd152a96c2466b3262d759b8cff14a4e84260d3ddceec224c7d11c"
+  },
+  "test/archive/removed-hf/hf_cell_probe.h": {
+    "bytes": 1277,
+    "sha256": "f12de7d5e933bfdefd821767f451432214ef309452a1b78549dbc6d469467d2e"
+  },
+  "test/archive/removed-hf/hf_vertical_preview.inc": {
+    "bytes": 2240,
+    "sha256": "82b0a0bc95eb5ccdb3873f31454ce4d440c6d2d49ce73ddcbe4b2b2d02a84579"
+  },
+  "test/archive/removed-hf/hf_variability.h": {
+    "bytes": 1025,
+    "sha256": "5cab34557b1c4ab25d3c20907c43cccf3c26b7f51158125ae8a7d76fd2ef7da2"
+  },
+  "test/archive/removed-hf/hf_azimuth_layout.h": {
+    "bytes": 325,
+    "sha256": "3f9302ccad5803d95dd6eb7ae6214a13022531b09f6c9767185d12c957fd717c"
+  },
+  "test/archive/removed-hf/hf_asset_service.c": {
+    "bytes": 19349,
+    "sha256": "2367f1b06ddf1e0d0324e04c1f9f0cf82ea4787c37b7c61d58dc4994366a4ba2"
+  },
+  "test/archive/removed-hf/hf_directional_antenna.c": {
+    "bytes": 3981,
+    "sha256": "1be880a466b16d20587d634fb69b6085a93de1f14f81e2fe06c36aec0f2263a4"
+  },
+  "test/archive/removed-hf/hf_asset_catalog.inc": {
+    "bytes": 5006,
+    "sha256": "e7e87472de6d2ed1a8451cdaa2dde9b49c08cd2ac5945f175b363ac8a133fe0e"
+  },
+  "test/archive/removed-hf/hf_antenna_model.h": {
+    "bytes": 612,
+    "sha256": "2ab8b42112724689daa9bf08eb7356061cffab1aecba872d3c39605c47527357"
+  },
+  "test/archive/removed-hf/hf_noise_data.h": {
+    "bytes": 969,
+    "sha256": "95420c7ebe1df480f7ba041b8555c8e2b5b4a96a0cea6b2783833257328e59b6"
+  },
+  "test/archive/removed-hf/hf_directional_query.h": {
+    "bytes": 748,
+    "sha256": "0399a1a1e61181613337b09a20a11425726962cb6f5c8e9953a4aff084eac8c6"
+  },
+  "test/archive/removed-hf/hf_coeff_snapshot.h": {
+    "bytes": 944,
+    "sha256": "9df1261c7a7f0495f070a7b62b7aafc8493e3acf0da474ccbced601a35379d18"
+  },
+  "test/archive/pre-balanced-typography/ham_fonts.c": {
+    "bytes": 203283,
+    "sha256": "325809846ac2dcb945a057d7620b61384626bc8bfeb48f775b216f4b17965b7d"
+  },
+  "test/host/solar_stubs/esp_heap_caps.h": {
+    "bytes": 218,
+    "sha256": "9831a52a672c3a6676da732215691cdd8c827eb05e07e9e3a8f775e85f048111"
+  },
+  "test/host/hf_service/esp_log.h": {
+    "bytes": 162,
+    "sha256": "1d3894a250a51836ea39e52e473cc22367e10ea9e22e3612f02313efe7ff5851"
+  },
+  "test/host/hf_service/hf_mock.h": {
+    "bytes": 915,
+    "sha256": "d07bd0311ddc0feca662ab7fe48c21017e12d75dccb217cf85a1c2785df6322b"
+  },
+  "test/host/hf_service/esp_heap_caps.h": {
+    "bytes": 21,
+    "sha256": "fd3dac35fef612f5bbb8f301692fd458668e8e691452a1f39b8b6852a8c50893"
+  },
+  "test/host/hf_service/esp_err.h": {
+    "bytes": 166,
+    "sha256": "4a278f8be5afb72a3d4465edd82a214c446112e49118925ed4563ce85e1fa8aa"
+  },
+  "test/host/hf_service/esp_timer.h": {
+    "bytes": 21,
+    "sha256": "fd3dac35fef612f5bbb8f301692fd458668e8e691452a1f39b8b6852a8c50893"
+  },
+  "test/host/adif/esp_log.h": {
+    "bytes": 151,
+    "sha256": "c7e2bbf11b0238674f9128359a25f464a4a633d871623a4780af335583f83f7d"
+  },
+  "test/host/adif/esp_heap_caps.h": {
+    "bytes": 312,
+    "sha256": "48afcae5be37e10baad5dbd679ac5867094f332ae36031d65b7b97eeb0e1b86a"
+  },
+  "test/host/adif/esp_err.h": {
+    "bytes": 243,
+    "sha256": "b06ee03bc42fbd231c466352dca2ad2622f45f4fd0079b5fc1881ac357805197"
+  },
+  "test/host/ham_ui/extract_signal_refresh.py": {
+    "bytes": 453,
+    "sha256": "2eed55c66b0ba528c752625cf449ef01e3ae8db4341781d6a6f426870222f882"
+  },
+  "test/host/ham_ui/navigation_test.c": {
+    "bytes": 16095,
+    "sha256": "8129ef5bc17bc458ebb41f99a8a266aca822231c967a77f5598b41149409217a"
+  },
+  "test/host/ham_ui/extract_contact_history_ui.py": {
+    "bytes": 505,
+    "sha256": "6e5416e6a4a4e5676320827ff93ab3cc1e88d575a3b888a82d9d913d4daa2ec1"
+  },
+  "test/host/ham_ui/waterway_preview_points.h": {
+    "bytes": 728,
+    "sha256": "b404f61c9d9b4a2012619b9ca779fc798665951a1ef97fdcc15168a1db80fd5a"
+  },
+  "test/host/ham_ui/extract_observatory_controllers.py": {
+    "bytes": 998,
+    "sha256": "414ee3bf852f37216c7d18324f6d1580674e64610e6ddee2c5f089e799c98d2a"
+  },
+  "test/host/ham_ui/extract_band_refresh.py": {
+    "bytes": 364,
+    "sha256": "ff6e1c68edc4e538eaacadcf2bedef4e6a5877d8bcac0210f00bbf66114335f8"
+  },
+  "test/host/ham_ui/signal_observatory_test.c": {
+    "bytes": 13441,
+    "sha256": "7234c76f309837bf9b965c30441e7e7608c8b1df97d940b11f1248df54e4e87b"
+  },
+  "test/host/ham_ui/solar_history_stub.c": {
+    "bytes": 351,
+    "sha256": "1cdb695148ececb4840f0223e7473585e38a2116eaa239cc2afc56bebb76c4c5"
+  },
+  "test/host/ham_ui/ham_observatory_test.c": {
+    "bytes": 12587,
+    "sha256": "83efcfb653a16da4bfa9ddff9425cd56dfc88e82ec660867f71d8c4b13e49822"
+  },
+  "test/host/ham_ui/extract_mode_controller.py": {
+    "bytes": 429,
+    "sha256": "8316a885e60b1cd2a287c19e5c307d67e17878347c8d8bc215de6ff3d818b040"
+  },
+  "test/host/ham_ui/CMakeLists.txt": {
+    "bytes": 36629,
+    "sha256": "8c4e958df00dc5c3b96a7567efaaff70c8b4cc2645af0fc26a2268c911d0ca13"
+  },
+  "test/host/ham_ui/weather_dossiers_test.c": {
+    "bytes": 32342,
+    "sha256": "aea2e73e1f99aca32c83be1ed1d6e1ee9cbbf279df89ce48ad8828038ea62551"
+  },
+  "test/host/ham_ui/extract_detail_baseline.py": {
+    "bytes": 1234,
+    "sha256": "b28c27dc079714fa794f8b95073a50423149ed7127822b042dd3b273c09687ef"
+  },
+  "test/host/ham_ui/recovery_art_worker_test.c": {
+    "bytes": 6091,
+    "sha256": "2173168530fc17f735065e4de6e6220327fa05210a78e022523609e1beadec63"
+  },
+  "test/host/ham_ui/aircraft_test.c": {
+    "bytes": 18489,
+    "sha256": "5b458a244c51e06cb8a3d8e3d2f5cc9364749fc0919cc32a670961c3cedd9f33"
+  },
+  "test/host/ham_ui/extract_aprs_map.py": {
+    "bytes": 945,
+    "sha256": "a07c6877ad96363ef8b09d77d48133a80fc180e987b81628ee3c60c453c74d0b"
+  },
+  "test/host/ham_ui/extract_rf_overview.py": {
+    "bytes": 496,
+    "sha256": "bbc2a42bcaaa3abba607e6741d7fce63349c245ae36d294433b1ad781c464307"
+  },
+  "test/host/ham_ui/extract_mission_home.py": {
+    "bytes": 527,
+    "sha256": "2c5694b230473232dcd5566ec89f40ae85d6bab2bb6570c336c4e454db7e9592"
+  },
+  "test/host/ham_ui/contact_editorial_test.c": {
+    "bytes": 11084,
+    "sha256": "83ca62718730a5ab54523d2089ac9e75e6e33bf23057f2489ae685da279369a6"
+  },
+  "test/host/ham_ui/extract_polish_settings.py": {
+    "bytes": 590,
+    "sha256": "59b8c0417a6e9637a8512ca7ab6ccaa6fe9113624d03244d95275c5a81e87848"
+  },
+  "test/host/ham_ui/maritime_direct_test.c": {
+    "bytes": 5469,
+    "sha256": "a75002035cc7814724e0390750717e3dacc89f4b80abc150ec516075fba61d58"
+  },
+  "test/host/ham_ui/system_health_test.c": {
+    "bytes": 3863,
+    "sha256": "51c84fe2b7c18874ff8050b08d9a78448668352fb1983edc16fbff2e9a32983a"
+  },
+  "test/host/ham_ui/font_roles_test.c": {
+    "bytes": 1543,
+    "sha256": "da57f4e2d8baa87ad64d59f044cf4434be9c476cd5f4d9fd220e4107dd4b5c8d"
+  },
+  "test/host/ham_ui/art_bounds.c": {
+    "bytes": 785,
+    "sha256": "470b0afdf5c3c8dc8f20136daf4533f914f091582b61f8266c129ab3c0315574"
+  },
+  "test/host/ham_ui/style_test.c": {
+    "bytes": 8261,
+    "sha256": "e088f1abca8bfdae7cd0a92ead54c7f930c1a543f0df16398b4e5b7b4dfe854a"
+  },
+  "test/host/ham_ui/extract_aprs_detail.py": {
+    "bytes": 404,
+    "sha256": "120836b51d6f04f06068b8a920f62302dc3ab81a091021d98e15d6191c6581a3"
+  },
+  "test/host/ham_ui/band_controller_test.c": {
+    "bytes": 5479,
+    "sha256": "6b5b30519c4bc972118dbcdf318629748de40e5f98a0482822a0b4304fa9a898"
+  },
+  "test/host/ham_ui/extract_navigation_controller.py": {
+    "bytes": 791,
+    "sha256": "ccc1bdf45b747447c11f52a1d7fb5cb46656a76863c06778a6b10adcfdd966ee"
+  },
+  "test/host/ham_ui/maritime_test.c": {
+    "bytes": 5480,
+    "sha256": "32a144e2d976f2ba9bc5bec195a7d3008ae37b5ce6d7c77bc948f194bd81aa22"
+  },
+  "test/host/ham_ui/pota_dx_ui_test.c": {
+    "bytes": 6428,
+    "sha256": "b22430a568fec96cbc943f336f605ee396505b662da13eed9c275f6429215dc3"
+  },
+  "test/host/ham_ui/ham_alert_panel_test.c": {
+    "bytes": 3562,
+    "sha256": "35459874eb083be0598aa2c244367315ad355405665de20a8352821c6f00559c"
+  },
+  "test/host/ham_ui/contact_history_test.c": {
+    "bytes": 4951,
+    "sha256": "5f759551849de13daca99e32c8c8a48e48a083d96dfebaff5d717564aaa9a8f4"
+  },
+  "test/host/ham_ui/aircraft_track_test.c": {
+    "bytes": 5041,
+    "sha256": "84b15959b7225904901871349de7225cf442f3534303bb763a83a8bb3580cd0a"
+  },
+  "test/host/ham_ui/rf_editorial_test.c": {
+    "bytes": 13492,
+    "sha256": "57928407e6d2c9dc1adc40bbac13d7955f44cf84e720eebded72920840436035"
+  },
+  "test/host/ham_ui/polish_ui_test.c": {
+    "bytes": 18024,
+    "sha256": "f51bb67df6e4d754d8dae0403031f38b0b56a589fb08c17bab2ae37d83bf27bf"
+  },
+  "test/host/ham_ui/legacy_theme_test.c": {
+    "bytes": 10021,
+    "sha256": "d3ca7dd3a6a4e16b8ffeb21f54fdd43bf6f3610dc6236f63db80fb403fdd33de"
+  },
+  "test/host/ham_ui/extract_contact_editorial.py": {
+    "bytes": 690,
+    "sha256": "eb854a380527a4f5dca5cf133c2469a8237c47da1b3c9edc07d219ee853f0849"
+  },
+  "test/host/ham_ui/pota_history_ui_test.c": {
+    "bytes": 18501,
+    "sha256": "51a89651c9d193f7ef826b3929560278388d9ca637d2f8dba95454c7dc6ea333"
+  },
+  "test/host/ham_ui/extract_drawer_controller.py": {
+    "bytes": 832,
+    "sha256": "6a11b980941af566be6b9e9b86961de790a5234181a608ef7704d80a07601bdb"
+  },
+  "test/host/ham_ui/sharp_worker_device_test.c": {
+    "bytes": 5140,
+    "sha256": "fc7a12a7942609020946f4cdcecca72baa78048dee389cd983d04c5aef32d4b3"
+  },
+  "test/host/ham_ui/aprs_map_test.c": {
+    "bytes": 13218,
+    "sha256": "af77955da079dae146e51395f82ebd39b4ed390c38ababa8fb0599efbb271c7b"
+  },
+  "test/host/ham_ui/spotting_ui_test.c": {
+    "bytes": 18451,
+    "sha256": "3f2c41b10ef60c736b2c9fba19f9a665b00b295149f54fa3ba58f237a137671c"
+  },
+  "test/host/ham_ui/test.c": {
+    "bytes": 10715,
+    "sha256": "a88733332e791c29716ec0d657d8b62bff3ab40afebb0c442ce63a0730106a98"
+  },
+  "test/host/ham_ui/extract_legacy_theme.py": {
+    "bytes": 982,
+    "sha256": "272b5d7d096487ddd70ee3a194f3cce5066a8c4cd1c84ba92f184d427713df7f"
+  },
+  "test/host/ham_ui/drawer_test.c": {
+    "bytes": 5866,
+    "sha256": "a49d57edd3488d7ee2635b7bd866b01547fc5a8c182034694cc25575cd7b2fa5"
+  },
+  "test/host/ham_ui/solar_detail_test.c": {
+    "bytes": 7814,
+    "sha256": "3ddba8a08a375633fb06e47073e7ffa36d005f17a064b429fa3978c40b578591"
+  },
+  "test/host/ham_ui/lv_conf.h": {
+    "bytes": 499,
+    "sha256": "fc4aad51d67c7d6eee62da40166d994d931c7ba3e7f0aee84c440fb9d8e8a5c3"
+  },
+  "test/host/ham_ui/extract_air_space.py": {
+    "bytes": 846,
+    "sha256": "c691e7a451abd8285fd17d22484ffe5301d98765351e0711653ca6705ba8f56b"
+  },
+  "test/host/ham_ui/browser_editorial_test.c": {
+    "bytes": 4690,
+    "sha256": "2679bf89d1e2858044763d0b47c8be0d8c4b897d82c24786fcb64a16d50bc361"
+  },
+  "test/host/ham_ui/maritime_live_test.c": {
+    "bytes": 25722,
+    "sha256": "1fdfa7d8e0928fae57b3bc1e39a19c078efafd58837edea2e6ed35a8c09ab47f"
+  },
+  "test/host/ham_ui/extract_browser_editorial.py": {
+    "bytes": 667,
+    "sha256": "b839ff77882556f9407e938e68442ceaf9adf363687ea68e3380b40542a165c5"
+  },
+  "test/host/ham_ui/baseline_detail_test.c": {
+    "bytes": 2455,
+    "sha256": "5abb068239091753363305e226bc2779a8b3cd4fb93d8ebfba6a8c0412048b47"
+  },
+  "test/host/ham_ui/mission_home_test.c": {
+    "bytes": 17663,
+    "sha256": "f51b6571d6ad7077d0c9d2bc36c7e4022a12039cb45826324fb361a20fa8e423"
+  },
+  "test/host/ham_ui/signal_controller_test.c": {
+    "bytes": 6755,
+    "sha256": "61991798b2c43d6279a0c2a4b03caa714b2d80b16df94b21d4fc99e09af5c0a0"
+  },
+  "test/host/ham_ui/recovery_art_test.c": {
+    "bytes": 1748,
+    "sha256": "c2f952c1de3c0da7f0232353a40d88fadb4fe670e1ab92f1ebba43490e94ca40"
+  },
+  "test/host/ham_ui/aprs_detail_test.c": {
+    "bytes": 6073,
+    "sha256": "29ee1c25dff4aed051374a68f385501db36318c76b56f6e2f950118c5cf2c962"
+  },
+  "test/host/ham_ui/extract_weather_dossiers.py": {
+    "bytes": 1257,
+    "sha256": "9f973a00ab73ce801978ddc48a1cdcb2c98ed8d0215db01f48f511f989186a6f"
+  },
+  "test/host/ham_ui/solar_parks_logbook_test.c": {
+    "bytes": 28335,
+    "sha256": "7b13af888571ff5f5e4faf582ff4e7bef73a479749d498c728358dd18a13f06b"
+  },
+  "test/host/fixtures/zip-48327.json": {
+    "bytes": 218,
+    "sha256": "14a572057911ec65e9720254096650cb2ca3af6444b40e3fe57edbe5a6cb84cd"
+  },
+  "test/host/fixtures/weather-overnight-periods.json": {
+    "bytes": 1100,
+    "sha256": "2ce726c2e1960527e9a6761e8427b4d3a9be5fce9142fcf8b4d2548a0c6b1317"
+  },
+  "test/host/antenna_decks/dipole-10m-15m-pec121.nec": {
+    "bytes": 199,
+    "sha256": "adc3288a84680239470a03b78b8297900f76d1082566b6b7bd94098e35501f86"
+  },
+  "test/host/antenna_decks/dipole_20m_5m_soil_121.nec": {
+    "bytes": 208,
+    "sha256": "07d467060bc88baa1da89e77db8f9256b555bfe3144a5135b9b1b4a83e8e220f"
+  },
+  "test/host/antenna_decks/vertical-10m-0.3m-pec61.nec": {
+    "bytes": 370,
+    "sha256": "3e6eca06496ff2a8f49d29ce0dabb73ce70f077c5373fda548a2d24439cadc76"
+  },
+  "test/host/antenna_decks/dipole-10m-full-pec61.nec": {
+    "bytes": 202,
+    "sha256": "679cea2a01dee4c908ad1fba9e6ef89a478dedfc548f83264a9f57076e86013e"
+  },
+  "test/host/antenna_decks/dipole-10m-full-soil121.nec": {
+    "bytes": 220,
+    "sha256": "e8e1060193ddd8cebd44c63f3262d4663671cf632688797f20c62c6acbcad0d5"
+  },
+  "test/host/antenna_decks/dipole-10m-10m-soil61.nec": {
+    "bytes": 213,
+    "sha256": "d0470637d02d1e3e7334cac461a82d42e580b3204d4fd36067c6bd16f44423a9"
+  },
+  "test/host/antenna_decks/dipole_20m_10m_soil_61.nec": {
+    "bytes": 354,
+    "sha256": "edf3fe711fc9d445241ec8c633a2ca882a7eb076f2c1d90f1b55e5a9082f45d5"
+  },
+  "test/host/antenna_decks/dipole-20m-full-soil121.nec": {
+    "bytes": 223,
+    "sha256": "7a28d67ebd283c74c147967a10fa8945d4d843fc672a5e06e05704058f6ac7a0"
+  },
+  "test/host/antenna_decks/vertical_20m_radials_pec_121.nec": {
+    "bytes": 352,
+    "sha256": "6c449eebd14a8339612f9ac3fd55af0748a56c726de67ab8a298d9f5371caffc"
+  },
+  "test/host/antenna_decks/dipole_20m_10m_soil_121.nec": {
+    "bytes": 213,
+    "sha256": "a007ad9ca465350d5c6d84b302aef827273b4aa28a33a8eebcb815cd45cbe165"
+  },
+  "test/host/antenna_decks/vertical-10m-0.3m-soil121.nec": {
+    "bytes": 388,
+    "sha256": "e51c86f6086a625de9ffcb781ed41791069e804a2f762bb7177ac81cf1402a37"
+  },
+  "test/host/antenna_decks/dipole_20m_10m_61.nec": {
+    "bytes": 254,
+    "sha256": "f4bbce54a8ca414913e5545067afd1a5bdc53c33ae8a0f20b1aaded697dd8ec3"
+  },
+  "test/host/antenna_decks/dipole-10m-15m-soil61.nec": {
+    "bytes": 213,
+    "sha256": "bd50569b02c6306d7e27f5ca297beb244eb1d55785d7e6550236c11cab84c314"
+  },
+  "test/host/antenna_decks/dipole-10m-5m-soil121.nec": {
+    "bytes": 212,
+    "sha256": "2a01bd31d9a0b091aab4e132a6b42cc2a9d8cba71fbe7dbe2cfc0460d3330748"
+  },
+  "test/host/antenna_decks/dipole-10m-10m-pec121.nec": {
+    "bytes": 199,
+    "sha256": "00e907dc6f5e8fa7bfe2c075cb53699e8ca0114181c7b01a4388a2038399227f"
+  },
+  "test/host/antenna_decks/vertical-10m-0.3m-soil241.nec": {
+    "bytes": 394,
+    "sha256": "83d207d9d814f5fcd31a09986f2e378f7151e917648af118767a21f45a26ea1f"
+  },
+  "test/host/antenna_decks/dipole-40m-5m-pec61.nec": {
+    "bytes": 193,
+    "sha256": "e5c617ab610678a84c680b95a4a5e36946ebc3912ff57cebf084882b220c692f"
+  },
+  "test/host/antenna_decks/dipole-40m-10m-pec121.nec": {
+    "bytes": 198,
+    "sha256": "eb963f93d27b636648f984cd81a1e98ebed455c6d995d0d4356e0038abb8bccd"
+  },
+  "test/host/antenna_decks/dipole-40m-5m-soil121.nec": {
+    "bytes": 211,
+    "sha256": "ead98aef244373d4c23940fad880ab1a0af6cc80f70211f2e1c21887edab0284"
+  },
+  "test/host/antenna_decks/vertical-10m-0.3m-pec121.nec": {
+    "bytes": 372,
+    "sha256": "b7a05aead965ad2de0bd34fe56b022ba3b8584572fc222efff2d1eac0ad5d768"
+  },
+  "test/host/antenna_decks/dipole_20m_5m_pec_61.nec": {
+    "bytes": 182,
+    "sha256": "c90f8a9ac7c4fbf7598ca4232d4452b9635470ec98e0f5ca517d0c93306a2de8"
+  },
+  "test/host/antenna_decks/vertical_20m_radials_soil_61.nec": {
+    "bytes": 439,
+    "sha256": "a8e23dd38554c760ea2048f6b767b514d799ddc6d319221dc4f19c9ec3b8aa53"
+  },
+  "test/host/antenna_decks/vertical-10m-0.3m-pec241.nec": {
+    "bytes": 379,
+    "sha256": "fb9d14c8a11e8e65808a8f0c4365f09c5bf54847294e7281852e8c97a7b4d874"
+  },
+  "test/host/antenna_decks/dipole-10m-5m-soil61.nec": {
+    "bytes": 210,
+    "sha256": "ede3988c43221cfbf03c0180618841af14a5d67853cb3b8c5091dec9f24a7fea"
+  },
+  "test/host/antenna_decks/dipole-40m-full-soil121.nec": {
+    "bytes": 222,
+    "sha256": "e31882bfaceebb82efb8b693179e7670393aa0d54b939700cc0f939d531b21bb"
+  },
+  "test/host/antenna_decks/vertical-40m-0.3m-pec121.nec": {
+    "bytes": 371,
+    "sha256": "a8d80874523437711c1880f34ca62c6b1bd66f60dc62fd36f1f5cbd7c47a26a4"
+  },
+  "test/host/antenna_decks/dipole-10m-5m-pec61.nec": {
+    "bytes": 194,
+    "sha256": "aa8cd3003bf778d9d14f5b0b53820bba6d2c2c65d2aa2457c6a84304fc77582d"
+  },
+  "test/host/antenna_decks/dipole-40m-15m-soil61.nec": {
+    "bytes": 212,
+    "sha256": "16f36a053f6c8b1c6ddab9e1c972f51a5735e52bd686d44cfc0067af58042130"
+  },
+  "test/host/antenna_decks/dipole-10m-15m-pec61.nec": {
+    "bytes": 197,
+    "sha256": "b10fd02dfaddf8febaf34f0d9b21fe542b71682e294f7a3e9be975a79a5449c9"
+  },
+  "test/host/antenna_decks/dipole-10m-15m-soil121.nec": {
+    "bytes": 215,
+    "sha256": "9180454033c6cb747e83b499c243bc02475a95e39371107b406b84b22763970a"
+  },
+  "test/host/antenna_decks/vertical-10m-0.3m-soil61.nec": {
+    "bytes": 386,
+    "sha256": "f96f41e41056e6f59718efb5e8dc4940ad3a177d1e050e94bd64d241790b8b5b"
+  },
+  "test/host/antenna_decks/vertical_20m_61.nec": {
+    "bytes": 240,
+    "sha256": "5a52b8c11e2c064e7e0c5695136265531c4100449039c27863a0d36319c85631"
+  },
+  "test/host/antenna_decks/vertical-40m-0.3m-soil121.nec": {
+    "bytes": 387,
+    "sha256": "4f24d9c0a382374d885843cfec97102be199d354b605fafc9dda6bec20c9cc92"
+  },
+  "test/host/antenna_decks/dipole_20m_15m_pec_61.nec": {
+    "bytes": 185,
+    "sha256": "76f5532dbd302d5c43fefc15d7a126a827de2e20cc35d4789398e04c81211efd"
+  },
+  "test/host/antenna_decks/dipole-40m-10m-soil61.nec": {
+    "bytes": 212,
+    "sha256": "0d4008fa0cbdbd525f58f5e3cfd4ba7e7982e46518c3bcd8d39a069a6a927439"
+  },
+  "test/host/antenna_decks/dipole-40m-full-pec61.nec": {
+    "bytes": 204,
+    "sha256": "4a813b28f72027dee88928a40573d624172c7f3a7613b5b9b1686c474d26f55b"
+  },
+  "test/host/antenna_decks/dipole-10m-10m-pec61.nec": {
+    "bytes": 197,
+    "sha256": "ebc053c3309777e6e78a7184365811b1c1a9a00057507abc217df1c2450df2d6"
+  },
+  "test/host/antenna_decks/dipole-40m-15m-pec121.nec": {
+    "bytes": 198,
+    "sha256": "aec53930485f027b2ed9ad7a57667b0f4597b29fffdceb74d2052ee430e75ec3"
+  },
+  "test/host/antenna_decks/vertical-40m-0.3m-soil61.nec": {
+    "bytes": 385,
+    "sha256": "b08c2fb719cd96873bff5e540dd44537aceb9e84e7265f013782e8ebed906a4e"
+  },
+  "test/host/antenna_decks/dipole-40m-15m-soil121.nec": {
+    "bytes": 214,
+    "sha256": "7500504a93ce16f66003360fbb6a11d25e4c95c28eb5560eb86c6218dcbb7ed0"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-pec61.nec": {
+    "bytes": 566,
+    "sha256": "56d97e2e4a76e337eb2087c71e57377cfc02e4775fe52270668b241d40299d4e"
+  },
+  "test/host/antenna_decks/vertical-40m-0.3m-pec61.nec": {
+    "bytes": 369,
+    "sha256": "0a7b1c63706d763f7568017c2cbd6af07a28b189a9c54b1ab777130e66d07b64"
+  },
+  "test/host/antenna_decks/dipole-10m-5m-pec121.nec": {
+    "bytes": 196,
+    "sha256": "4178901ae4a7c36cc51bce4430c1fb33a3c7c34f27089982b7be537ab33affe0"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-soil481.nec": {
+    "bytes": 587,
+    "sha256": "474acc5996adfe01440c5fc5fda36354cf12571096eeb71fe18f4ae095a559e3"
+  },
+  "test/host/antenna_decks/dipole-10m-10m-soil121.nec": {
+    "bytes": 215,
+    "sha256": "efe0d2e02e5098443d0e915941f2b4b74dc2b73f0cee97e51230da3b1e3e6f06"
+  },
+  "test/host/antenna_decks/dipole-40m-5m-pec121.nec": {
+    "bytes": 195,
+    "sha256": "03c40d26579ca1e0f7080f1c4bd56816cfa678e06225e5bd296d297d0e23cb42"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-soil721.nec": {
+    "bytes": 587,
+    "sha256": "257e4d02044972f0ea7c88c1a061477aba765a19e3f4c47fce9aefdd00138a84"
+  },
+  "test/host/antenna_decks/dipole_20m_10m_31.nec": {
+    "bytes": 347,
+    "sha256": "d409e25f3f18cf4a779f3d64f660a922335a8fe24f36ca9458b19ed9d7a56800"
+  },
+  "test/host/antenna_decks/dipole_20m_15m_pec_121.nec": {
+    "bytes": 187,
+    "sha256": "7dcc4356bf2bc866b5d7c1e07da73c101b88ce8b369211ddbe36a77b7d3fc666"
+  },
+  "test/host/antenna_decks/vertical_20m_soil_61.nec": {
+    "bytes": 348,
+    "sha256": "37dd8ca963bfd5796c301be7ad47dd0b78a1744080b72c3997d352775dc1c764"
+  },
+  "test/host/antenna_decks/vertical_20m_radials_soil_121.nec": {
+    "bytes": 362,
+    "sha256": "7942e25c2a164beb4fe1cfd742b0b8b07c30553607100d493fd8a6226763e159"
+  },
+  "test/host/antenna_decks/dipole-40m-10m-soil121.nec": {
+    "bytes": 214,
+    "sha256": "da65cdc91c13d9d788aab3aa8ad2fd76141fd462d0df26e194a867ef17839ffe"
+  },
+  "test/host/antenna_decks/dipole-40m-10m-pec61.nec": {
+    "bytes": 196,
+    "sha256": "fc7f26d3ff434d334ec76a4ff42e9602681a335b3ff8fd6c05122e2c7bd54251"
+  },
+  "test/host/antenna_decks/dipole-20m-full-pec121.nec": {
+    "bytes": 207,
+    "sha256": "578515c73245ccb832e54ae2888d6c3d6bb1a159f4fad1446f7ae7e275cdf229"
+  },
+  "test/host/antenna_decks/dipole-40m-5m-soil61.nec": {
+    "bytes": 209,
+    "sha256": "ae7daca704da53952308d1efed0e68d3f59ab7dc77df89c96b5ef5428105e739"
+  },
+  "test/host/antenna_decks/dipole-40m-15m-pec61.nec": {
+    "bytes": 196,
+    "sha256": "760ac98da05ed8b372fc2db304d215321ee4a63f454eb3674a4eaaccb403ee2f"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-soil121.nec": {
+    "bytes": 583,
+    "sha256": "4f2e1115c0c8935f87cd6d3b9419dfd0b1a3786392d2aa23d0880119761b17f5"
+  },
+  "test/host/antenna_decks/dipole-20m-full-soil61.nec": {
+    "bytes": 221,
+    "sha256": "0d26f863b877f64830266b2076ef7cb0fb45085b3d4b571d366a37491f8d86f0"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-soil241.nec": {
+    "bytes": 587,
+    "sha256": "93d3175c597cda373ee19d72a3e5d5f6690d01daac4d406065289f7aa11c9a7f"
+  },
+  "test/host/antenna_decks/dipole_20m_5m_soil_61.nec": {
+    "bytes": 206,
+    "sha256": "9d01a9de80203fb0c4c09409bec30339eba9417a19f72164c39731d99cf3412f"
+  },
+  "test/host/antenna_decks/dipole-40m-full-soil61.nec": {
+    "bytes": 220,
+    "sha256": "26382e49b199d6cde08833a200c1a69d6bad0dd2b565e1455f2d5cbf9fd8c98d"
+  },
+  "test/host/antenna_decks/vertical-10m-ek-pec481.nec": {
+    "bytes": 379,
+    "sha256": "0198dabc2012aea5c76d53bf8505fe58f82da3b7cb89e678ea92f907d33efdd0"
+  },
+  "test/host/antenna_decks/dipole_20m_15m_soil_121.nec": {
+    "bytes": 211,
+    "sha256": "34e48617779d507ef885f2a00548830be7303e37315577d13bb0697e9b6f2d41"
+  },
+  "test/host/antenna_decks/vertical_20m_radials_pec_61.nec": {
+    "bytes": 356,
+    "sha256": "09970f666f47ae4b28e429192fe6799d14c6ff793bf5075b1010f642aaf9f9bb"
+  },
+  "test/host/antenna_decks/vertical_20m_31.nec": {
+    "bytes": 297,
+    "sha256": "0d8a9180d8d0ea2a171046a263677fc2751124a18ad3a6bece87643dce37bb18"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-pec121.nec": {
+    "bytes": 568,
+    "sha256": "e61b7b808a4419dce91451a32a261d662db62fb2202ce6e0b2e5731374aa33b4"
+  },
+  "test/host/antenna_decks/dipole_20m_10m_full.nec": {
+    "bytes": 328,
+    "sha256": "81eb38fb2b472630bdeb12d73ab58b4b450b078ad5a16855e5cc559728cd4ef9"
+  },
+  "test/host/antenna_decks/vertical-10m-ek-soil241.nec": {
+    "bytes": 394,
+    "sha256": "c2357cbff64cf4fe88ff0ad8bc4c08d4d27d3c1c0fef75fe17f2cde17d60a5af"
+  },
+  "test/host/antenna_decks/dipole-20m-full-pec61.nec": {
+    "bytes": 205,
+    "sha256": "57898d82ed2e2ae1349c4af6f8db587a99a4f0adf3b19084b50a8f825ad9637b"
+  },
+  "test/host/antenna_decks/dipole_20m_5m_pec_121.nec": {
+    "bytes": 184,
+    "sha256": "bf707f35cb7582494bc59b9f4376bf75f4dd37d09ad9276d1b9af5564f922e08"
+  },
+  "test/host/antenna_decks/vertical-10m-ek-soil121.nec": {
+    "bytes": 390,
+    "sha256": "04e2fd44885d75a7dba07cc952ef9a2fccac8950f5fa1d690ab397435166268a"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-pec241.nec": {
+    "bytes": 572,
+    "sha256": "0f62823208b24fc3bb12eb22fb2d9eec8efdd4d8cf2a57465adcb92d7f7195ea"
+  },
+  "test/host/antenna_decks/dipole-10m-full-soil61.nec": {
+    "bytes": 218,
+    "sha256": "530568a486c25fff9825c5252c073a9965fa19c550dca39eb73460a06dd99a95"
+  },
+  "test/host/antenna_decks/vertical_20m_soil_121.nec": {
+    "bytes": 199,
+    "sha256": "73e74961cb7918bad353eac920cfc20dbae7f40fbfeaf7477e1025e328e3adee"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-soil61.nec": {
+    "bytes": 581,
+    "sha256": "bed86e7ab77f7825b3eb82ff17dc51a457bee74d4271c5cb6b4793601aa20836"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-pec481.nec": {
+    "bytes": 572,
+    "sha256": "531568d4fe8b1d3a186fdb312fa60e68fa7ece48f04e2218a603353d4a959ce0"
+  },
+  "test/host/antenna_decks/dipole-40m-full-pec121.nec": {
+    "bytes": 206,
+    "sha256": "93f64673e4415df0f19bc40ae786fb67bc5487e7d49bb1cb9d65d870c1f5cc26"
+  },
+  "test/host/antenna_decks/vertical-10m-ek-pec121.nec": {
+    "bytes": 375,
+    "sha256": "c6153a38a237a9cdcb5f46207672587fe45edb7c6c225421ccf190fd0c900fd1"
+  },
+  "test/host/antenna_decks/vertical-10m-fixedfeed-pec721.nec": {
+    "bytes": 572,
+    "sha256": "05e612300d8bbfca2ce5816b1afba590b542292e5af7915fef6fed692e1b9014"
+  },
+  "test/host/antenna_decks/vertical-10m-ek-pec241.nec": {
+    "bytes": 379,
+    "sha256": "86c8840a283e39a92a2a300d40bc9477edb2eb6e7c1602bed3cdd5d751edcede"
+  },
+  "test/host/antenna_decks/dipole-10m-full-pec121.nec": {
+    "bytes": 204,
+    "sha256": "94c2463d9de9aefe61eaaa7c0d5d726c54c2445e762e145cbd79a79cfc927fbd"
+  },
+  "test/host/antenna_decks/dipole_20m_15m_soil_61.nec": {
+    "bytes": 209,
+    "sha256": "9304cc3708793b12e14709b9d399e7451957d86522ec42ce42b8cb128933089c"
+  },
+  "test/host/antenna_decks/vertical-10m-ek-soil481.nec": {
+    "bytes": 394,
+    "sha256": "d231dbfecabfb1171d94e6736aebe1611661f32c1402deff96ce547373bccae8"
+  },
+  "test/host/hf_settings/nvs.h": {
+    "bytes": 455,
+    "sha256": "7ed35c176ee8e4a502a592b4b878ace6e0b3f3410aaaaafdb4f2e5987cf3eb8a"
+  },
+  "test/host/wifi_tx/transport_drv.h": {
+    "bytes": 775,
+    "sha256": "4541233d786c2dcc1e76fa3d5ddc97d7b58fddb0e1229c02206cbc1be335b6eb"
+  },
+  "test/host/wifi_tx/mempool.h": {
+    "bytes": 135,
+    "sha256": "6bccaf5bfdb1b0b99778b4e6492b1b9b32233f5ec9e150a4a76f9327736e045b"
+  },
+  "test/host/display_frame/nvs.h": {
+    "bytes": 64,
+    "sha256": "bda203d8de9b61d247c83411a2543ff981ec6f437e83014edbb5b5d269ef63af"
+  },
+  "test/host/display_frame/esp_lcd_panel_ops.h": {
+    "bytes": 43,
+    "sha256": "0399247771e442677950df2d9832a3253a1f7d8431931702c8d8e3bc7155b3a4"
+  },
+  "test/host/display_frame/esp_lcd_mipi_dsi.h": {
+    "bytes": 464,
+    "sha256": "432acbefd22ded8dbce827cf77c226573795f4483d33555e0545bb1f5b4b420a"
+  },
+  "test/host/display_frame/esp_timer.h": {
+    "bytes": 67,
+    "sha256": "82a7c14acf5d1cdcbea1b23bab880c69562da88013adc34ff5f2ae2115fb08d1"
+  },
+  "test/host/fonts/PROVENANCE.json": {
+    "bytes": 547,
+    "sha256": "248ab6ae5df32e037409bc536198ef446bf1cd9af459cc8eb59d720c3d7f26ca"
+  },
+  "test/host/fonts/README.md": {
+    "bytes": 508,
+    "sha256": "6a9fb0804b4f1aea67a9e760f670f015a1dfeae59af56d9f00a678a020a744cc"
+  },
+  "test/host/art_stubs/esp_log.h": {
+    "bytes": 161,
+    "sha256": "c5d8e7090e1cf0aa999a28c325b711dd41c3cecc17f0e87aa2eb193883168bc8"
+  },
+  "test/host/art_stubs/esp_heap_caps.h": {
+    "bytes": 754,
+    "sha256": "572ae58e4d4af08a2b1ea8b183d786d08d5b916e88c3a6dea09ae2b61c0266a0"
+  },
+  "test/host/art_stubs/esp_err.h": {
+    "bytes": 166,
+    "sha256": "f558ffd3c19189e05ec658eb8ac3681bcf7038caf9f3c31d2732f919a0a8768e"
+  },
+  "test/host/art_stubs/esp_timer.h": {
+    "bytes": 67,
+    "sha256": "82a7c14acf5d1cdcbea1b23bab880c69562da88013adc34ff5f2ae2115fb08d1"
+  },
+  "test/host/json_memory/esp_heap_caps.h": {
+    "bytes": 177,
+    "sha256": "16ec318fc2780a2ae432260961fd084e916ddb8616c3aae62deaa8eab6169308"
+  },
+  "test/host/aprs_style_stubs/esp_log.h": {
+    "bytes": 45,
+    "sha256": "de2fc71d8fcfcac3a0e09caff4c9da62cc92889ddb212efc742906f5dd6acf0a"
+  },
+  "test/host/aprs_style_stubs/esp_heap_caps.h": {
+    "bytes": 532,
+    "sha256": "1aba3877eddb8ce121540cc6bce9ce7b75a8c3aa386e02709a3cfe64d0701caf"
+  },
+  "test/host/aprs_style_stubs/esp_timer.h": {
+    "bytes": 67,
+    "sha256": "82a7c14acf5d1cdcbea1b23bab880c69562da88013adc34ff5f2ae2115fb08d1"
+  },
+  "test/host/sharp_maps/build_maps.cjs": {
+    "bytes": 10889,
+    "sha256": "d2f636216b38bee79b9e57acaf6622ceff25a50ec4c3a2d81cefb0010297f494"
+  },
+  "test/host/sharp_maps/runtime_test.c": {
+    "bytes": 6693,
+    "sha256": "fcf6ddb445bb33f0a89ee0088f7f2ddb6f84005c6f04ac92cee0c6b13d2befcc"
+  },
+  "test/host/sharp_maps/fault_fixtures.py": {
+    "bytes": 2376,
+    "sha256": "1fea3b331b8925aca46046b39f5cb5047af0508f4ac0cb36291a016a7dd2daa1"
+  },
+  "test/host/sharp_maps/compare_pixels.py": {
+    "bytes": 1923,
+    "sha256": "4308c700fd76d1bb06ca5fffe200ecbff2cb09f8e813f86df33cb73cff64cbbf"
+  },
+  "test/host/sharp_maps/pack_test.c": {
+    "bytes": 4307,
+    "sha256": "e3ff6ad70fdd9ed2495d9f3dcd41dc2681a888cfbe55796d10c3b20f2358bc85"
+  },
+  "test/host/sharp_maps/source-lock.json": {
+    "bytes": 1795,
+    "sha256": "dd6254a2bdd54666718e17fc64c9d7cf8f95a1c4ad759bd69f00608f57c4cce3"
+  },
+  "test/host/contact_storage/esp_log.h": {
+    "bytes": 77,
+    "sha256": "26549db33d91325380405a2959971470cb197ab8b0d6135e802dab991c0bcee4"
+  },
+  "test/host/contact_storage/esp_heap_caps.h": {
+    "bytes": 286,
+    "sha256": "6b02e6d23e9ddf0455138d8cad231e7c77fa3e0c17f0150e6a8c43ffeb56677b"
+  },
+  "test/host/contact_storage/esp_err.h": {
+    "bytes": 164,
+    "sha256": "73150d76152c32c7292d3dd3b0f8f4cf2dd94592e69928e0a5af584232c2ce89"
+  },
+  "test/host/aprs_style_stubs/freertos/task.h": {
+    "bytes": 167,
+    "sha256": "73bba3f500dc6da6636fda77631028634ffc1702330163fd019c8494b46395c5"
+  },
+  "test/host/aprs_style_stubs/freertos/semphr.h": {
+    "bytes": 205,
+    "sha256": "921125af031a32d1742a0d2d71b82f8a65d5a942798fe64a5eba39a9c2f5eb0d"
+  },
+  "test/host/aprs_style_stubs/freertos/idf_additions.h": {
+    "bytes": 261,
+    "sha256": "bdee93fc9499c212c8b68051d65f991bfb7f15a0c314220191348365842d052e"
+  },
+  "test/host/aprs_style_stubs/freertos/FreeRTOS.h": {
+    "bytes": 129,
+    "sha256": "afb31cc261210ab01e604fd3546d5fc06013614248d70bbd93974d2483b86d9c"
+  },
+  "test/host/art_stubs/freertos/task.h": {
+    "bytes": 297,
+    "sha256": "e652b3a83342ed6dfe198b22af65c9525dec6c51022df2106162aaac622d304f"
+  },
+  "test/host/art_stubs/freertos/semphr.h": {
+    "bytes": 206,
+    "sha256": "1958753dcc42b60ce69f35959dd1854f1060f50e2bdf8f13a53dcf765fa59d00"
+  },
+  "test/host/art_stubs/freertos/idf_additions.h": {
+    "bytes": 31,
+    "sha256": "270252f2a3ea53222678b78a71a888108f75f3f9061f91085867c6164fc6fb89"
+  },
+  "test/host/art_stubs/freertos/FreeRTOS.h": {
+    "bytes": 306,
+    "sha256": "e6e008297556dea03e4174aec4b56d7c09e3e00ddf34fc4f25fce8a1aaf52f8e"
+  },
+  "test/host/fonts/roboto/Roboto.ttf": {
+    "bytes": 488584,
+    "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134"
+  },
+  "test/host/fonts/roboto/OFL.txt": {
+    "bytes": 4394,
+    "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+  },
+  "test/host/fonts/roboto-condensed/RobotoCondensed.ttf": {
+    "bytes": 371616,
+    "sha256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0"
+  },
+  "test/host/fonts/roboto-condensed/OFL.txt": {
+    "bytes": 4393,
+    "sha256": "0e4cc6ece88573545be2ed25835363662a6182ba4a4c1b5c8feda52add30e8a6"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-15m-pec121.nec": {
+    "bytes": 203,
+    "sha256": "ad6886cd6e75383e8b0a297e519186af607525c6db845f8f93fdfced35b12b94"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-10m-soil61.nec": {
+    "bytes": 217,
+    "sha256": "96a939ac64bd5326b3ca8da2f82d2d9a7cba34801ae1b867cb745344ef3c9812"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-15m-soil61.nec": {
+    "bytes": 217,
+    "sha256": "1e303ad3f559362fd1d2bb992c1d9af389ae245bce014df37b30c459cf9735af"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-5m-soil121.nec": {
+    "bytes": 216,
+    "sha256": "8d3d7435ba4094b59f523a393aeeb8307d9fd476f5a832fa5d0183413f72720d"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-10m-pec121.nec": {
+    "bytes": 203,
+    "sha256": "a8a9af9ddd9cbc983dcaccc9d43a8efa490bc1fce7b68fd1b4e3442718eea893"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-5m-soil61.nec": {
+    "bytes": 214,
+    "sha256": "16b6f137e1d38e61ff56835eba28e5b07e97b53fe41051cec74e2239cdd8e622"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-5m-pec61.nec": {
+    "bytes": 198,
+    "sha256": "05aaa44dd28844f5efd08f0a839a03da7edbb29c78d94eaa1daf831df2393cd5"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-15m-pec61.nec": {
+    "bytes": 201,
+    "sha256": "44208056c849de87547173379cbdbcd33db95e2c6dfdff26b2fb64ef6f62ea89"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-15m-soil121.nec": {
+    "bytes": 219,
+    "sha256": "5540b355dc5f2591a4c721d30328f79652a01768df6727918c0180ca26744d7a"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-10m-pec61.nec": {
+    "bytes": 201,
+    "sha256": "a37b4d43a67797f45042e39e45da4d1a3294245cb923d79eeaa1c1827f793b83"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-5m-pec121.nec": {
+    "bytes": 200,
+    "sha256": "c2563363a56f975db50effe615b1c7e5c9700f942c256c37f2df117152e9ab71"
+  },
+  "test/host/antenna_decks/28p1/vertical-10m-fixedfeed-soil481.nec": {
+    "bytes": 561,
+    "sha256": "678f051c288bd8b6dcaa67a8ebc3b33654f543f27dcc5b57233bcdf90f160612"
+  },
+  "test/host/antenna_decks/28p1/dipole-10m-10m-soil121.nec": {
+    "bytes": 219,
+    "sha256": "f91779ff0b5757d4a548d9d1cd468ecd34a3b6ee2b27d1da23793fdda163fd7a"
+  },
+  "test/host/antenna_decks/28p1/vertical-10m-fixedfeed-soil721.nec": {
+    "bytes": 561,
+    "sha256": "40524b4ef0940b713377a5e27d6210a2e215d53d8d9ade74136fbcb0ce2a1bc6"
+  },
+  "test/host/antenna_decks/28p1/vertical-10m-fixedfeed-soil241.nec": {
+    "bytes": 561,
+    "sha256": "79af5facf409a31a7aee10caa3939b54c8c76ab6a1bf7a39865308b5a073958c"
+  },
+  "test/host/antenna_decks/28p1/vertical-10m-fixedfeed-pec241.nec": {
+    "bytes": 546,
+    "sha256": "acf3535bbed954d78123e96969c00d360337e9371e94ec84a40c328025fb566e"
+  },
+  "test/host/antenna_decks/28p1/vertical-10m-fixedfeed-pec481.nec": {
+    "bytes": 546,
+    "sha256": "17f807d71c07150d4e21b05cbcc7177612d93991cd5ec28d6f6b01b862f32ceb"
+  },
+  "test/host/antenna_decks/28p1/vertical-10m-fixedfeed-pec721.nec": {
+    "bytes": 546,
+    "sha256": "4f6cca2c32459d8ffb56f115361e83ba59a1d9285de34cce481ceae8bb1b48eb"
+  },
+  "test/host/hf_service/freertos/task.h": {
+    "bytes": 24,
+    "sha256": "f283070248897d359f31dcd38c54570d97eae4d8b7263ccf47f591a87796623a"
+  },
+  "test/host/hf_service/freertos/idf_additions.h": {
+    "bytes": 24,
+    "sha256": "f283070248897d359f31dcd38c54570d97eae4d8b7263ccf47f591a87796623a"
+  },
+  "test/host/hf_service/freertos/FreeRTOS.h": {
+    "bytes": 24,
+    "sha256": "f283070248897d359f31dcd38c54570d97eae4d8b7263ccf47f591a87796623a"
+  }
+}

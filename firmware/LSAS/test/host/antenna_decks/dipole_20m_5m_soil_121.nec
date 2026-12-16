@@ -1,0 +1,9 @@
+CM MissionControl 20m dipole height 5m assumed soil 121 segments
+CE
+GW 1 121 -5.3154691135 0 5 5.3154691135 0 5 0.001
+GE 0
+GN 2 0 0 0 13 0.005
+FR 0 1 0 0 14.1 0
+EX 0 1 61 0 1 0
+RP 0 91 1 1000 0 90 1 0 0 0
+EN

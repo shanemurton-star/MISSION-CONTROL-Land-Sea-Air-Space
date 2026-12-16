@@ -1,0 +1,64 @@
+# Waveshare ESP32-P4-WIFI6-Touch-LCD-7B hardware
+CONFIG_IDF_TARGET="esp32p4"
+CONFIG_ESPTOOLPY_FLASHSIZE_32MB=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_SPEED_200M=y
+CONFIG_CACHE_L2_CACHE_256KB=y
+CONFIG_CACHE_L2_CACHE_LINE_128B=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=10240
+CONFIG_FREERTOS_HZ=1000
+# Keep the display DMA restart/DSI interrupts alive during normal NVS saves.
+CONFIG_LCD_DSI_ISR_CACHE_SAFE=y
+
+# LVGL configuration for the 1024 x 600 dashboard.
+CONFIG_LV_USE_CLIB_MALLOC=y
+CONFIG_LV_USE_CLIB_STRING=y
+CONFIG_LV_USE_CLIB_SPRINTF=y
+CONFIG_LV_OS_FREERTOS=y
+CONFIG_LV_DEF_REFR_PERIOD=15
+CONFIG_LV_FONT_MONTSERRAT_16=y
+CONFIG_LV_FONT_MONTSERRAT_20=y
+CONFIG_LV_FONT_MONTSERRAT_24=y
+CONFIG_LV_FONT_MONTSERRAT_28=y
+CONFIG_LV_FONT_MONTSERRAT_32=y
+CONFIG_LV_FONT_MONTSERRAT_48=y
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=n
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_PARTITION_TABLE_OFFSET=0x10000
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_DEFAULT_FULL=y
+CONFIG_MBEDTLS_HARDWARE_ECDSA_VERIFY=n
+# The 1024x600 DSI/LVGL bridge needs a contiguous internal draw buffer.
+# Reserve headroom so early framework allocations cannot fragment it.
+CONFIG_SPIRAM_MALLOC_RESERVE_INTERNAL=98304
+# Prefer PSRAM for medium-sized general allocations, preserving internal
+# DMA-capable memory for the display, SD card, and network peripherals.
+CONFIG_SPIRAM_MALLOC_ALWAYSINTERNAL=4096
+# Hardware AES needs DMA descriptors that compete with the DSI draw buffer.
+# Software AES keeps concurrent HTTPS feeds functional on this board.
+CONFIG_MBEDTLS_HARDWARE_AES=n
+CONFIG_ESP_TASK_WDT_TIMEOUT_S=15
+CONFIG_MBEDTLS_EXTERNAL_MEM_ALLOC=y
+# This board reports ESP32-P4 silicon revision v1.3. Pre-v3 and production-v3
+# firmware images are not binary compatible.
+CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y
+CONFIG_ESP32P4_REV_MIN_100=y
+
+# Keep startup output readable during initial board bring-up.
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+CONFIG_LV_USE_QRCODE=y
+
+# Development crash evidence: bounded ELF dump in the existing 64KB partition.
+# Capture the crashed task only; PSRAM stacks/heap may not be recoverable.
+# Dumps can contain credentials. Keep them local and preserve the matching ELF.
+CONFIG_ESP_COREDUMP_ENABLE_TO_FLASH=y
+CONFIG_ESP_COREDUMP_MAX_TASKS_NUM=1
+CONFIG_ESP_COREDUMP_STACK_SIZE=2048
+
+# Standalone Maritime does not require a local gateway.
+CONFIG_MARITIME_FEED_URL=""
+
+# Scoped Weather assets use compact static LVGL fonts.
+CONFIG_LV_USE_FONT_COMPRESSED=y

@@ -1,0 +1,49 @@
+{
+  "source": "Natural Earth 1:10m rivers and lakes",
+  "license": "public domain",
+  "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "prepared_utc": "2026-11-10",
+  "projection": "Web Mercator normalized 0..10000",
+  "limitations": "Coarse regional context; canal/lock shorelines unavailable. Not for navigation.",
+  "files": {
+    "main/assets/waterways/natural_earth_rivers.geojson": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a",
+    "main/assets/great_lakes_shorelines.geojson": "865a87a9e36bc08cc63795ebfa0449ca8821ecf5b2ec69c37b6129ad7e73dbea"
+  },
+  "regions": [
+    [
+      "SOO LOCKS",
+      46.35,
+      46.62,
+      -84.52,
+      -84.15
+    ],
+    [
+      "WELLAND CANAL",
+      42.82,
+      43.32,
+      -79.36,
+      -78.98
+    ],
+    [
+      "DETROIT RIVER",
+      41.72,
+      42.55,
+      -83.25,
+      -82.55
+    ],
+    [
+      "ST. CLAIR RIVER",
+      42.55,
+      43.1,
+      -82.65,
+      -82.25
+    ],
+    [
+      "ST. LAWRENCE",
+      44.0,
+      45.3,
+      -76.5,
+      -73.5
+    ]
+  ]
+}

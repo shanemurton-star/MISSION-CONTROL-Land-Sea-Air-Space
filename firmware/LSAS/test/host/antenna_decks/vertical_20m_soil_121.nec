@@ -1,0 +1,9 @@
+CM MissionControl soil monopole segmentation comparison, 121 segments
+CE
+GW 1 121 0 0 0 0 0 5.3154691135 0.001
+GE 1
+GN 2 0 0 0 13 0.005
+FR 0 1 0 0 14.1 0
+EX 0 1 1 0 1 0
+RP 0 91 1 1000 0 0 1 0 0 0
+EN

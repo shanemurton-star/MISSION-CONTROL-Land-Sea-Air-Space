@@ -1,0 +1,11 @@
+CM MissionControl planning pilot: ground-mounted quarter-wave monopole
+CM Lossless 1mm-radius wire, Sommerfeld ground eps=13 conductivity=0.005 S/m
+CM Ground connection idealized; no explicit radial array/feedline model
+CE
+GW 1 61 0 0 0 0 0 5.3154691135 0.001
+GE 1
+GN 2 0 0 0 13 0.005
+FR 0 1 0 0 14.1 0
+EX 0 1 1 0 1 0
+RP 0 91 1 1000 0 0 1 0 0 0
+EN

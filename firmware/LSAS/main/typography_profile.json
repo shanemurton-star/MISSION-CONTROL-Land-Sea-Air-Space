@@ -1,0 +1,6 @@
+{
+  "profile": "editorial",
+  "size_step": "down-one",
+  "minimum_text_px": 14,
+  "description": "Full-width Roboto matching the approved Weather family; existing compact role sizes retained for safe staged screen migration."
+}

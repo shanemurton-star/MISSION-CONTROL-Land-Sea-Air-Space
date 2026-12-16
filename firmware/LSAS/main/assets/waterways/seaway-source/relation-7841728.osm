@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (307613 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1412696018" visible="true" version="2" changeset="119680844" timestamp="2022-04-13T18:27:21Z" user="user_8101879" uid="8101879" lat="44.7624595" lon="-75.4308325"/>
+ <node id="1412696058" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:52:11Z" user="fuego" uid="62654" lat="44.7562736" lon="-75.4370275"/>
+ <node id="1412696418" visible="true" version="2" changeset="119680844" timestamp="2022-04-13T18:27:21Z" user="user_8101879" uid="8101879" lat="44.7607673" lon="-75.4321034"/>
+ <node id="1412696460" visible="true" version="3" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7580629" lon="-75.4356802">
+  <tag k="source" v="NRCan-CanVec-10.0"/>
+ </node>
+ <node id="1412696524" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:52:29Z" user="fuego" uid="62654" lat="44.7629350" lon="-75.4319757"/>
+ <node id="1412696856" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:52:47Z" user="fuego" uid="62654" lat="44.7542944" lon="-75.4385212"/>
+ <node id="1412697220" visible="true" version="2" changeset="119680844" timestamp="2022-04-13T18:27:21Z" user="user_8101879" uid="8101879" lat="44.7547688" lon="-75.4366447"/>
+ <node id="1412697262" visible="true" version="2" changeset="35502934" timestamp="2015-11-22T07:23:59Z" user="fx99" uid="130472" lat="44.7571126" lon="-75.4363933">
+  <tag k="source" v="NRCan-CanVec-10.0"/>
+ </node>
+ <node id="1412697633" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:53:22Z" user="fuego" uid="62654" lat="44.7527870" lon="-75.4381265"/>
+ <node id="1412698000" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:53:42Z" user="fuego" uid="62654" lat="44.7571702" lon="-75.4348456"/>
+ <node id="1412698039" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:53:43Z" user="fuego" uid="62654" lat="44.7602631" lon="-75.4340129"/>
+ <node id="1412698214" visible="true" version="2" changeset="119678911" timestamp="2022-04-13T17:30:29Z" user="user_8101879" uid="8101879" lat="44.7508747" lon="-75.4410866"/>
+ <node id="1412698463" visible="true" version="2" changeset="109645500" timestamp="2021-08-13T19:04:56Z" user="DannyMcD" uid="5789626" lat="44.7609862" lon="-75.4334676"/>
+ <node id="1412698819" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:54:18Z" user="fuego" uid="62654" lat="44.7591649" lon="-75.4348538"/>
+ <node id="1412699261" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:54:44Z" user="fuego" uid="62654" lat="44.7609026" lon="-75.4334805"/>
+ <node id="1412699430" visible="true" version="2" changeset="119678911" timestamp="2022-04-13T17:30:29Z" user="user_8101879" uid="8101879" lat="44.7505681" lon="-75.4398480"/>
+ <node id="1412699623" visible="true" version="1" changeset="9126111" timestamp="2011-08-26T01:55:00Z" user="fuego" uid="62654" lat="44.7523068" lon="-75.4400185"/>
+ <node id="1412700779" visible="true" version="2" changeset="119680844" timestamp="2022-04-13T18:27:21Z" user="user_8101879" uid="8101879" lat="44.7591730" lon="-75.4332835"/>
+ <node id="3266996089" visible="true" version="3" changeset="109645500" timestamp="2021-08-13T19:04:56Z" user="DannyMcD" uid="5789626" lat="44.7618358" lon="-75.4328021"/>
+ <node id="6589229718" visible="true" version="1" changeset="71900134" timestamp="2019-07-04T14:46:48Z" user="DannyMcD" uid="5789626" lat="44.7589885" lon="-75.4349861"/>
+ <node id="9005058598" visible="true" version="1" changeset="109645500" timestamp="2021-08-13T19:04:56Z" user="DannyMcD" uid="5789626" lat="44.7613377" lon="-75.4331986"/>
+ <node id="9005058599" visible="true" version="1" changeset="109645500" timestamp="2021-08-13T19:04:56Z" user="DannyMcD" uid="5789626" lat="44.7610143" lon="-75.4334462"/>
+ <node id="9664098244" visible="true" version="1" changeset="119680844" timestamp="2022-04-13T18:27:21Z" user="user_8101879" uid="8101879" lat="44.7580783" lon="-75.4341182"/>
+ <node id="14353027522" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7580667" lon="-75.4359390"/>
+ <node id="14353027523" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7580058" lon="-75.4360275"/>
+ <node id="14353027524" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7580191" lon="-75.4361013"/>
+ <node id="14353027525" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7581105" lon="-75.4360878"/>
+ <node id="14353027526" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7582781" lon="-75.4359658"/>
+ <node id="14353027527" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7584162" lon="-75.4355313"/>
+ <node id="14353027528" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7584991" lon="-75.4356010"/>
+ <node id="14353027529" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7585191" lon="-75.4356667"/>
+ <node id="14353027530" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7584200" lon="-75.4358947"/>
+ <node id="14353027531" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7583315" lon="-75.4358532"/>
+ <node id="14353027532" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7581524" lon="-75.4357097"/>
+ <node id="14353027533" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7581010" lon="-75.4357995"/>
+ <node id="14353027534" visible="true" version="1" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332" lat="44.7581246" lon="-75.4356339"/>
+ <way id="127697149" visible="true" version="7" changeset="191527642" timestamp="2026-11-05T19:20:11Z" user="Undearius" uid="2215332">
+  <nd ref="1412698214"/>
+  <nd ref="1412699623"/>
+  <nd ref="1412696856"/>
+  <nd ref="1412696058"/>
+  <nd ref="1412697262"/>
+  <nd ref="1412696460"/>
+  <nd ref="14353027533"/>
+  <nd ref="14353027522"/>
+  <nd ref="14353027523"/>
+  <nd ref="14353027524"/>
+  <nd ref="14353027525"/>
+  <nd ref="14353027526"/>
+  <nd ref="14353027531"/>
+  <nd ref="14353027530"/>
+  <nd ref="14353027529"/>
+  <nd ref="14353027528"/>
+  <nd ref="14353027527"/>
+  <nd ref="14353027532"/>
+  <nd ref="14353027534"/>
+  <nd ref="6589229718"/>
+  <nd ref="1412698819"/>
+  <nd ref="1412698039"/>
+  <nd ref="1412699261"/>
+  <nd ref="1412698463"/>
+  <nd ref="9005058599"/>
+  <nd ref="9005058598"/>
+  <nd ref="3266996089"/>
+  <nd ref="1412696524"/>
+  <tag k="source" v="NRCan-CanVec-8.0"/>
+ </way>
+ <way id="549209902" visible="true" version="2" changeset="119680844" timestamp="2022-04-13T18:27:21Z" user="user_8101879" uid="8101879">
+  <nd ref="1412696018"/>
+  <nd ref="1412696418"/>
+  <nd ref="1412700779"/>
+  <nd ref="9664098244"/>
+  <nd ref="1412698000"/>
+  <nd ref="1412697220"/>
+  <nd ref="1412697633"/>
+  <nd ref="1412699430"/>
+  <tag k="source" v="NRCan-CanVec-8.0"/>
+ </way>
+ <way id="1051623247" visible="true" version="1" changeset="119678911" timestamp="2022-04-13T17:30:29Z" user="user_8101879" uid="8101879">
+  <nd ref="1412699430"/>
+  <nd ref="1412698214"/>
+  <tag k="source" v="NRCan-CanVec-8.0"/>
+ </way>
+ <way id="1051623248" visible="true" version="2" changeset="119680844" timestamp="2022-04-13T18:27:21Z" user="user_8101879" uid="8101879">
+  <nd ref="1412696524"/>
+  <nd ref="1412696018"/>
+  <tag k="source" v="NRCan-CanVec-8.0"/>
+ </way>
+ <relation id="7841728" visible="true" version="2" changeset="119678911" timestamp="2022-04-13T17:30:29Z" user="user_8101879" uid="8101879">
+  <member type="way" ref="1051623247" role="outer"/>
+  <member type="way" ref="127697149" role="outer"/>
+  <member type="way" ref="1051623248" role="outer"/>
+  <member type="way" ref="549209902" role="outer"/>
+  <tag k="name" v="North Channel"/>
+  <tag k="natural" v="water"/>
+  <tag k="type" v="multipolygon"/>
+ </relation>
+</osm>

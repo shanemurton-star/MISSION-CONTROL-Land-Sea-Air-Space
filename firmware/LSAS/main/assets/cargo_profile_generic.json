@@ -1,0 +1,12 @@
+{
+  "source": "User-provided maritime-laker-profile-art.png",
+  "source_sha256": "a037f87e9f5d78c155f86d2fadcc498b189e72b0767a1803a940aa1667e6c89f",
+  "prepared": "2026-11-10",
+  "canvas": [
+    540,
+    176
+  ],
+  "decoded_argb_bytes": 380160,
+  "compressed_bytes": 51991,
+  "semantics": "Illustrative generic bulk cargo family, never identification or proof of laker subtype"
+}

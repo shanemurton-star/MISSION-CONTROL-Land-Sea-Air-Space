@@ -1,0 +1,3 @@
+Display ISR code-placement PASS: 11 required symbols, 54 reachable symbols
+NONE-only handle_vsync branch excluded; indirect callback targets and data remain runtime/manual audit requirements
+Indirect-call functions in audited graph: ['dw_gdma_channel_default_isr', 'mipi_dsi_dma_trans_done_cb']

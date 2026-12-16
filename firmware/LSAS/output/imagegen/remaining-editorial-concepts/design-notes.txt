@@ -1,0 +1,112 @@
+MISSION CONTROL — REMAINING EDITORIAL CONCEPT SET
+December 7, 2026. Built-in image generation. Sixteen saved PNG proposals.
+
+REVIEW STATUS
+Generated mockups for review, not approved implementation specifications yet.
+No firmware source edits, tests, builds, flashes, SD changes or USB interactions
+were performed. PNGs are larger concept canvases near the 1024:600 target ratio;
+they are not actual 1024x600 native LVGL screenshots. All displayed states,
+identities, observations, totals and ages are illustrative, never live evidence.
+Exact generation prompts including corrective passes are in generation-prompts.json.
+manifest.json records saved image sizes; gallery.html links all sixteen images.
+
+COVERAGE
+1 System Health: free-resource gauges, measured diagnostic layout and source list.
+2 Aircraft dossier: identity, wide generic airframe art, reported route, instruments.
+3 Vessel dossier: identity, generic hull art, AIS report, particulars, motion/age.
+4 Satellite dossier: pointing, predicted pass and nominal radio reference.
+5 APRS dossier: received station, map/trail, source-aware packet detail.
+6 Fleet Watch: friendly names, saved observations, approximate location, SD archive.
+7 Spotting: country table, selected evidence, watches, modes/bands/source footer.
+8 Parks on the Air: regional map, activation rows and mode legend.
+9 My POTA: eleven existing categories, official parks, Hunter/Activator DX.
+10 Station Logbook: logged metrics, continent/band/mode totals and recent records.
+11 Ham Alerts: inbox, immutable report evidence and existing rules access.
+12 Settings: all thirteen categories and visible fields/Save with active keyboard.
+13 Waterway detail: Soo Locks as shared layout for all five existing waterways.
+14 Parks Hunted: official totals/list, selected summary, accurate-map placeholder.
+15 Contact history: compact exact-call list reusable for other logbook drilldowns.
+16 Navigation: existing18+2 destinations, three columns, lighter icons and type.
+
+Other existing overview pages were mocked in previous batches. Activated parks,
+DX entities, awards/honors, Conditions/Notices, field-edit forms, search keyboards,
+confirmation dialogs, empty/loading/error states and zoom variations should reuse
+the appropriate patterns. They do not each have a separate new image here.
+This is a broad main-page and shared-detail set, not every possible UI state.
+
+SHARED DESIGN
+Continuous charcoal #101B23, ivory #EDF1F0, slate #A8B5BC, seafoam #74C3AE,
+warm gold #D9B578, fine rules #34454F, full-width Roboto with regular/medium body.
+Open structural regions, no cards or framed row stacks, restrained graphics.
+Functional controls/input surfaces remain clear; focus/selection must be visible.
+No individual-page station/local/UTC dashboard footer. Preserve canonical menu,
+actual Wi-Fi, native typography infrastructure and real source status separately.
+Generated backgrounds sometimes have subtle tonal shading; native implementation
+should use the canonical continuous matte surface, not a baked screenshot layer.
+
+ILLUSTRATION AND SEMANTIC LIMITS
+Generated geography is conceptual and can be inaccurate. In particular, the Soo
+Locks illustration is not an engineering map and does not establish the actual
+shoreline, lock placement, international boundary or Whitefish Bay orientation.
+APRS/Parks images likewise are not authoritative roads, coordinates or markers.
+Always use current prepared, georeferenced map assets and correct projections.
+No generated map may replace real map data or be copied into production merely
+because it looks attractive. Attribution must reflect the actual licensed asset;
+concept attribution strings do not prove a real map-source integration.
+
+Aircraft and vessel family artwork is generic, not an exact portrait of the
+identified tail/ship. Sample MMSI/IMO/call signs/route/particulars are not verified
+facts about an actual vessel or aircraft. Never ship these fixture values.
+Preserve real photo/family classification, source validity and unknown states.
+Bearing, trail geometry and ranges in generated APRS artwork are illustrative;
+retain actual native geodesic calculations and source provenance in implementation.
+APRS-IS is internet observation, not proof of direct RF reception. Do not add
+messaging/transmission or unsupported weather details just to fill the design.
+
+Fleet Watch must show last known data honestly, retain all saved favorites and
+confirmation-before-delete, and distinguish historical observations from current
+location. The 30-minute background checks/year archive already exist; a concept
+countdown is not a new scheduler. Saved-favorite stars should reflect actual state,
+not the decorative outline/filled variation shown in the illustrative rail.
+
+Spotting retained reports are capped/partial. Corrected band-strip counts total
+six displayed sample reports with zero bars for zero counts. Preserve canonical
+runtime colors, country-source approximation, provider-specific timing, disabled
+no-selection actions and watch/edit behavior. Never equate local scans to remote
+refresh. No extra provider/network rate changes are proposed.
+
+POTA summary credits are not arbitrary local QRZ contacts or proof of complete
+individual QSO history. Retain official/imported/local distinctions, official
+394 example total context and park-summary-only detail policy. Do not reintroduce
+US/Outside-US incomplete subtotals. Awards/honors/DX should use actual available
+records and missing-state handling, not invented rows. Test park references and
+names are expressly illustrative, not authentic POTA programme records.
+
+Logbook sample totals are24000. Band counts9000+6000+3500+2500+1500+800+600+100
+and mode counts12000+8000+3500+500 each sum24000. Continents sum24000; displayed
+percentages are rounded. Logged does not imply confirmed; actual flags only.
+UTC timestamps and exact-call history identity remain unchanged. The contact-list
+example has10visible of12total, with pagination; first-page Previous should be
+disabled natively even where the concept renders it as an available text action.
+Do not expand production rows at the expense of comfortable touch handling.
+
+System Health must bind measured free/total resources, actual sampling bounds and
+honest unavailable states. No fictitious CPU meter, health score or source-liveness
+claim. Gauge percent must mean FREE consistently; tap details and current metrics
+remain native. Real logs/diagnostics may have different counts/names than artwork.
+Satellite radio reference values are nominal existing examples, not current
+transmitter availability, scheduling advice or automatic Doppler calculations.
+
+Settings must preserve drafts, asynchronous persistence, keyboard lifecycle,
+Save visibility, scroll, validation, hidden credentials and actual category routing.
+The example form is only Ham Station; apply the same framework to other categories.
+Navigation must preserve exact route mapping, light canonical icons, full-row
+hit areas, current highlight, outside/close behavior, callbacks and20visibleactions.
+
+NEXT IMPLEMENTATION PROCESS (NOT PERFORMED)
+User reviews/selects concepts. Then inspect latest instructions/concurrent code,
+retain current controllers/data/providers/navigation, implement reusable native
+LVGL widgets and bounded assets, render true1024x600 screenshots, compare actual
+pixels against selected references, test source/error/async/lifecycle states and
+full build/flash budget. Flash only when separately authorized for that task.
+No panel is needed to review or further refine these concept images.

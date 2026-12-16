@@ -1,0 +1,60 @@
+APRS, SOLAR CONDITIONS AND BAND ACTIVITY — EDITORIAL CONCEPTS
+December 7, 2026. Generated with the built-in image-generation tool.
+Mockups only: no firmware edits, build, flash or USB interactions.
+All values, positions, source states and freshness text are illustrative.
+Existing native workspace previews and page/data source were inspected first.
+
+Shared prompt specification:
+Front-on flat landscape1024:600 touchscreen composition, no bezel/perspective.
+Continuous matte charcoal #101B23, ivory #EDF1F0, slate #A8B5BC,
+seafoam #74C3AE, gold #D9B578, hairline rules #34454F. Full-width Roboto,
+moderate hierarchy, balanced whitespace. No boxed cards or filled panels,
+neon/glow, thick borders, condensed fonts or station/clock footer.
+Canonical hamburger and actual Wi-Fi treatment, separate source status.
+Small explicit sample-data annotation. Native LVGL feasibility.
+
+APRS prompt specification:
+APRS Operations / APRS-IS state header. Dominant detailed southeastMichigan
+regional map with roads, local place labels and source attribution. Unboxed
+All/Mobile/Fixed/WX/Digi/Favorites filters; selected All underlined. Existing
+minus/Home/plus controls. Distinct station-type symbols, own-station marker,
+favorite star and selected short trail. Right Stations nearby summary26tracked,
+1247packets,8mobile/12fixed/3WX/3digi and five readable rows with type, distance
+and heard age. Tap-for-details hint. Receive-only footer and packet age.
+Do not add messaging, RF reception claims or unsupported feeds.
+
+Solar prompt specification:
+Solar Conditions / NOAA SWPC status header. Three unboxed columns with thin
+vertical separators. HF propagation GOOD, estimated DAY/NIGHT table for existing
+ten bands160/80/40/30/20/17/15/12/10/6m. Center six centered measurements in2x3
+grid, fine rules: F10.7flux156SFU, Kp2.3, A8, X-ray/peak C1.2/C3.1, wind410km/s,
+field5.2nT. Small metric information actions. Right R0/S0/G0 None with quiet
+six-tick0..5severity strips and explanations. Actual next-refresh space18:44,
+updated-age footer. No new data/prediction feeds, fake gauges or decorative sun.
+
+Band Activity prompt specification:
+Band Activity / PSK Reporter state. Summary444matching spots, receiver-area
+last-hour source disclosure. Eight unboxed mode controls with checks/underlines
+for FT8/FT4/WSPR; counts300/70/0/74/0/0/0/0 for FT8/FT4/JS8/WSPR/PSK/RTTY/CW/Other.
+Eleven thin-rule rows and aligned BAND/RELATIVE ACTIVITY/SPOTS/FARTHEST SENDER.
+Existing band colors on small dots and proportional bars; no filled band badges.
+Counts in band order160..6m:1,12,3,75,42,161,58,46,24,18,4, totaling444.
+Farthest sample sender and distance remain visible. Capped returned-feed disclosure
+and real source-next-refresh space. No HF button, callsign/grid header or newcharts.
+
+Before any later implementation:
+Treat these as design proposals, not actual LVGL screenshot evidence. Preserve
+all data/controller/interaction semantics and source cadence. Use real current
+georeferenced APRS maps and accurate marker/trail projections, never generated
+roads/positions as assets. Preserve favorites, classifications and station dossier.
+Map attribution must match the actual installed permitted asset source.
+APRS aggregate categories can overlap in the actual parser; do not force them to
+sum to tracked stations without verifying existing definitions.
+Solar band guidance remains a model, not measured availability or guaranteedpath.
+NOAA unknown/error/stale and actual units must remain truthful; zero storm state
+means the app's no-event display, not guaranteed healthy radio conditions.
+Band Activity is a capped receiver-area returned feed, not complete global scope.
+Mode selection, zero bars, counts, band colors, farthest records and next deadlines
+must remain sourced from current workers, with actual unknown states.
+Rendered native1024x600 comparisons and hardware checks belong to implementation,
+which has not been performed for these mockups.

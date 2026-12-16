@@ -1,0 +1,56 @@
+AIRCRAFT AND SATELLITES — EDITORIAL CONCEPTS
+December 7, 2026. Generated with the built-in image generation tool.
+Visual proposals only: no firmware edits, builds, flashes or USB interactions.
+All displayed callsigns, positions, metrics, freshness and orbital data are sample
+illustrations, not live observations or evidence of implementation.
+
+Saved concepts:
+aircraft-editorial-concept.png
+satellite-editorial-concept.png
+
+Shared direction / prompt specification:
+Front-on flat 1024:600 touchscreen UI composition, no bezel or perspective.
+Continuous matte charcoal #101B23, ivory #EDF1F0, slate #A8B5BC,
+seafoam #74C3AE and gold #D9B578. Thin rules #34454F. Full-width Roboto.
+Airy editorial hierarchy and balanced spacing. No cards, framed panels, neon,
+glow, heavy gradients or station/clock footer. Canonical hamburger and Wi-Fi.
+Use the same treatment as the established Mission Control/RF editorial pages.
+
+Aircraft prompt:
+Air Traffic Control header, unboxed star/Fleet Watch, Wi-Fi. Dominant left regional
+airspace circular radar, 25 NM, range rings/crosshair/bearing marks, discreet sweep.
+Class-specific differently sized heading-aware plane silhouettes: Light skyblue,
+Airliner seafoam, Military lavender, Other gold. Right Traffic nearby summary:
+12 in range, nearest DAL1427 at4.2NM. Five clean hairline-separated rows showing
+identity/class, distance/altitude/speed, favorite star. Footer class legend and
+actual-source-age space, sample-data annotation. Corrective edit: DAL1427's
+radar icon, roster icon and callsign all seafoam, favorite star remains gold.
+No functionality beyond current radar/list/dossier/Fleet Watch scope is proposed.
+
+Satellite prompt:
+Satellite Operations header, independent Orbit data state, Wi-Fi. Dominant left
+circular azimuth/elevation sky plot: 0deg horizon to90deg zenith, N/E/S/W, rings
+at30/60deg, satellite silhouettes and matching identity colors. Two above horizon.
+Right Passes with Local Time, active-first/tap-for-dossier hint. ISS and SO-50
+IN PASS with azimuth/elevation/range; RS-44 NEXT, FO-29/AO-7 UPCOMING with time,
+maximum elevation, duration and AOS/LOS azimuths. Thin separators; no status pills.
+Footer predicted-visibility limitation and actual TLE-age space, sample annotation.
+No new tracks/feeds, unsupported transmitter status or invented operational state.
+
+Implementation guardrails for later approval:
+The concepts are not pixel-perfect native renders. Use target1024x600, shared
+native LVGL components, true existing radar/polar projections and actual data.
+Do not derive positions from illustrative artwork or change geometry to imitate
+it. Preserve range, ordering, source validity, freshness, unknown states, class
+semantics, colors across map/list/legend, comfortable touch targets, animations,
+all existing dossier/Fleet Watch routes and runtime memory/network behavior.
+Current classifier can report Other; never infer military solely from appearance.
+TLE age should retain existing retrieval-age semantics, not become orbital epoch.
+Source lamps/freshness must bind real state and remain separate from Wi-Fi.
+These are page concepts only; dossier redesign is outside this proposal.
+
+Existing approved reference folder under Documents was unavailable due to macOS
+access restrictions, including an elevated read attempt. Workspace copies of the
+current RF editorial native screenshot and existing Aircraft/Satellite previews,
+plus current page/service source, were inspected instead. No user action was
+required because those sources established the shared visual direction.

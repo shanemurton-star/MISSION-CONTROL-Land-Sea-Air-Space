@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-16T12:01:36.439837-05:00",
+  "firmware_path": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS",
+  "build_pass": true,
+  "reconfigure_pass": true,
+  "runtime_changes": false,
+  "flash_performed": false,
+  "files": {
+    "build/MissionControl.bin": {
+      "bytes": 5668608,
+      "sha256": "f1969ef76d2ea116c29c0028e50bf3a0c80c60fb5aefe3c4a119672362c53e7f"
+    },
+    "build/MissionControl.elf": {
+      "bytes": 30697952,
+      "sha256": "1215cd5568ae3314cf37be594a2f64adfb5d04a615729c6a9ad306d88ca2074c"
+    },
+    "sdkconfig": {
+      "bytes": 125285,
+      "sha256": "83458b530f494d225c0a2f19a48dff38fa31aea2ffd12b1ce3edb4e636b0f464"
+    },
+    "dependencies.lock": {
+      "bytes": 10158,
+      "sha256": "ceafac164cd4165eb84f140e5cb334dfc5a2a155d7a1b8926de269d1344573fe"
+    },
+    ".vscode/settings.json": {
+      "bytes": 501,
+      "sha256": "ec54ef16a5b7d9e2e919d274aafc48854400eece17bf59e6e7e1f0320e6cf98a"
+    }
+  },
+  "app_partition_bytes": 6291456,
+  "app_free_bytes": 622848
+}

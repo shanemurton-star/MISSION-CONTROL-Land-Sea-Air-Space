@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="720" viewBox="0 0 360 720">
+  <defs>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcecff"/><stop offset="0.48" stop-color="#83b9dc"/>
+      <stop offset="0.52" stop-color="#1789bd"/><stop offset="1" stop-color="#07506f"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f7fbff"/><stop offset="1" stop-color="#9ec9e5"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <g id="water"><path d="M18 101 Q42 94 66 101 T114 101 T162 101 T210 101 T258 101 T306 101 T354 101" fill="none" stroke="#25d7f2" stroke-width="2" opacity=".7"/></g>
+  </defs>
+
+  <!-- Great Lakes self-unloader -->
+  <g transform="translate(0 0)">
+    <ellipse cx="188" cy="87" rx="164" ry="8" fill="#20c9ef" opacity=".16" filter="url(#glow)"/>
+    <path d="M17 69 L51 58 L313 58 L347 71 L326 88 L57 88 Z" fill="url(#hull)" stroke="#72e8ff" stroke-width="2"/>
+    <path d="M60 55 L60 38 L108 38 L115 55 M270 55 L270 25 L319 25 L326 58" fill="url(#deck)" stroke="#a8eaff" stroke-width="2"/>
+    <path d="M79 37 L79 25 L101 25 L101 37 M286 24 L286 12 L308 12 L308 24" fill="#cdeaff" stroke="#72e8ff"/>
+    <path d="M112 48 L270 48 M125 47 L292 17" fill="none" stroke="#63d9f5" stroke-width="3"/>
+    <circle cx="144" cy="66" r="3" fill="#ffd166"/><circle cx="169" cy="66" r="3" fill="#ffd166"/><circle cx="194" cy="66" r="3" fill="#ffd166"/>
+    <use href="#water"/>
+  </g>
+
+  <!-- Bulk/container cargo -->
+  <g transform="translate(0 120)">
+    <ellipse cx="188" cy="87" rx="164" ry="8" fill="#20c9ef" opacity=".16" filter="url(#glow)"/>
+    <path d="M17 69 L42 58 L328 58 L348 70 L326 88 L55 88 Z" fill="url(#hull)" stroke="#72e8ff" stroke-width="2"/>
+    <path d="M50 56 L50 28 L91 28 L101 58" fill="url(#deck)" stroke="#a8eaff" stroke-width="2"/>
+    <path d="M58 27 L58 17 L84 17 L84 27" fill="#dcecff"/>
+    <g fill="#1789bd" stroke="#72e8ff"><rect x="112" y="39" width="43" height="17"/><rect x="158" y="39" width="43" height="17"/><rect x="204" y="39" width="43" height="17"/><rect x="250" y="39" width="43" height="17"/></g>
+    <path d="M70 17 V7 M66 7 H75" stroke="#72e8ff" stroke-width="2"/>
+    <use href="#water"/>
+  </g>
+
+  <!-- Tanker -->
+  <g transform="translate(0 240)">
+    <ellipse cx="188" cy="87" rx="164" ry="8" fill="#20c9ef" opacity=".16" filter="url(#glow)"/>
+    <path d="M16 68 L43 57 L333 57 L349 70 L323 88 L56 88 Z" fill="url(#hull)" stroke="#72e8ff" stroke-width="2"/>
+    <path d="M275 56 L275 27 L322 27 L331 59 M286 26 L286 14 L310 14 L310 26" fill="url(#deck)" stroke="#a8eaff" stroke-width="2"/>
+    <path d="M62 48 H272 M73 36 H257 M88 36 V55 M128 36 V55 M168 36 V55 M208 36 V55 M248 36 V55" fill="none" stroke="#53d5ef" stroke-width="2"/>
+    <circle cx="109" cy="45" r="8" fill="#176e91" stroke="#72e8ff"/><circle cx="189" cy="45" r="8" fill="#176e91" stroke="#72e8ff"/>
+    <use href="#water"/>
+  </g>
+
+  <!-- Tug and workboat -->
+  <g transform="translate(0 360)">
+    <ellipse cx="190" cy="87" rx="120" ry="8" fill="#20c9ef" opacity=".18" filter="url(#glow)"/>
+    <path d="M70 64 L105 55 L285 56 L324 70 L300 87 L102 87 Z" fill="url(#hull)" stroke="#72e8ff" stroke-width="2"/>
+    <path d="M126 54 L138 29 L225 29 L252 57" fill="url(#deck)" stroke="#a8eaff" stroke-width="2"/>
+    <path d="M151 28 L151 13 L207 13 L207 28 M178 13 V3 M168 3 H189" fill="#cdeaff" stroke="#72e8ff" stroke-width="2"/>
+    <g fill="#0b4664"><rect x="148" y="35" width="18" height="10"/><rect x="171" y="35" width="18" height="10"/><rect x="194" y="35" width="18" height="10"/></g>
+    <path d="M111 56 Q93 43 77 56" fill="none" stroke="#ffd166" stroke-width="4"/>
+    <use href="#water"/>
+  </g>
+
+  <!-- Passenger / ferry -->
+  <g transform="translate(0 480)">
+    <ellipse cx="188" cy="87" rx="158" ry="8" fill="#20c9ef" opacity=".16" filter="url(#glow)"/>
+    <path d="M22 68 L55 58 L326 58 L349 70 L325 88 L59 88 Z" fill="url(#hull)" stroke="#72e8ff" stroke-width="2"/>
+    <path d="M69 57 L88 22 L296 22 L326 59 Z" fill="url(#deck)" stroke="#a8eaff" stroke-width="2"/>
+    <path d="M101 21 L119 10 H245 L269 22" fill="#dcecff" stroke="#72e8ff"/>
+    <g fill="#0b4664"><path d="M101 31 H285 L298 43 H94 Z"/><path d="M84 47 H312 L320 55 H80 Z"/></g>
+    <path d="M179 10 V2 M171 2 H188" stroke="#72e8ff" stroke-width="2"/>
+    <use href="#water"/>
+  </g>
+
+  <!-- Sail / pleasure / other -->
+  <g transform="translate(0 600)">
+    <ellipse cx="190" cy="87" rx="125" ry="8" fill="#20c9ef" opacity=".18" filter="url(#glow)"/>
+    <path d="M64 69 L305 69 L286 88 L99 88 Z" fill="url(#hull)" stroke="#72e8ff" stroke-width="2"/>
+    <path d="M184 66 V5 L271 64 Z" fill="#8fdcf5" opacity=".9" stroke="#dcecff" stroke-width="2"/>
+    <path d="M179 14 L179 66 L112 64 Z" fill="#dcecff" opacity=".9" stroke="#72e8ff" stroke-width="2"/>
+    <path d="M184 5 V70" stroke="#eaf7ff" stroke-width="3"/>
+    <use href="#water"/>
+  </g>
+</svg>

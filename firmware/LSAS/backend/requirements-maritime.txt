@@ -1,0 +1,2 @@
+websockets>=14,<17
+certifi>=2025.8.3

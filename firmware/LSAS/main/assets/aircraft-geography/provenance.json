@@ -1,0 +1,21 @@
+{
+  "source": "Natural Earth maintainer GeoJSON",
+  "downloaded": "2026-11-10",
+  "source_urls": [
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_1_states_provinces.geojson"
+  ],
+  "license": "Public domain",
+  "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "countries_scale": "1:110m",
+  "states_scale": "1:50m (US and Canada only)",
+  "coordinate_resolution_degrees": 0.01,
+  "points": 35189,
+  "rings": 622,
+  "regions": 241,
+  "states_provinces": 64,
+  "raw_sha256": {
+    "countries.geojson": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+    "states-provinces.geojson": "69a0e06e640b2d505858ae1cb63034e4677f3000b35a98e16312932b98c426b9"
+  }
+}

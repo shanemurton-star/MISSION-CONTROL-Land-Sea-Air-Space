@@ -1,0 +1,22 @@
+menu "SportsTracker"
+
+config SPORTS_FEED_URL
+    string "SportsTracker feed URL"
+    default ""
+    help
+        Versioned feed endpoint, for example http://192.168.1.20:8088/v1/feed.
+        Leave blank to keep using the built-in preview snapshot.
+
+config SPORTS_FEED_ALLOW_HTTP
+    bool "Allow insecure HTTP feed during local development"
+    default y
+    help
+        Development only. Production builds must disable this and use HTTPS.
+
+config MARITIME_FEED_URL
+    string "Legacy maritime gateway URL (unused in standalone mode)"
+    default ""
+    help
+        Retained for compatibility. Maritime connects directly to AISStream and NOAA.
+
+endmenu

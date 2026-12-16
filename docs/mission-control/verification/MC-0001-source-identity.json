@@ -1,0 +1,94 @@
+{
+  "cycle": "MC-0001",
+  "checked_at": "2026-12-16T06:33:22-05:00",
+  "branch": "main",
+  "head": "d5a8aa621447ba20d6198de62698b60b1e56783b",
+  "active_application_git_state": "untracked firmware/SportsTracker/",
+  "source_files": {
+    "main/main.c": {
+      "sha256": "5153d2f18e459645968d12392f572ec356dd689c0130deab4a5f5f90d9317be2",
+      "matches_prior_package": true
+    },
+    "main/aprs_dashboard.c": {
+      "sha256": "70d48bc3d51ab634d196bfc1e75b329bdb03f06ae4a8f09786508e6a76ccdfb5",
+      "matches_prior_package": true
+    },
+    "main/aprs_dashboard.h": {
+      "sha256": "43edcb4988f99dad242c8e278064a8c6d0c61fafda166239bf693f15c58717c6",
+      "matches_prior_package": true
+    },
+    "main/aprs_count_font.c": {
+      "sha256": "43646de1982406eed90740295e9ea883f1d6f367474b31f3bab9015ccee05370",
+      "matches_prior_package": true
+    },
+    "main/aprs_types.h": {
+      "sha256": "9423ec493d9400c32fb3c4967225f0e1b1df245e89bf40690a01b3b5cedaf2f9",
+      "matches_prior_package": true
+    },
+    "main/aprs_service.c": {
+      "sha256": "977a6bcb946060412e1ad57380a41d8834bbfbbe71241e72447ea2063a64bc2a",
+      "matches_prior_package": true
+    },
+    "main/aprs_map_palette.h": {
+      "sha256": "5eccdeae2c24e24a19f3b0b04e439fbde14ca7be4ce1759919e8b54b228d4a7b",
+      "matches_prior_package": true
+    },
+    "main/signal_observatory.c": {
+      "sha256": "4e19721ab7dee61d0ea87af29fe1098c482bd26ccd2fbe472df2212b3c6dfed2",
+      "matches_prior_package": true
+    },
+    "main/signal_observatory.h": {
+      "sha256": "b9b2d94882b1d9d331d47d6e7d2faec7d89a53ce7e681408443a2ea2dfb89b0e",
+      "matches_prior_package": true
+    },
+    "main/reach_viewport.h": {
+      "sha256": "9bb97a62b51fb2fc4763342474ab44988dda9ce254e4d63e9901b8020a89c45e",
+      "matches_prior_package": true
+    },
+    "main/editorial_widgets.c": {
+      "sha256": "a00290ef61f1f4ec3e6e7becf74515f3948ced35287e3758275f51f7d9e84734",
+      "matches_prior_package": true
+    },
+    "main/editorial_widgets.h": {
+      "sha256": "0bdb379174986beab2595525ad0106653f74d779d9dec77b34d2a25c37de0830",
+      "matches_prior_package": true
+    },
+    "main/rf_editorial.c": {
+      "sha256": "bb480a7202d207c43529a1ed340a2ebe97448a8d58638c374defede9570c9dec",
+      "matches_prior_package": true
+    },
+    "main/CMakeLists.txt": {
+      "sha256": "9d167fb2f2272353f1214dd7aee69c63f2a1a9f0d671da154b2ba44eb79d9fe5",
+      "matches_prior_package": true
+    }
+  },
+  "preservation": {
+    "preexisting_files_checked": 1222,
+    "all_unchanged": true,
+    "baseline_manifest_sha256": "93b24e0b551e472f224b004af50c8808c1288ca77a1a51a9f0eb63f58a684cbe",
+    "full_local_manifest": "firmware/SportsTracker/build/continuity-recovery-MC-0001/baseline.json"
+  },
+  "artifacts": {
+    "MissionControl.bin": {
+      "bytes": 5668640,
+      "sha256": "eba696ae5336647ce056f611126b1d4e24b0811a7c6a0f350928cc6fbaf2df33",
+      "matches_prior_flashed_package": true
+    },
+    "MissionControl.elf": {
+      "bytes": 30722800,
+      "sha256": "40d611b29e724a41ab127aacae6b3bd1db18d716c596642e95f66240a09113f9",
+      "matches_prior_flashed_package": true
+    }
+  },
+  "prior_flash": {
+    "flashed": true,
+    "flash_verified": true,
+    "flashed_at_utc": "2026-12-15T07:25:59.840599+00:00",
+    "source_manifest_matches_current": true,
+    "hardware_ui_acceptance": "unknown; no new device session in MC-0001"
+  },
+  "app_partition_bytes": 6291456,
+  "app_headroom_bytes": 622816,
+  "app_headroom_percent": 9.9,
+  "source_paths_relative_to": "firmware/SportsTracker/"
+}

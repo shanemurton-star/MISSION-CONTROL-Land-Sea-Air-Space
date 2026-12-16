@@ -1,0 +1,9 @@
+CM MissionControl 40m 7.1MHz dipole 10m full hemisphere pec 61
+CE
+GW 1 61 -10.556072464788732 0 10 10.556072464788732 0 10 0.001
+GE 0
+GN 1
+FR 0 1 0 0 7.1 0
+EX 0 1 31 0 1 0
+RP 0 91 360 1000 0 0 1 1 0 0
+EN

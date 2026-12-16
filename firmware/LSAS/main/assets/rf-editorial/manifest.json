@@ -1,0 +1,110 @@
+[
+  {
+    "name": "solar",
+    "x": 34,
+    "y": 114,
+    "w": 64,
+    "h": 62,
+    "contours": 9,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 1189,
+    "sha256": "ff5d0ea8981e4380b3527ce8572a63cfc05e6e757211ab6618659d7b387e59d3"
+  },
+  {
+    "name": "bands",
+    "x": 286,
+    "y": 120,
+    "w": 54,
+    "h": 50,
+    "contours": 4,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 501,
+    "sha256": "0af291d8aef06136dbdff05adab1fd208d313a3bead28c895aa16489bc8533c9"
+  },
+  {
+    "name": "parks",
+    "x": 532,
+    "y": 119,
+    "w": 82,
+    "h": 53,
+    "contours": 3,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 1711,
+    "sha256": "53e1e42483cf90b20af34838e781312f565f77b4290f5bb5ebf64b7f571628fd"
+  },
+  {
+    "name": "logbook",
+    "x": 782,
+    "y": 122,
+    "w": 68,
+    "h": 45,
+    "contours": 9,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 1479,
+    "sha256": "12ccd0c1dcc0e68c4e7f5558b1e8dc59fe8e96e0440493edc2fb7e96802b9910"
+  },
+  {
+    "name": "reach",
+    "x": 33,
+    "y": 338,
+    "w": 71,
+    "h": 65,
+    "contours": 19,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 2276,
+    "sha256": "0b5331b8396e0d77e4092569d96a11c1ced793e4d8616071c93bd883b77e533d"
+  },
+  {
+    "name": "spotting",
+    "x": 286,
+    "y": 338,
+    "w": 61,
+    "h": 62,
+    "contours": 19,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 1808,
+    "sha256": "b00e75c2454816166b3615201549b50466f6ff2bdf09e02b009b6d68aea5b6ec"
+  },
+  {
+    "name": "contact",
+    "x": 531,
+    "y": 343,
+    "w": 54,
+    "h": 54,
+    "contours": 2,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 1155,
+    "sha256": "8575d5353a5c3acf092da1fea2fcb323d52166db5d224380829230d9b71c10ef"
+  },
+  {
+    "name": "aprs",
+    "x": 792,
+    "y": 341,
+    "w": 49,
+    "h": 59,
+    "contours": 3,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 1301,
+    "sha256": "d8b6c834ea1f1515fb814f1da47328809d95f1f902acca4734e2bd09ca0e0499"
+  },
+  {
+    "name": "bell",
+    "x": 921,
+    "y": 10,
+    "w": 23,
+    "h": 29,
+    "contours": 3,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96",
+    "bytes": 591,
+    "sha256": "07a3e507690ffb29fb50f5ec2179dae6a0cf52da879a4244e7327399ae6158ca"
+  }
+]

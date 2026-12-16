@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (109178 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3940105979" visible="true" version="3" changeset="184482067" timestamp="2026-06-23T15:31:59Z" user="Casteo" uid="23604826" lat="42.3455724" lon="-82.9467345">
+  <tag k="man_made" v="survey_point"/>
+  <tag k="name" v="Turning Point 172"/>
+  <tag k="note" v="42°20'48.853&quot;N 82°56'43.654&quot;W (NAD27)"/>
+  <tag k="ref" v="TP172"/>
+  <tag k="source" v="International Boundary Commission - digital boundary"/>
+  <tag k="start_date" v="1909"/>
+ </node>
+ <node id="12162817496" visible="true" version="2" changeset="156334986" timestamp="2024-09-08T04:06:54Z" user="MapGrid" uid="12608153" lat="42.0412297" lon="-83.1521273"/>
+ <node id="12162817497" visible="true" version="3" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.0675778" lon="-83.1526514"/>
+ <node id="12162837179" visible="true" version="2" changeset="156349535" timestamp="2024-09-08T12:25:47Z" user="MapGrid" uid="12608153" lat="42.1494053" lon="-83.1300259"/>
+ <node id="12162837180" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1424689" lon="-83.1310559"/>
+ <node id="12162837181" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1299938" lon="-83.1364203"/>
+ <node id="12162837182" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1246467" lon="-83.1389952"/>
+ <node id="12162837183" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1130914" lon="-83.1392527"/>
+ <node id="12162837184" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1072971" lon="-83.1395102"/>
+ <node id="12162837185" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.0850381" lon="-83.1440592"/>
+ <node id="12162837186" visible="true" version="2" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.0907606" lon="-83.1413680"/>
+ <node id="12162837187" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1183441" lon="-83.1393815"/>
+ <node id="12162837188" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1012793" lon="-83.1398965"/>
+ <node id="12162837189" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.1355634" lon="-83.1341458"/>
+ <node id="12162837190" visible="true" version="1" changeset="156335427" timestamp="2024-09-08T04:41:28Z" user="MapGrid" uid="12608153" lat="42.0786678" lon="-83.1467200"/>
+ <node id="12163414543" visible="true" version="1" changeset="156349535" timestamp="2024-09-08T12:25:47Z" user="MapGrid" uid="12608153" lat="42.1634036" lon="-83.1299402"/>
+ <node id="12163414544" visible="true" version="2" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2385016" lon="-83.1295728"/>
+ <node id="12163414592" visible="true" version="1" changeset="156350322" timestamp="2024-09-08T12:42:30Z" user="MapGrid" uid="12608153" lat="42.2590164" lon="-83.1115937"/>
+ <node id="12163414593" visible="true" version="1" changeset="156350322" timestamp="2024-09-08T12:42:30Z" user="MapGrid" uid="12608153" lat="42.2634947" lon="-83.1093407"/>
+ <node id="12163414594" visible="true" version="1" changeset="156350322" timestamp="2024-09-08T12:42:30Z" user="MapGrid" uid="12608153" lat="42.2413860" lon="-83.1272793"/>
+ <node id="12163414595" visible="true" version="1" changeset="156350322" timestamp="2024-09-08T12:42:30Z" user="MapGrid" uid="12608153" lat="42.2471363" lon="-83.1233740"/>
+ <node id="12163414596" visible="true" version="1" changeset="156350322" timestamp="2024-09-08T12:42:30Z" user="MapGrid" uid="12608153" lat="42.2545696" lon="-83.1143833"/>
+ <node id="12163414597" visible="true" version="1" changeset="156350322" timestamp="2024-09-08T12:42:30Z" user="MapGrid" uid="12608153" lat="42.2735610" lon="-83.1045714"/>
+ <node id="12163486592" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.3123068" lon="-83.0724813"/>
+ <node id="12163486593" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.2926064" lon="-83.0937536"/>
+ <node id="12163486594" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.2905069" lon="-83.0960571"/>
+ <node id="12163486595" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.3113366" lon="-83.0744706"/>
+ <node id="12163486596" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.3104612" lon="-83.0759661"/>
+ <node id="12163486597" visible="true" version="2" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3194621" lon="-83.0581177"/>
+ <node id="12163486599" visible="true" version="2" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3202766" lon="-83.0553043"/>
+ <node id="12163486600" visible="true" version="2" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3189649" lon="-83.0603205"/>
+ <node id="12163487635" visible="true" version="2" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2399128" lon="-83.1284275"/>
+ <node id="12163487637" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3183214" lon="-83.0619857"/>
+ <node id="12163487638" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3170528" lon="-83.0640859"/>
+ <node id="12163487639" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3307744" lon="-82.9880567"/>
+ <node id="12163487640" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3302968" lon="-82.9918403"/>
+ <node id="12163487642" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3356966" lon="-82.9676315"/>
+ <node id="12163487643" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3356948" lon="-82.9643935"/>
+ <node id="12163487644" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3383647" lon="-82.9554553"/>
+ <node id="12163487645" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3439230" lon="-82.9498673"/>
+ <node id="12163487647" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3398199" lon="-82.9533746"/>
+ <node id="12163487648" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3372137" lon="-82.9577802"/>
+ <node id="12163487649" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3361988" lon="-82.9609920"/>
+ <node id="12163487650" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3351044" lon="-82.9710675"/>
+ <node id="12163487651" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3315189" lon="-82.9849717"/>
+ <node id="12163487652" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3302524" lon="-82.9953575"/>
+ <node id="12163487653" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3309802" lon="-83.0143691"/>
+ <node id="12163487654" visible="true" version="1" changeset="156352206" timestamp="2024-09-08T13:34:43Z" user="MapGrid" uid="12608153" lat="42.3273316" lon="-83.0284882"/>
+ <node id="12163487701" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.3092117" lon="-83.0777525"/>
+ <node id="12163487702" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.3077699" lon="-83.0794339"/>
+ <node id="12163487703" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.3062139" lon="-83.0808985"/>
+ <node id="12163487704" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.2857572" lon="-83.0991192"/>
+ <node id="12163487705" visible="true" version="1" changeset="156351291" timestamp="2024-09-08T13:08:59Z" user="MapGrid" uid="12608153" lat="42.2883971" lon="-83.0977247"/>
+ <node id="12164098239" visible="true" version="1" changeset="156363289" timestamp="2024-09-08T17:51:20Z" user="MapGrid" uid="12608153" lat="42.3512181" lon="-82.9245902"/>
+ <node id="13450475442" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.3524585" lon="-82.9537358"/>
+ <node id="13450475443" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.3538046" lon="-82.9716349"/>
+ <node id="13450475444" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.3508342" lon="-82.9787827"/>
+ <node id="13450475445" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.3419954" lon="-82.9995330"/>
+ <node id="13450475446" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.3354679" lon="-83.0095715"/>
+ <node id="13450475447" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2517673" lon="-83.1177729"/>
+ <node id="13450475448" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2432753" lon="-83.1115971"/>
+ <node id="13450475449" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2386844" lon="-83.1095586"/>
+ <node id="13450475450" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2329174" lon="-83.1101379"/>
+ <node id="13450475451" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2272453" lon="-83.1119833"/>
+ <node id="13450475452" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2231299" lon="-83.1128416"/>
+ <node id="13450475453" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2169165" lon="-83.1122837"/>
+ <node id="13450475454" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2085887" lon="-83.1118760"/>
+ <node id="13450475455" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.2016587" lon="-83.1114469"/>
+ <node id="13450475456" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.1963334" lon="-83.1100307"/>
+ <node id="13450475457" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.1916278" lon="-83.1110177"/>
+ <node id="13450475458" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.1880824" lon="-83.1156097"/>
+ <node id="13450475459" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.1853795" lon="-83.1215105"/>
+ <node id="13450475460" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353" lat="42.1843615" lon="-83.1297481"/>
+ <node id="13591806054" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0693776" lon="-83.1516888"/>
+ <node id="13591806055" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0839642" lon="-83.1662709"/>
+ <node id="13591806056" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0905091" lon="-83.1759161"/>
+ <node id="13591806057" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0959547" lon="-83.1799716"/>
+ <node id="13591806058" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1014556" lon="-83.1827396"/>
+ <node id="13591806059" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1046237" lon="-83.1821281"/>
+ <node id="13591806060" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1099646" lon="-83.1797892"/>
+ <node id="13591806061" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1164988" lon="-83.1773323"/>
+ <node id="13591806062" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1239157" lon="-83.1763452"/>
+ <node id="13591806063" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1279262" lon="-83.1754762"/>
+ <node id="13591806064" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1318886" lon="-83.1735128"/>
+ <node id="13591806065" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1368295" lon="-83.1730622"/>
+ <node id="13591806066" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1433211" lon="-83.1718499"/>
+ <node id="13591806067" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1502497" lon="-83.1698758"/>
+ <node id="13591806068" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1572967" lon="-83.1648439"/>
+ <node id="13591806069" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1634523" lon="-83.1634492"/>
+ <node id="13591806070" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1698061" lon="-83.1630308"/>
+ <node id="13591806071" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1728197" lon="-83.1619364"/>
+ <node id="13591806072" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1763421" lon="-83.1593937"/>
+ <node id="13591806073" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1835293" lon="-83.1535894"/>
+ <node id="13591806074" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1878858" lon="-83.1504029"/>
+ <node id="13591806075" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.1962481" lon="-83.1478280"/>
+ <node id="13591806076" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2013826" lon="-83.1459934"/>
+ <node id="13591806077" visible="true" version="2" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.2045894" lon="-83.1434349"/>
+ <node id="13591806078" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2092509" lon="-83.1295198"/>
+ <node id="13591806081" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0751549" lon="-83.1799650"/>
+ <node id="13591806082" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0948396" lon="-83.1791411"/>
+ <node id="13591806083" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0906601" lon="-83.1820964"/>
+ <node id="13591806084" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0846578" lon="-83.1821437"/>
+ <node id="13591806085" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0775748" lon="-83.1808587"/>
+ <node id="13591806086" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0677891" lon="-83.1752068"/>
+ <node id="13591806087" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0616163" lon="-83.1668812"/>
+ <node id="13591806088" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.0585029" lon="-83.1524709"/>
+ <node id="13591806094" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2347272" lon="-83.1424151"/>
+ <node id="13591806095" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2302890" lon="-83.1430950"/>
+ <node id="13591806096" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2253916" lon="-83.1420656"/>
+ <node id="13591806097" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2208967" lon="-83.1394337"/>
+ <node id="13591806098" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2177464" lon="-83.1386761"/>
+ <node id="13591806099" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2140493" lon="-83.1360637"/>
+ <node id="13591806100" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353" lat="42.2114670" lon="-83.1295239"/>
+ <node id="13795318908" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1856686" lon="-83.1297361"/>
+ <node id="13795318909" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1843148" lon="-83.1426382"/>
+ <node id="13795318910" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1841838" lon="-83.1437858"/>
+ <node id="13795318911" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1839640" lon="-83.1445646"/>
+ <node id="13795318912" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1835631" lon="-83.1456620"/>
+ <node id="13795318913" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1831331" lon="-83.1464278"/>
+ <node id="13795318914" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1825236" lon="-83.1472372"/>
+ <node id="13795318915" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1815326" lon="-83.1482931"/>
+ <node id="13795318916" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1811090" lon="-83.1487861"/>
+ <node id="13795318917" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1809352" lon="-83.1489935"/>
+ <node id="13795318918" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1808781" lon="-83.1491661"/>
+ <node id="13795318919" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1800744" lon="-83.1563796"/>
+ <node id="13795318920" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353" lat="42.1843387" lon="-83.1424104"/>
+ <node id="13958811391" visible="true" version="1" changeset="184452368" timestamp="2026-06-22T23:04:55Z" user="Casteo" uid="23604826" lat="42.3391641" lon="-83.0038872"/>
+ <way id="4862289" visible="true" version="6" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353">
+  <nd ref="12163414544"/>
+  <nd ref="13591806094"/>
+  <nd ref="13591806095"/>
+  <nd ref="13591806096"/>
+  <nd ref="13591806097"/>
+  <nd ref="13591806098"/>
+  <nd ref="13591806099"/>
+  <nd ref="13591806100"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1098120021" visible="true" version="4" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353">
+  <nd ref="12162817497"/>
+  <nd ref="13591806088"/>
+  <nd ref="12162817496"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1314085023" visible="true" version="7" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353">
+  <nd ref="12163414544"/>
+  <nd ref="13591806100"/>
+  <nd ref="13591806078"/>
+  <nd ref="13795318908"/>
+  <nd ref="13450475460"/>
+  <nd ref="12163414543"/>
+  <nd ref="12162837179"/>
+  <nd ref="12162837180"/>
+  <nd ref="12162837189"/>
+  <nd ref="12162837181"/>
+  <nd ref="12162837182"/>
+  <nd ref="12162837187"/>
+  <nd ref="12162837183"/>
+  <nd ref="12162837184"/>
+  <nd ref="12162837188"/>
+  <nd ref="12162837186"/>
+  <nd ref="12162837185"/>
+  <nd ref="12162837190"/>
+  <nd ref="13591806054"/>
+  <nd ref="12162817497"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1314152410" visible="true" version="9" changeset="184482067" timestamp="2026-06-23T15:31:59Z" user="Casteo" uid="23604826">
+  <nd ref="12164098239"/>
+  <nd ref="3940105979"/>
+  <nd ref="12163487645"/>
+  <nd ref="12163487647"/>
+  <nd ref="12163487644"/>
+  <nd ref="12163487648"/>
+  <nd ref="12163487649"/>
+  <nd ref="12163487643"/>
+  <nd ref="12163487642"/>
+  <nd ref="12163487650"/>
+  <nd ref="12163487651"/>
+  <nd ref="12163487639"/>
+  <nd ref="12163487640"/>
+  <nd ref="12163487652"/>
+  <nd ref="12163487653"/>
+  <nd ref="12163487654"/>
+  <nd ref="12163486599"/>
+  <nd ref="12163486597"/>
+  <nd ref="12163486600"/>
+  <nd ref="12163487637"/>
+  <nd ref="12163487638"/>
+  <nd ref="12163486592"/>
+  <nd ref="12163486595"/>
+  <nd ref="12163486596"/>
+  <nd ref="12163487701"/>
+  <nd ref="12163487702"/>
+  <nd ref="12163487703"/>
+  <nd ref="12163486593"/>
+  <nd ref="12163486594"/>
+  <nd ref="12163487705"/>
+  <nd ref="12163487704"/>
+  <nd ref="12163414597"/>
+  <nd ref="12163414593"/>
+  <nd ref="12163414592"/>
+  <nd ref="12163414596"/>
+  <nd ref="13450475447"/>
+  <nd ref="12163414595"/>
+  <nd ref="12163414594"/>
+  <nd ref="12163487635"/>
+  <nd ref="12163414544"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1466494693" visible="true" version="5" changeset="184482067" timestamp="2026-06-23T15:31:59Z" user="Casteo" uid="23604826">
+  <nd ref="3940105979"/>
+  <nd ref="13450475442"/>
+  <nd ref="13450475443"/>
+  <nd ref="13450475444"/>
+  <nd ref="13450475445"/>
+  <nd ref="13958811391"/>
+  <nd ref="13450475446"/>
+  <nd ref="12163487653"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1466494694" visible="true" version="1" changeset="177141824" timestamp="2026-01-12T14:56:52Z" user="quincylvania" uid="4515353">
+  <nd ref="13450475447"/>
+  <nd ref="13450475448"/>
+  <nd ref="13450475449"/>
+  <nd ref="13450475450"/>
+  <nd ref="13450475451"/>
+  <nd ref="13450475452"/>
+  <nd ref="13450475453"/>
+  <nd ref="13450475454"/>
+  <nd ref="13450475455"/>
+  <nd ref="13450475456"/>
+  <nd ref="13450475457"/>
+  <nd ref="13450475458"/>
+  <nd ref="13450475459"/>
+  <nd ref="13450475460"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1482083086" visible="true" version="2" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353">
+  <nd ref="13591806077"/>
+  <nd ref="13591806076"/>
+  <nd ref="13591806075"/>
+  <nd ref="13591806074"/>
+  <nd ref="13591806073"/>
+  <nd ref="13795318919"/>
+  <nd ref="13591806072"/>
+  <nd ref="13591806071"/>
+  <nd ref="13591806070"/>
+  <nd ref="13591806069"/>
+  <nd ref="13591806068"/>
+  <nd ref="13591806067"/>
+  <nd ref="13591806066"/>
+  <nd ref="13591806065"/>
+  <nd ref="13591806064"/>
+  <nd ref="13591806063"/>
+  <nd ref="13591806062"/>
+  <nd ref="13591806061"/>
+  <nd ref="13591806060"/>
+  <nd ref="13591806059"/>
+  <nd ref="13591806058"/>
+  <nd ref="13591806057"/>
+  <nd ref="13591806082"/>
+  <tag k="canoe" v="yes"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="oneway:canoe" v="no"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1482083087" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353">
+  <nd ref="13591806081"/>
+  <nd ref="13591806086"/>
+  <nd ref="13591806087"/>
+  <nd ref="13591806088"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1482083090" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353">
+  <nd ref="13591806082"/>
+  <nd ref="13591806083"/>
+  <nd ref="13591806084"/>
+  <nd ref="13591806085"/>
+  <nd ref="13591806081"/>
+  <tag k="canoe" v="yes"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="oneway:canoe" v="no"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1482083091" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353">
+  <nd ref="13591806082"/>
+  <nd ref="13591806056"/>
+  <nd ref="13591806055"/>
+  <nd ref="13591806054"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1482083092" visible="true" version="1" changeset="178923268" timestamp="2026-02-23T02:23:34Z" user="quincylvania" uid="4515353">
+  <nd ref="13591806078"/>
+  <nd ref="13591806077"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1509042227" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353">
+  <nd ref="13795318920"/>
+  <nd ref="13795318909"/>
+  <nd ref="13795318910"/>
+  <nd ref="13795318911"/>
+  <nd ref="13795318912"/>
+  <nd ref="13795318913"/>
+  <nd ref="13795318914"/>
+  <nd ref="13795318915"/>
+  <nd ref="13795318916"/>
+  <nd ref="13795318917"/>
+  <nd ref="13795318918"/>
+  <tag k="canoe" v="yes"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="oneway:canoe" v="no"/>
+  <tag k="open_water" v="no"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1509042234" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353">
+  <nd ref="13795318908"/>
+  <nd ref="13795318920"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1509042235" visible="true" version="1" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353">
+  <nd ref="13795318918"/>
+  <nd ref="13795318919"/>
+  <tag k="canoe" v="yes"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:ar" v="نهر ديترويت"/>
+  <tag k="name:bn" v="ডেট্রয়েট নদী"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:en" v="Detroit River"/>
+  <tag k="name:es" v="Río Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="name:ja" v="デトロイト川"/>
+  <tag k="name:ko" v="디트로이트강"/>
+  <tag k="name:sv" v="Detroitfloden"/>
+  <tag k="name:vi" v="Sông Detroit"/>
+  <tag k="name:zh" v="底特律河"/>
+  <tag k="oneway:canoe" v="no"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <relation id="7730524" visible="true" version="16" changeset="182209698" timestamp="2026-05-04T14:55:00Z" user="quincylvania" uid="4515353">
+  <member type="way" ref="1314152410" role="main_stream"/>
+  <member type="way" ref="1314085023" role="main_stream"/>
+  <member type="way" ref="4862289" role="side_stream"/>
+  <member type="way" ref="1098120021" role="main_stream"/>
+  <member type="way" ref="1466494693" role="side_stream"/>
+  <member type="way" ref="1466494694" role="side_stream"/>
+  <member type="way" ref="1482083091" role="side_stream"/>
+  <member type="way" ref="1482083086" role="side_stream"/>
+  <member type="way" ref="1482083092" role="side_stream"/>
+  <member type="way" ref="1482083090" role="side_stream"/>
+  <member type="way" ref="1482083087" role="side_stream"/>
+  <member type="way" ref="1509042234" role="side_stream"/>
+  <member type="way" ref="1509042227" role="side_stream"/>
+  <member type="way" ref="1509042235" role="side_stream"/>
+  <tag k="gnis:feature_id" v="624587"/>
+  <tag k="name" v="Detroit River"/>
+  <tag k="name:br" v="Stêr Detroit"/>
+  <tag k="name:fr" v="Rivière Détroit"/>
+  <tag k="type" v="waterway"/>
+  <tag k="waterway" v="river"/>
+  <tag k="wikidata" v="Q318435"/>
+  <tag k="wikipedia" v="en:Detroit River"/>
+ </relation>
+</osm>

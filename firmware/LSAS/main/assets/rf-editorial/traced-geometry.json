@@ -1,0 +1,92 @@
+[
+  {
+    "name": "solar",
+    "x": 34,
+    "y": 114,
+    "w": 64,
+    "h": 62,
+    "contours": 9,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "bands",
+    "x": 286,
+    "y": 120,
+    "w": 54,
+    "h": 50,
+    "contours": 4,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "parks",
+    "x": 532,
+    "y": 119,
+    "w": 82,
+    "h": 53,
+    "contours": 3,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "logbook",
+    "x": 782,
+    "y": 122,
+    "w": 68,
+    "h": 45,
+    "contours": 9,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "reach",
+    "x": 33,
+    "y": 338,
+    "w": 71,
+    "h": 65,
+    "contours": 19,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "spotting",
+    "x": 286,
+    "y": 338,
+    "w": 61,
+    "h": 62,
+    "contours": 19,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "contact",
+    "x": 531,
+    "y": 343,
+    "w": 54,
+    "h": 54,
+    "contours": 2,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "aprs",
+    "x": 792,
+    "y": 341,
+    "w": 49,
+    "h": 59,
+    "contours": 3,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  },
+  {
+    "name": "bell",
+    "x": 921,
+    "y": 10,
+    "w": 23,
+    "h": 29,
+    "contours": 3,
+    "source": "Approved illustration silhouette, vector traced; no text or screen raster",
+    "reference_sha256": "76ca7a93181f4847524c8a522cf985a3df25b993f7c365dfb8045993156fff96"
+  }
+]

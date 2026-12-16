@@ -1,0 +1,347 @@
+[
+  {
+    "name": "signal_controller_test",
+    "kind": "native LVGL host fixture",
+    "started_at_utc": "2026-12-16T11:27:07.020327+00:00",
+    "command": [
+      "./build/continuity-recovery-MC-0001/host/signal_controller_test",
+      "./build/continuity-recovery-MC-0001/screens/signal",
+      "./build/editorial-recovery/map-pack/sd/missioncontrol"
+    ],
+    "environment_overrides": {
+      "ASAN_OPTIONS": "detect_leaks=0"
+    },
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "signal_observatory_test",
+    "kind": "native LVGL host fixture",
+    "started_at_utc": "2026-12-16T11:27:07.891537+00:00",
+    "command": [
+      "./build/continuity-recovery-MC-0001/host/signal_observatory_test",
+      "./build/continuity-recovery-MC-0001/screens/signal/map-stress.png",
+      "./build/continuity-recovery-MC-0001/screens/signal/no-data.png",
+      "./build/continuity-recovery-MC-0001/screens/signal/scrolled.png"
+    ],
+    "environment_overrides": {
+      "ASAN_OPTIONS": "detect_leaks=0"
+    },
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_map_test",
+    "kind": "native LVGL host fixture",
+    "started_at_utc": "2026-12-16T11:27:14.652800+00:00",
+    "command": [
+      "./build/continuity-recovery-MC-0001/host/aprs_map_test",
+      "./build/continuity-recovery-MC-0001/screens/aprs/overview.png"
+    ],
+    "environment_overrides": {
+      "ASAN_OPTIONS": "detect_leaks=0",
+      "MC_APRS_TILE_ROOT": "./build/reach-aprs-polish/map-tiles"
+    },
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_detail_test",
+    "kind": "native LVGL host fixture",
+    "started_at_utc": "2026-12-16T11:27:15.815861+00:00",
+    "command": [
+      "./build/continuity-recovery-MC-0001/host/aprs_detail_test",
+      "./build/continuity-recovery-MC-0001/screens/aprs/station-detail.png"
+    ],
+    "environment_overrides": {
+      "ASAN_OPTIONS": "detect_leaks=0"
+    },
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_map_worker_test",
+    "kind": "host worker/cache fault injection",
+    "started_at_utc": "2026-12-16T11:27:16.155247+00:00",
+    "command": [
+      "./build/continuity-recovery-MC-0001/host/aprs_map_worker_test",
+      "./build/pota-preview-tiles/6-15-22.png"
+    ],
+    "environment_overrides": {
+      "ASAN_OPTIONS": "detect_leaks=0"
+    },
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "reach_viewport",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_reach_viewport.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_reach_viewport"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_reach_viewport"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "health_models",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_health_models.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_health_models"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_health_models"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "reach_dot_draw",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_reach_dot_draw.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_reach_dot_draw"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_reach_dot_draw"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_view_state",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_aprs_view_state.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_aprs_view_state"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_aprs_view_state"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_map_feedback",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_aprs_map_feedback.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_aprs_map_feedback"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_aprs_map_feedback"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "map_tile_owner",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_map_tile_owner.c",
+      "main/map_tile_owner.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_map_tile_owner"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_map_tile_owner"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_store",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_aprs_store.c",
+      "main/aprs_store.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_aprs_store"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_aprs_store"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_semantics",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_aprs_semantics.c",
+      "main/aprs_parser.c",
+      "main/aprs_store.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_aprs_semantics"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_aprs_semantics"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_cache",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_aprs_cache.c",
+      "main/aprs_cache.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_aprs_cache"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_aprs_cache"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  },
+  {
+    "name": "aprs_overview",
+    "kind": "host model ASan/UBSan",
+    "command": [
+      "cc",
+      "-std=c11",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I",
+      "./main",
+      "-I",
+      "./test/host",
+      "test/host/test_aprs_overview.c",
+      "main/aprs_overview.c",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "./build/continuity-recovery-MC-0001/test_aprs_overview"
+    ],
+    "run_command": [
+      "./build/continuity-recovery-MC-0001/test_aprs_overview"
+    ],
+    "exit": 0,
+    "passed": true,
+    "working_directory": "firmware/SportsTracker"
+  }
+]

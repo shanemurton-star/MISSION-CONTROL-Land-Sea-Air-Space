@@ -1,0 +1,9 @@
+CM MissionControl 14.1MHz 10m high dipole full hemisphere soil 121
+CE
+GW 1 121 -5.315469113475177 0 10 5.315469113475177 0 10 0.001
+GE 0
+GN 2 0 0 0 13 0.005
+FR 0 1 0 0 14.1 0
+EX 0 1 61 0 1 0
+RP 0 91 360 1000 0 0 1 1 0 0
+EN

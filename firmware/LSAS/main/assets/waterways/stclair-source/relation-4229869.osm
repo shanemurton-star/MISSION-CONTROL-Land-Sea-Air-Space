@@ -1,0 +1,1939 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (276987 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="724729441" visible="true" version="3" changeset="140392639" timestamp="2023-08-25T23:54:18Z" user="PierZen" uid="226516" lat="42.5354331" lon="-82.6686538"/>
+ <node id="1314714412" visible="true" version="2" changeset="27064538" timestamp="2014-11-27T10:39:01Z" user="HolgerJeromin" uid="67862" lat="43.0009789" lon="-82.4214701"/>
+ <node id="1327748004" visible="true" version="2" changeset="27064538" timestamp="2014-11-27T10:39:01Z" user="HolgerJeromin" uid="67862" lat="42.7508006" lon="-82.4716714"/>
+ <node id="2174138498" visible="true" version="4" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153" lat="42.4867197" lon="-82.4383647"/>
+ <node id="2190428015" visible="true" version="2" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5256070" lon="-82.4553436"/>
+ <node id="2190499579" visible="true" version="3" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153" lat="42.5601464" lon="-82.4123013"/>
+ <node id="2193392599" visible="true" version="3" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153" lat="42.6314546" lon="-82.4838790"/>
+ <node id="3207405178" visible="true" version="3" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6191651" lon="-82.5196268"/>
+ <node id="3207405179" visible="true" version="3" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6398466" lon="-82.5087640"/>
+ <node id="3207405180" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6469394" lon="-82.5087257"/>
+ <node id="3207405181" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:32Z" user="HolgerJeromin" uid="67862" lat="42.6648736" lon="-82.5097098"/>
+ <node id="3207405182" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:32Z" user="HolgerJeromin" uid="67862" lat="42.6982469" lon="-82.4969472"/>
+ <node id="3207405183" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:32Z" user="HolgerJeromin" uid="67862" lat="42.7043248" lon="-82.4936748"/>
+ <node id="3207405184" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:32Z" user="HolgerJeromin" uid="67862" lat="42.7163258" lon="-82.4831137"/>
+ <node id="3207405185" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:32Z" user="HolgerJeromin" uid="67862" lat="42.7293297" lon="-82.4847202"/>
+ <node id="3207405186" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.7404956" lon="-82.4813585"/>
+ <node id="3207405187" visible="true" version="2" changeset="27065896" timestamp="2014-11-27T12:03:28Z" user="HolgerJeromin" uid="67862" lat="42.7603489" lon="-82.4674537"/>
+ <node id="3207405188" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.7699368" lon="-82.4682463"/>
+ <node id="3207405189" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.7877546" lon="-82.4719487"/>
+ <node id="3207405190" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.7999802" lon="-82.4787644"/>
+ <node id="3207405191" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8088391" lon="-82.4810363"/>
+ <node id="3207405192" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8234675" lon="-82.4801948"/>
+ <node id="3207405193" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8430300" lon="-82.4698745"/>
+ <node id="3207405194" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8525833" lon="-82.4676433"/>
+ <node id="3207405195" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8634217" lon="-82.4692498"/>
+ <node id="3207405196" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8788582" lon="-82.4715702"/>
+ <node id="3207405197" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8872071" lon="-82.4723140"/>
+ <node id="3207405198" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.8965139" lon="-82.4683573"/>
+ <node id="3207405199" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9102426" lon="-82.4602952"/>
+ <node id="3207405200" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9286734" lon="-82.4548510"/>
+ <node id="3207405201" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9338357" lon="-82.4516083"/>
+ <node id="3207405202" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9418941" lon="-82.4431892"/>
+ <node id="3207405203" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9545675" lon="-82.4259643"/>
+ <node id="3207405204" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9678185" lon="-82.4175520"/>
+ <node id="3207405205" visible="true" version="2" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353" lat="42.9717743" lon="-82.4158691">
+  <tag k="waterway" v="confluence"/>
+ </node>
+ <node id="3207405206" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9761491" lon="-82.4146203"/>
+ <node id="3207405207" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9795662" lon="-82.4162416"/>
+ <node id="3207405208" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9849310" lon="-82.4203024"/>
+ <node id="3207405209" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9929609" lon="-82.4242740"/>
+ <node id="3207405210" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="42.9976119" lon="-82.4238129"/>
+ <node id="3207405211" visible="true" version="1" changeset="27064538" timestamp="2014-11-27T10:38:33Z" user="HolgerJeromin" uid="67862" lat="43.0032296" lon="-82.4202044"/>
+ <node id="3207470742" visible="true" version="3" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6221062" lon="-82.5166914"/>
+ <node id="3207470746" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:16Z" user="HolgerJeromin" uid="67862" lat="42.6906359" lon="-82.4998584"/>
+ <node id="3207470752" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.7019994" lon="-82.4949269"/>
+ <node id="3207470756" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.7543428" lon="-82.4698652"/>
+ <node id="3207470758" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.7657285" lon="-82.4678984"/>
+ <node id="3207470759" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.7732398" lon="-82.4689326"/>
+ <node id="3207470760" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.7948819" lon="-82.4759219"/>
+ <node id="3207471861" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8023909" lon="-82.4793826"/>
+ <node id="3207471862" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8154342" lon="-82.4806569"/>
+ <node id="3207471863" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8713345" lon="-82.4636968"/>
+ <node id="3207471864" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8722777" lon="-82.4633193"/>
+ <node id="3207471865" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8751077" lon="-82.4621868"/>
+ <node id="3207471866" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8844100" lon="-82.4584637"/>
+ <node id="3207471868" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8885677" lon="-82.4576440"/>
+ <node id="3207471869" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8899984" lon="-82.4711273"/>
+ <node id="3207471871" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8955658" lon="-82.4591257"/>
+ <node id="3207471872" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.8999537" lon="-82.4602290"/>
+ <node id="3207471873" visible="true" version="1" changeset="27065896" timestamp="2014-11-27T12:03:17Z" user="HolgerJeromin" uid="67862" lat="42.9070147" lon="-82.4621909"/>
+ <node id="4571605348" visible="true" version="3" changeset="156752898" timestamp="2024-09-18T02:37:56Z" user="MapGrid" uid="12608153" lat="42.6359756" lon="-82.5002178"/>
+ <node id="4571605349" visible="true" version="3" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6337172" lon="-82.4905551"/>
+ <node id="4571627551" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5829037" lon="-82.4624507"/>
+ <node id="4571627552" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5836840" lon="-82.4563618"/>
+ <node id="4571627628" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5551639" lon="-82.4140005"/>
+ <node id="4571627629" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5527469" lon="-82.4187129"/>
+ <node id="4571630701" visible="true" version="4" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4840525" lon="-82.4502921"/>
+ <node id="4571841652" visible="true" version="1" changeset="44664913" timestamp="2016-12-25T17:05:31Z" user="canoehead" uid="4882474" lat="42.5801942" lon="-82.4461231"/>
+ <node id="4571841653" visible="true" version="1" changeset="44664913" timestamp="2016-12-25T17:05:32Z" user="canoehead" uid="4882474" lat="42.5739846" lon="-82.4437628"/>
+ <node id="4571842251" visible="true" version="3" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4986898" lon="-82.4825240"/>
+ <node id="4571842252" visible="true" version="3" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4977874" lon="-82.4920975"/>
+ <node id="4606766035" visible="true" version="1" changeset="45147960" timestamp="2017-01-13T21:29:40Z" user="canoehead" uid="4882474" lat="42.5271342" lon="-82.5703585"/>
+ <node id="4606766036" visible="true" version="2" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5226756" lon="-82.5682031"/>
+ <node id="4606769322" visible="true" version="1" changeset="45148008" timestamp="2017-01-13T21:31:00Z" user="canoehead" uid="4882474" lat="42.5401052" lon="-82.5509958"/>
+ <node id="4606769323" visible="true" version="2" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5372593" lon="-82.5502233"/>
+ <node id="4606769324" visible="true" version="2" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5330534" lon="-82.5502877"/>
+ <node id="4606769325" visible="true" version="2" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5295115" lon="-82.5499615"/>
+ <node id="6196192209" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6333312" lon="-82.4889300"/>
+ <node id="6196192210" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6329051" lon="-82.4872612"/>
+ <node id="6196192211" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6323922" lon="-82.4858665"/>
+ <node id="6196192212" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6319263" lon="-82.4847532"/>
+ <node id="6196192213" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6312076" lon="-82.4835627"/>
+ <node id="6196192214" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6303225" lon="-82.4827983"/>
+ <node id="6196192215" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6296959" lon="-82.4824451"/>
+ <node id="6196192216" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6276807" lon="-82.4816850"/>
+ <node id="6196192217" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6261579" lon="-82.4813168"/>
+ <node id="6196192218" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6246766" lon="-82.4809474"/>
+ <node id="6196192219" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6233050" lon="-82.4806519"/>
+ <node id="6196192220" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6215578" lon="-82.4802978"/>
+ <node id="6196192221" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6204339" lon="-82.4800204"/>
+ <node id="6196192222" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6194919" lon="-82.4797085"/>
+ <node id="6196192223" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6186823" lon="-82.4794417"/>
+ <node id="6196192224" visible="true" version="3" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.6179052" lon="-82.4791472"/>
+ <node id="6196192225" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6170611" lon="-82.4787992"/>
+ <node id="6196192226" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6162219" lon="-82.4784486"/>
+ <node id="6196192227" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6153094" lon="-82.4779848"/>
+ <node id="6196192228" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6145156" lon="-82.4774571"/>
+ <node id="6196192229" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6127649" lon="-82.4766267"/>
+ <node id="6196192230" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6107631" lon="-82.4759292"/>
+ <node id="6196192231" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6102273" lon="-82.4757635"/>
+ <node id="6196192232" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6096470" lon="-82.4757401"/>
+ <node id="6196192233" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6086506" lon="-82.4760820"/>
+ <node id="6196192234" visible="true" version="3" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.6075046" lon="-82.4768362"/>
+ <node id="6196192235" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6063284" lon="-82.4775889"/>
+ <node id="6196192236" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6051939" lon="-82.4781882"/>
+ <node id="6196192237" visible="true" version="3" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.6027232" lon="-82.4792810"/>
+ <node id="6196201695" visible="true" version="3" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.6019982" lon="-82.4795735"/>
+ <node id="6196201696" visible="true" version="3" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.6012001" lon="-82.4798034"/>
+ <node id="6196201697" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.6005291" lon="-82.4798681"/>
+ <node id="6196201698" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5997243" lon="-82.4797890"/>
+ <node id="6196201699" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5989170" lon="-82.4796483"/>
+ <node id="6196201700" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5981069" lon="-82.4794350"/>
+ <node id="6196201701" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5974770" lon="-82.4791471"/>
+ <node id="6196201702" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5967551" lon="-82.4787185"/>
+ <node id="6196201703" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5960647" lon="-82.4781972"/>
+ <node id="6196201704" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5953687" lon="-82.4774900"/>
+ <node id="6196201705" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5941479" lon="-82.4760115"/>
+ <node id="6196201707" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5921654" lon="-82.4738014"/>
+ <node id="6196201708" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5910754" lon="-82.4727285"/>
+ <node id="6196201709" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5895193" lon="-82.4710978"/>
+ <node id="6196201710" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5882476" lon="-82.4698961"/>
+ <node id="6196201711" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5868179" lon="-82.4686193"/>
+ <node id="6196201712" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5848668" lon="-82.4668383"/>
+ <node id="6196201713" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5832754" lon="-82.4650839"/>
+ <node id="6196201714" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5830763" lon="-82.4646504"/>
+ <node id="6196201715" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5828490" lon="-82.4635726"/>
+ <node id="6196245587" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5837674" lon="-82.4551128"/>
+ <node id="6196245588" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5836761" lon="-82.4535267"/>
+ <node id="6196245589" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5831589" lon="-82.4512283"/>
+ <node id="6196245590" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5827279" lon="-82.4501927"/>
+ <node id="6196245591" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5819929" lon="-82.4481507"/>
+ <node id="6196245592" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5820916" lon="-82.4473686"/>
+ <node id="6196245594" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5822627" lon="-82.4470471"/>
+ <node id="6196245595" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5825198" lon="-82.4467995"/>
+ <node id="6196245596" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5832874" lon="-82.4465346"/>
+ <node id="6196245597" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5842809" lon="-82.4461046"/>
+ <node id="6196245598" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5846242" lon="-82.4458892"/>
+ <node id="6196245599" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5849298" lon="-82.4456134"/>
+ <node id="6196245600" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5851335" lon="-82.4453717"/>
+ <node id="6196245601" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5853301" lon="-82.4450774"/>
+ <node id="6196245602" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5856057" lon="-82.4444954"/>
+ <node id="6196245603" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5861975" lon="-82.4426216"/>
+ <node id="6196245604" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5862926" lon="-82.4421524"/>
+ <node id="6196245605" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5863632" lon="-82.4415867"/>
+ <node id="6196245606" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5863756" lon="-82.4407125"/>
+ <node id="6196245607" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5862476" lon="-82.4398430"/>
+ <node id="6196245608" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5861219" lon="-82.4393920"/>
+ <node id="6196245609" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5857552" lon="-82.4385559"/>
+ <node id="6196245610" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5848096" lon="-82.4375335"/>
+ <node id="6196245611" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5840736" lon="-82.4367640"/>
+ <node id="6196245612" visible="true" version="1" changeset="66172365" timestamp="2019-01-09T18:58:25Z" user="canoehead" uid="4882474" lat="42.5834795" lon="-82.4362367"/>
+ <node id="6196245613" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5825490" lon="-82.4354989"/>
+ <node id="6196245614" visible="true" version="1" changeset="66172365" timestamp="2019-01-09T18:58:25Z" user="canoehead" uid="4882474" lat="42.5816027" lon="-82.4348332"/>
+ <node id="6196245615" visible="true" version="1" changeset="66172365" timestamp="2019-01-09T18:58:25Z" user="canoehead" uid="4882474" lat="42.5808932" lon="-82.4344539"/>
+ <node id="6196245616" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5803053" lon="-82.4341652"/>
+ <node id="6196245617" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5792249" lon="-82.4337217"/>
+ <node id="6196245618" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5779938" lon="-82.4331331"/>
+ <node id="6196245619" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5768280" lon="-82.4325164"/>
+ <node id="6196245620" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5762395" lon="-82.4321737"/>
+ <node id="6196245621" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5752570" lon="-82.4314087"/>
+ <node id="6196245622" visible="true" version="1" changeset="66172365" timestamp="2019-01-09T18:58:25Z" user="canoehead" uid="4882474" lat="42.5744075" lon="-82.4305696"/>
+ <node id="6196245623" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5734346" lon="-82.4293624"/>
+ <node id="6196245624" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5730793" lon="-82.4289081"/>
+ <node id="6196245625" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5728998" lon="-82.4285574"/>
+ <node id="6196245626" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5726793" lon="-82.4276360"/>
+ <node id="6196245627" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5727289" lon="-82.4267506"/>
+ <node id="6196245630" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5734885" lon="-82.4227635"/>
+ <node id="6196245631" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5735921" lon="-82.4221948"/>
+ <node id="6196245632" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5737043" lon="-82.4215047"/>
+ <node id="6196245633" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5736564" lon="-82.4211318"/>
+ <node id="6196245634" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5735363" lon="-82.4208161"/>
+ <node id="6196245635" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5733917" lon="-82.4206027"/>
+ <node id="6196245636" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5731671" lon="-82.4204123"/>
+ <node id="6196245637" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5729350" lon="-82.4203237"/>
+ <node id="6196245638" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5726856" lon="-82.4203244"/>
+ <node id="6196245639" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5723710" lon="-82.4203269"/>
+ <node id="6196245641" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5713012" lon="-82.4204444"/>
+ <node id="6196245642" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5703794" lon="-82.4206675"/>
+ <node id="6196245645" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5683587" lon="-82.4211193"/>
+ <node id="6196245646" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5675371" lon="-82.4213335"/>
+ <node id="6196245647" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5665769" lon="-82.4215033"/>
+ <node id="6196245648" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5661669" lon="-82.4215529"/>
+ <node id="6196245649" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5657347" lon="-82.4215777"/>
+ <node id="6196245650" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5652818" lon="-82.4215449"/>
+ <node id="6196245651" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5633628" lon="-82.4214863"/>
+ <node id="6196245652" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5629795" lon="-82.4214515"/>
+ <node id="6196245653" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5626266" lon="-82.4213734"/>
+ <node id="6196245654" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5622656" lon="-82.4212457"/>
+ <node id="6196245655" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5598337" lon="-82.4204805"/>
+ <node id="6196245656" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5591598" lon="-82.4200468"/>
+ <node id="6196245657" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5590106" lon="-82.4198238"/>
+ <node id="6196245658" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5588839" lon="-82.4195383"/>
+ <node id="6196245659" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5587712" lon="-82.4187623"/>
+ <node id="6196245660" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5591210" lon="-82.4167677"/>
+ <node id="6196245661" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5594687" lon="-82.4153086"/>
+ <node id="6196245662" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5597177" lon="-82.4145308"/>
+ <node id="6196245663" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5599785" lon="-82.4136885"/>
+ <node id="6196411710" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5602232" lon="-82.4125207"/>
+ <node id="6196411712" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5595163" lon="-82.4120515"/>
+ <node id="6196411713" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5590356" lon="-82.4120507"/>
+ <node id="6196411714" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5583441" lon="-82.4120883"/>
+ <node id="6196411715" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5558290" lon="-82.4132077"/>
+ <node id="6196411716" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5516855" lon="-82.4202416"/>
+ <node id="6196411717" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5501366" lon="-82.4203441"/>
+ <node id="6196411718" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5478919" lon="-82.4201081"/>
+ <node id="6196411719" visible="true" version="1" changeset="66174196" timestamp="2019-01-09T20:08:22Z" user="canoehead" uid="4882474" lat="42.5463901" lon="-82.4202636"/>
+ <node id="6196411720" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5441808" lon="-82.4202905"/>
+ <node id="6196411721" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5425174" lon="-82.4202465"/>
+ <node id="6196411722" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5417511" lon="-82.4199332"/>
+ <node id="6196411723" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5415460" lon="-82.4197313"/>
+ <node id="6196411724" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5409817" lon="-82.4184173"/>
+ <node id="6196411725" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5406327" lon="-82.4166849"/>
+ <node id="6196411726" visible="true" version="1" changeset="66174196" timestamp="2019-01-09T20:08:23Z" user="canoehead" uid="4882474" lat="42.5401465" lon="-82.4146206"/>
+ <node id="6196411727" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5398381" lon="-82.4134146"/>
+ <node id="6196411728" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5391597" lon="-82.4115261"/>
+ <node id="6196411729" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5389383" lon="-82.4109484"/>
+ <node id="6196411730" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5387251" lon="-82.4103992"/>
+ <node id="6196411731" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5379452" lon="-82.4092869"/>
+ <node id="6196411732" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5373221" lon="-82.4085416"/>
+ <node id="6196411733" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5358362" lon="-82.4069839"/>
+ <node id="6196411734" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5348591" lon="-82.4058894"/>
+ <node id="6196411735" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5335341" lon="-82.4045000"/>
+ <node id="6196411736" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5324974" lon="-82.4035108"/>
+ <node id="6196411737" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5318548" lon="-82.4030212"/>
+ <node id="6196411738" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5307795" lon="-82.4024285"/>
+ <node id="6196411739" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5305366" lon="-82.4023250"/>
+ <node id="6196411740" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5298858" lon="-82.4024643"/>
+ <node id="6196411741" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5294055" lon="-82.4029566"/>
+ <node id="6196411742" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5282410" lon="-82.4048731"/>
+ <node id="6196411743" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5277585" lon="-82.4059159"/>
+ <node id="6196411744" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5263241" lon="-82.4094104"/>
+ <node id="6196411746" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5256889" lon="-82.4107256"/>
+ <node id="6196411747" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5252215" lon="-82.4116953"/>
+ <node id="6196411748" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5250287" lon="-82.4120532"/>
+ <node id="6196411749" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5244206" lon="-82.4128418"/>
+ <node id="6196411750" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5238295" lon="-82.4130483"/>
+ <node id="6196411751" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5233994" lon="-82.4131224"/>
+ <node id="6196411752" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5221464" lon="-82.4132727"/>
+ <node id="6196411753" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5207004" lon="-82.4136160"/>
+ <node id="6196411754" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5188355" lon="-82.4141905"/>
+ <node id="6196411755" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5176626" lon="-82.4146135"/>
+ <node id="6196411756" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5168143" lon="-82.4150225"/>
+ <node id="6196411757" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5158543" lon="-82.4155257"/>
+ <node id="6196411758" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5156364" lon="-82.4157946"/>
+ <node id="6196411759" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5154866" lon="-82.4161125"/>
+ <node id="6196411760" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5154141" lon="-82.4172363"/>
+ <node id="6196411761" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5159462" lon="-82.4192319"/>
+ <node id="6196411762" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5166526" lon="-82.4221577"/>
+ <node id="6196411763" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5169863" lon="-82.4236748"/>
+ <node id="6196411764" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5172832" lon="-82.4246647"/>
+ <node id="6196411765" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5174371" lon="-82.4250749"/>
+ <node id="6196411766" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5184827" lon="-82.4265221"/>
+ <node id="6196411767" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5190170" lon="-82.4277937"/>
+ <node id="6196411768" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5192796" lon="-82.4289845"/>
+ <node id="6196411769" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5191702" lon="-82.4297472"/>
+ <node id="6196411770" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5186853" lon="-82.4305792"/>
+ <node id="6196411771" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5172688" lon="-82.4313105"/>
+ <node id="6196411772" visible="true" version="1" changeset="66174196" timestamp="2019-01-09T20:08:23Z" user="canoehead" uid="4882474" lat="42.5162307" lon="-82.4317397"/>
+ <node id="6196411773" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5153021" lon="-82.4322039"/>
+ <node id="6196411774" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5147045" lon="-82.4326314"/>
+ <node id="6196411775" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5141362" lon="-82.4337217"/>
+ <node id="6196411776" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5139757" lon="-82.4352084"/>
+ <node id="6196411777" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5137936" lon="-82.4359171"/>
+ <node id="6196411778" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5131139" lon="-82.4374284"/>
+ <node id="6196411779" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5127091" lon="-82.4378538"/>
+ <node id="6196411780" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5116020" lon="-82.4379389"/>
+ <node id="6196411781" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5106630" lon="-82.4374719"/>
+ <node id="6196411782" visible="true" version="1" changeset="66174196" timestamp="2019-01-09T20:08:24Z" user="canoehead" uid="4882474" lat="42.5090684" lon="-82.4368641"/>
+ <node id="6196411783" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5082637" lon="-82.4365870"/>
+ <node id="6196411784" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5070448" lon="-82.4363824"/>
+ <node id="6196417964" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5059325" lon="-82.4363449"/>
+ <node id="6196417965" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5056372" lon="-82.4364364"/>
+ <node id="6196417966" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5054221" lon="-82.4365535"/>
+ <node id="6196417967" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5041522" lon="-82.4379746"/>
+ <node id="6196417968" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5034362" lon="-82.4388424"/>
+ <node id="6196417969" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5028056" lon="-82.4395047"/>
+ <node id="6196417970" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5022810" lon="-82.4399479"/>
+ <node id="6196417971" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5017047" lon="-82.4403600"/>
+ <node id="6196417972" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5009725" lon="-82.4408033"/>
+ <node id="6196417973" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5004247" lon="-82.4411369"/>
+ <node id="6196417974" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5000578" lon="-82.4413359"/>
+ <node id="6196417975" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4986844" lon="-82.4413423"/>
+ <node id="6196417976" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4979070" lon="-82.4408833"/>
+ <node id="6196417977" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4955971" lon="-82.4391170"/>
+ <node id="6196417978" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4942993" lon="-82.4381423"/>
+ <node id="6196417979" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4929497" lon="-82.4369644"/>
+ <node id="6196417980" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4917156" lon="-82.4357681"/>
+ <node id="6196417981" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4911895" lon="-82.4353121"/>
+ <node id="6196417982" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4900825" lon="-82.4345809"/>
+ <node id="6196417983" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4895506" lon="-82.4345851"/>
+ <node id="6196417984" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4892712" lon="-82.4347008"/>
+ <node id="6196420785" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4889966" lon="-82.4349090"/>
+ <node id="6196420787" visible="true" version="4" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4864916" lon="-82.4387950"/>
+ <node id="6198203069" visible="true" version="2" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6034577" lon="-82.4789058"/>
+ <node id="6198249948" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5863346" lon="-82.4403141"/>
+ <node id="6201595773" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5797614" lon="-82.4339337"/>
+ <node id="7566843430" visible="true" version="2" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153" lat="42.5813503" lon="-82.4346833"/>
+ <node id="7578314598" visible="true" version="6" changeset="157178650" timestamp="2024-09-27T16:04:48Z" user="MapGrid" uid="12608153" lat="42.6377386" lon="-82.5041812"/>
+ <node id="7697432666" visible="true" version="2" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153" lat="42.4801832" lon="-82.4528326"/>
+ <node id="8766622819" visible="true" version="3" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6402520" lon="-82.6622924"/>
+ <node id="8766622820" visible="true" version="2" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6385608" lon="-82.6605225"/>
+ <node id="8766622821" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6379933" lon="-82.6599002"/>
+ <node id="8766622822" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6343942" lon="-82.6562524"/>
+ <node id="8766622823" visible="true" version="2" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6329194" lon="-82.6536416"/>
+ <node id="8766622824" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6292003" lon="-82.6491285"/>
+ <node id="8766622825" visible="true" version="2" changeset="155388163" timestamp="2024-08-17T20:09:47Z" user="Trail_Caretaker" uid="10927321" lat="42.6288345" lon="-82.6482957"/>
+ <node id="8766622826" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6286477" lon="-82.6460815"/>
+ <node id="8766622827" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6292476" lon="-82.6418758"/>
+ <node id="8766622828" visible="true" version="2" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6299538" lon="-82.6340084"/>
+ <node id="8766622829" visible="true" version="2" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6297073" lon="-82.6316645"/>
+ <node id="8766622830" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6264848" lon="-82.6263189"/>
+ <node id="8766622831" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6240375" lon="-82.6220918"/>
+ <node id="8766622832" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6219060" lon="-82.6178003"/>
+ <node id="8766622833" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6214481" lon="-82.6124358"/>
+ <node id="8766622834" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6217955" lon="-82.6068783"/>
+ <node id="8766622835" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6229007" lon="-82.6015139"/>
+ <node id="8766622836" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6227586" lon="-82.5975013"/>
+ <node id="8766622837" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6220585" lon="-82.5948885"/>
+ <node id="8766622838" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6207359" lon="-82.5893243"/>
+ <node id="8766622839" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6192651" lon="-82.5847477"/>
+ <node id="8766622840" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6181286" lon="-82.5779089"/>
+ <node id="8766622841" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6164390" lon="-82.5624594"/>
+ <node id="8766622842" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6137861" lon="-82.5561723"/>
+ <node id="8766622843" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6118753" lon="-82.5526962"/>
+ <node id="8766622844" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6094711" lon="-82.5497962"/>
+ <node id="8766622845" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6065616" lon="-82.5465896"/>
+ <node id="8766622846" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6059619" lon="-82.5437906"/>
+ <node id="8766622847" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6065347" lon="-82.5404974"/>
+ <node id="8766622848" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6092854" lon="-82.5353369"/>
+ <node id="8766622849" visible="true" version="1" changeset="105321511" timestamp="2021-05-26T02:45:16Z" user="zmdaubs" uid="12971406" lat="42.6127123" lon="-82.5330195"/>
+ <node id="8766622850" visible="true" version="2" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353" lat="42.6166394" lon="-82.5291287"/>
+ <node id="8766622851" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6186103" lon="-82.5233452"/>
+ <node id="8914483770" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.6184835" lon="-82.5800446"/>
+ <node id="8914483771" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.6166979" lon="-82.5869738"/>
+ <node id="8914483772" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.6148819" lon="-82.5925528"/>
+ <node id="8914483773" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.6127027" lon="-82.5963723"/>
+ <node id="8914483774" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.6099865" lon="-82.5993120"/>
+ <node id="8914483775" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.6055644" lon="-82.6008140"/>
+ <node id="8914483776" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5990003" lon="-82.6041905"/>
+ <node id="8914483777" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5966089" lon="-82.6077877"/>
+ <node id="8914483778" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5948081" lon="-82.6150619"/>
+ <node id="8914483779" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5934812" lon="-82.6308762"/>
+ <node id="8914483780" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5924386" lon="-82.6374637"/>
+ <node id="8914483781" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5899585" lon="-82.6427208"/>
+ <node id="8914483782" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5822209" lon="-82.6513592"/>
+ <node id="8914483783" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5769558" lon="-82.6600372"/>
+ <node id="8914483784" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5747297" lon="-82.6649781"/>
+ <node id="8914483785" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5718370" lon="-82.6710032"/>
+ <node id="8914483786" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5699241" lon="-82.6735984"/>
+ <node id="8914483787" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5651199" lon="-82.6780831"/>
+ <node id="8914483788" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5612953" lon="-82.6822673"/>
+ <node id="8914483789" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5595251" lon="-82.6853143"/>
+ <node id="8914483790" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5568540" lon="-82.6908289"/>
+ <node id="8914483791" visible="true" version="1" changeset="107856860" timestamp="2021-07-12T18:21:44Z" user="zmdaubs" uid="12971406" lat="42.5560637" lon="-82.6946913"/>
+ <node id="9133756392" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5600919" lon="-82.6843387"/>
+ <node id="9133756401" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5640015" lon="-82.6793067"/>
+ <node id="9133756415" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5678444" lon="-82.6755398"/>
+ <node id="9133756416" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5771177" lon="-82.6597703"/>
+ <node id="9133775964" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5804301" lon="-82.6543109"/>
+ <node id="9133775982" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5895270" lon="-82.6432026"/>
+ <node id="9133776007" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5723798" lon="-82.6698727"/>
+ <node id="9133776032" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5692257" lon="-82.6742504"/>
+ <node id="9133776055" visible="true" version="1" changeset="111893532" timestamp="2021-09-30T02:50:15Z" user="zmdaubs" uid="12971406" lat="42.5593484" lon="-82.6856791"/>
+ <node id="9217181312" visible="true" version="2" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4862704" lon="-82.4434652"/>
+ <node id="9217181313" visible="true" version="2" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4864398" lon="-82.4427621"/>
+ <node id="9217181506" visible="true" version="3" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4837947" lon="-82.4510567"/>
+ <node id="9217181507" visible="true" version="2" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4832858" lon="-82.4519495"/>
+ <node id="9217181508" visible="true" version="2" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4830954" lon="-82.4521214"/>
+ <node id="9217181509" visible="true" version="3" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4806972" lon="-82.4528003"/>
+ <node id="9217181511" visible="true" version="2" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4865149" lon="-82.4405735"/>
+ <node id="9217181582" visible="true" version="1" changeset="113256983" timestamp="2021-11-01T21:58:54Z" user="Megaminx12" uid="12375475" lat="42.4879956" lon="-82.4362097"/>
+ <node id="9217181618" visible="true" version="2" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4841902" lon="-82.4498498"/>
+ <node id="9217203592" visible="true" version="2" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4817213" lon="-82.4525554"/>
+ <node id="9839343657" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4971714" lon="-82.4999968"/>
+ <node id="9884367484" visible="true" version="3" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6422615" lon="-82.5085453"/>
+ <node id="9884367485" visible="true" version="2" changeset="156649207" timestamp="2024-09-15T14:06:06Z" user="MapGrid" uid="12608153" lat="42.5813850" lon="-82.4459724"/>
+ <node id="9884367486" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5728151" lon="-82.4433709"/>
+ <node id="9884367487" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5713032" lon="-82.4430814"/>
+ <node id="9884367488" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5700368" lon="-82.4430639"/>
+ <node id="9884367489" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5695522" lon="-82.4431428"/>
+ <node id="9884367490" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5688414" lon="-82.4435464"/>
+ <node id="9884367491" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5680983" lon="-82.4443975"/>
+ <node id="9884367492" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5672066" lon="-82.4459592"/>
+ <node id="9884367493" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5662115" lon="-82.4483456"/>
+ <node id="9884367494" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5657075" lon="-82.4500828"/>
+ <node id="9884367495" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5652229" lon="-82.4523903"/>
+ <node id="9884367496" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5645444" lon="-82.4546100"/>
+ <node id="9884367497" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5641631" lon="-82.4556453"/>
+ <node id="9884367498" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5639401" lon="-82.4562402"/>
+ <node id="9884367499" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5636716" lon="-82.4565775"/>
+ <node id="9884367500" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5633559" lon="-82.4567714"/>
+ <node id="9884367501" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5624971" lon="-82.4566164"/>
+ <node id="9884367502" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5615090" lon="-82.4563016"/>
+ <node id="9884367503" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5606175" lon="-82.4557510"/>
+ <node id="9884367504" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5593402" lon="-82.4543469"/>
+ <node id="9884367505" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5560227" lon="-82.4504984"/>
+ <node id="9884367506" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5550037" lon="-82.4490734"/>
+ <node id="9884367507" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5542991" lon="-82.4477056"/>
+ <node id="9884367508" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5532108" lon="-82.4442992"/>
+ <node id="9884367509" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5526809" lon="-82.4412511"/>
+ <node id="9884367510" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5525442" lon="-82.4392961"/>
+ <node id="9884367511" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5522913" lon="-82.4375903"/>
+ <node id="9884367512" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5516309" lon="-82.4347602"/>
+ <node id="9884367513" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5509794" lon="-82.4324930"/>
+ <node id="9884367514" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5506026" lon="-82.4314868"/>
+ <node id="9884367515" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5496209" lon="-82.4302242"/>
+ <node id="9884367516" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5490638" lon="-82.4300306"/>
+ <node id="9884379417" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5477029" lon="-82.4298319"/>
+ <node id="9884379418" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5468736" lon="-82.4298787"/>
+ <node id="9884379419" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5449811" lon="-82.4305902"/>
+ <node id="9884379420" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5439466" lon="-82.4316408"/>
+ <node id="9884379421" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5429657" lon="-82.4329929"/>
+ <node id="9884379422" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5425006" lon="-82.4341576"/>
+ <node id="9884379423" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5421469" lon="-82.4357486"/>
+ <node id="9884379424" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5418403" lon="-82.4384016"/>
+ <node id="9884379425" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5413410" lon="-82.4439351"/>
+ <node id="9884379426" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5409655" lon="-82.4480541"/>
+ <node id="9884379427" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5406513" lon="-82.4501031"/>
+ <node id="9884379428" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5403907" lon="-82.4511017"/>
+ <node id="9884379429" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5400995" lon="-82.4516009"/>
+ <node id="9884379430" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5397010" lon="-82.4519130"/>
+ <node id="9884379431" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5393331" lon="-82.4520482"/>
+ <node id="9884379432" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5386587" lon="-82.4521106"/>
+ <node id="9884379433" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5372848" lon="-82.4519996"/>
+ <node id="9884379434" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5353336" lon="-82.4514551"/>
+ <node id="9884379435" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5344001" lon="-82.4510304"/>
+ <node id="9884379436" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5325175" lon="-82.4493203"/>
+ <node id="9884379437" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5299708" lon="-82.4476234"/>
+ <node id="9884379438" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5287790" lon="-82.4471799"/>
+ <node id="9884379439" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5282681" lon="-82.4470585"/>
+ <node id="9884379440" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5277315" lon="-82.4472431"/>
+ <node id="9884379441" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5270665" lon="-82.4483637"/>
+ <node id="9884379442" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5263061" lon="-82.4511086"/>
+ <node id="9884379443" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.5253851" lon="-82.4566399"/>
+ <node id="9884379444" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5248353" lon="-82.4584765"/>
+ <node id="9884379445" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5245494" lon="-82.4588649"/>
+ <node id="9884379446" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5242439" lon="-82.4590842"/>
+ <node id="9884379447" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5237010" lon="-82.4591804"/>
+ <node id="9884379448" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5225368" lon="-82.4586874"/>
+ <node id="9884379449" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5193112" lon="-82.4579276"/>
+ <node id="9884379450" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5146594" lon="-82.4576821"/>
+ <node id="9884379451" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5082771" lon="-82.4596971"/>
+ <node id="9884379452" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5025629" lon="-82.4617439"/>
+ <node id="9884379453" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5004621" lon="-82.4631440"/>
+ <node id="9884379454" visible="true" version="3" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4995762" lon="-82.4649697"/>
+ <node id="9884379455" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.4991747" lon="-82.4676616"/>
+ <node id="9884379456" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.4963868" lon="-82.5037842"/>
+ <node id="9884379457" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4958066" lon="-82.5060871"/>
+ <node id="9884379458" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4945348" lon="-82.5097986"/>
+ <node id="9884379459" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4940426" lon="-82.5106186"/>
+ <node id="9884379460" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4922006" lon="-82.5124649"/>
+ <node id="9884379461" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4894235" lon="-82.5147948"/>
+ <node id="9884379462" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.4859112" lon="-82.5182581"/>
+ <node id="9884379463" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4831951" lon="-82.5217346"/>
+ <node id="9884379464" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4816537" lon="-82.5236251"/>
+ <node id="9884379465" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4807585" lon="-82.5242530"/>
+ <node id="9884379466" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.4783209" lon="-82.5252086"/>
+ <node id="9884379467" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.4776871" lon="-82.5256096"/>
+ <node id="9884379468" visible="true" version="1" changeset="123545511" timestamp="2022-07-13T06:06:57Z" user="EllieNyaa" uid="14448454" lat="42.4767576" lon="-82.5268316"/>
+ <node id="9884379469" visible="true" version="3" changeset="184198076" timestamp="2026-06-16T19:56:46Z" user="PierZen" uid="226516" lat="42.4759333" lon="-82.5280311"/>
+ <node id="9945550900" visible="true" version="6" changeset="156457055" timestamp="2024-09-10T20:35:05Z" user="MapGrid" uid="12608153" lat="42.5231551" lon="-82.6831534"/>
+ <node id="11897371671" visible="true" version="1" changeset="151200756" timestamp="2024-05-11T19:44:36Z" user="quincylvania" uid="4515353" lat="42.6224924" lon="-82.6189809"/>
+ <node id="11897371673" visible="true" version="2" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6287469" lon="-82.6295781"/>
+ <node id="11897371674" visible="true" version="1" changeset="151200756" timestamp="2024-05-11T19:44:36Z" user="quincylvania" uid="4515353" lat="42.6262399" lon="-82.6258958"/>
+ <node id="11897371675" visible="true" version="3" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6287686" lon="-82.6448511"/>
+ <node id="12117436222" visible="true" version="1" changeset="155388163" timestamp="2024-08-17T20:09:47Z" user="Trail_Caretaker" uid="10927321" lat="42.6286225" lon="-82.6473189"/>
+ <node id="12155309069" visible="true" version="1" changeset="156183317" timestamp="2024-09-04T12:13:17Z" user="Trail_Caretaker" uid="10927321" lat="42.5777251" lon="-82.6587692"/>
+ <node id="12168836738" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5345045" lon="-82.5767398"/>
+ <node id="12168836739" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5238625" lon="-82.5687361"/>
+ <node id="12168836740" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5107037" lon="-82.5734139"/>
+ <node id="12168836741" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.4905173" lon="-82.5948716"/>
+ <node id="12168836742" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.4917830" lon="-82.5939274"/>
+ <node id="12168836743" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.4930488" lon="-82.5930262"/>
+ <node id="12168836744" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.4952322" lon="-82.5916529"/>
+ <node id="12168836745" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.4971307" lon="-82.5905371"/>
+ <node id="12168836746" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.4988394" lon="-82.5895501"/>
+ <node id="12168836747" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5003265" lon="-82.5889922"/>
+ <node id="12168836748" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5014972" lon="-82.5882626"/>
+ <node id="12168836749" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5024938" lon="-82.5874901"/>
+ <node id="12168836750" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5035063" lon="-82.5865031"/>
+ <node id="12168836751" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5048778" lon="-82.5852704"/>
+ <node id="12168836752" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5056623" lon="-82.5844683"/>
+ <node id="12168836753" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5063266" lon="-82.5836132"/>
+ <node id="12168836754" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5069418" lon="-82.5826220"/>
+ <node id="12168836755" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5076487" lon="-82.5811055"/>
+ <node id="12168836756" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5080466" lon="-82.5799205"/>
+ <node id="12168836757" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5084033" lon="-82.5783421"/>
+ <node id="12168836758" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5088328" lon="-82.5767674"/>
+ <node id="12168836759" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5090533" lon="-82.5757348"/>
+ <node id="12168836760" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5094723" lon="-82.5747570"/>
+ <node id="12168836761" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5100843" lon="-82.5739220"/>
+ <node id="12168836762" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5112757" lon="-82.5731267"/>
+ <node id="12168836763" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5121905" lon="-82.5728131"/>
+ <node id="12168836764" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5133609" lon="-82.5723624"/>
+ <node id="12168836765" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5141834" lon="-82.5718045"/>
+ <node id="12168836766" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5151008" lon="-82.5707746"/>
+ <node id="12168836767" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5156860" lon="-82.5697875"/>
+ <node id="12168836768" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5165401" lon="-82.5688863"/>
+ <node id="12168836769" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5175048" lon="-82.5681353"/>
+ <node id="12168836770" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5189124" lon="-82.5677705"/>
+ <node id="12168836771" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5205098" lon="-82.5676632"/>
+ <node id="12168836772" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5258550" lon="-82.5696373"/>
+ <node id="12168836773" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5526377" lon="-82.5841427"/>
+ <node id="12168836774" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5509938" lon="-82.5842286"/>
+ <node id="12168836775" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5462988" lon="-82.5847843"/>
+ <node id="12168836776" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5451406" lon="-82.5846532"/>
+ <node id="12168836777" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5439600" lon="-82.5843101"/>
+ <node id="12168836778" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5428980" lon="-82.5838056"/>
+ <node id="12168836779" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5415686" lon="-82.5828709"/>
+ <node id="12168836780" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5404685" lon="-82.5817771"/>
+ <node id="12168836781" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5373031" lon="-82.5786925"/>
+ <node id="12168836782" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5360382" lon="-82.5777054"/>
+ <node id="12168836783" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5331289" lon="-82.5758600"/>
+ <node id="12168836784" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5313263" lon="-82.5740791"/>
+ <node id="12168836785" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5298874" lon="-82.5723624"/>
+ <node id="12168836786" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5286224" lon="-82.5713754"/>
+ <node id="12168836787" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5255704" lon="-82.6804448"/>
+ <node id="12168836788" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5511062" lon="-82.5883568"/>
+ <node id="12168836789" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5532734" lon="-82.5854058"/>
+ <node id="12168836790" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5502120" lon="-82.5901788"/>
+ <node id="12168836791" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5492121" lon="-82.5932440"/>
+ <node id="12168836792" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5570635" lon="-82.5830698"/>
+ <node id="12168836793" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5601930" lon="-82.5822545"/>
+ <node id="12168836794" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5722352" lon="-82.5717831"/>
+ <node id="12168836795" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5692644" lon="-82.5753880"/>
+ <node id="12168836796" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5653136" lon="-82.5795508"/>
+ <node id="12168836797" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5628482" lon="-82.5811387"/>
+ <node id="12168836798" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5668307" lon="-82.5780917"/>
+ <node id="12168836799" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5545408" lon="-82.5842432"/>
+ <node id="12168836800" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5521354" lon="-82.5867653"/>
+ <node id="12168855301" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5486980" lon="-82.5965134"/>
+ <node id="12168855302" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5483065" lon="-82.6015664"/>
+ <node id="12168855303" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5485594" lon="-82.6070166"/>
+ <node id="12168855304" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5491917" lon="-82.6089907"/>
+ <node id="12168855305" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5504879" lon="-82.6119948"/>
+ <node id="12168855306" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5523848" lon="-82.6142693"/>
+ <node id="12168855307" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5542184" lon="-82.6164151"/>
+ <node id="12168855308" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5567790" lon="-82.6231099"/>
+ <node id="12168855309" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5571900" lon="-82.6265002"/>
+ <node id="12168855310" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5557042" lon="-82.6190329"/>
+ <node id="12168855311" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5569814" lon="-82.6343624"/>
+ <node id="12168855312" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5573051" lon="-82.6304050"/>
+ <node id="12168855313" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5572097" lon="-82.6325628"/>
+ <node id="12168855314" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5566536" lon="-82.6359832"/>
+ <node id="12168855315" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5558424" lon="-82.6386309"/>
+ <node id="12168855316" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5549935" lon="-82.6405691"/>
+ <node id="12168855317" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5536557" lon="-82.6431186"/>
+ <node id="12168855318" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5482432" lon="-82.6519919"/>
+ <node id="12168855319" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5446389" lon="-82.6583863"/>
+ <node id="12168855320" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5390423" lon="-82.6646948"/>
+ <node id="12168855321" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5426786" lon="-82.6611865"/>
+ <node id="12168855322" visible="true" version="1" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153" lat="42.5462198" lon="-82.6556826"/>
+ <node id="12168867814" visible="true" version="1" changeset="156457055" timestamp="2024-09-10T20:35:05Z" user="MapGrid" uid="12608153" lat="42.5193573" lon="-82.6774301"/>
+ <node id="12173259435" visible="true" version="2" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353" lat="42.6019893" lon="-82.5315861"/>
+ <node id="12173259436" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5833904" lon="-82.5556899"/>
+ <node id="12173259437" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5762488" lon="-82.5649167"/>
+ <node id="12173259438" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5903417" lon="-82.5490809"/>
+ <node id="12173259439" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.6060107" lon="-82.5247050"/>
+ <node id="12173259440" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5976080" lon="-82.5397683"/>
+ <node id="12173259441" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5945436" lon="-82.5444031"/>
+ <node id="12173259442" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.6039259" lon="-82.5282240"/>
+ <node id="12173259443" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.6004196" lon="-82.5344468"/>
+ <node id="12173259444" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.6083481" lon="-82.5220442"/>
+ <node id="12173259445" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5917953" lon="-82.5331657"/>
+ <node id="12173259446" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5707913" lon="-82.5408652"/>
+ <node id="12173259449" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5689720" lon="-82.5434080"/>
+ <node id="12173259450" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5825163" lon="-82.5366815"/>
+ <node id="12173259451" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5826521" lon="-82.5365291"/>
+ <node id="12173259452" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5849812" lon="-82.5346474"/>
+ <node id="12173259453" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5833673" lon="-82.5354509"/>
+ <node id="12173259454" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5926568" lon="-82.5332505"/>
+ <node id="12173259455" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5981012" lon="-82.5313032"/>
+ <node id="12173259456" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5979081" lon="-82.5312978"/>
+ <node id="12173259457" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5976751" lon="-82.5313461"/>
+ <node id="12173259458" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5974737" lon="-82.5314158"/>
+ <node id="12173259459" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5966445" lon="-82.5315607"/>
+ <node id="12173259460" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5958349" lon="-82.5317431"/>
+ <node id="12173259461" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5953532" lon="-82.5319094"/>
+ <node id="12173259462" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5948240" lon="-82.5321347"/>
+ <node id="12173259463" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5939236" lon="-82.5327408"/>
+ <node id="12173259464" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5934421" lon="-82.5330675"/>
+ <node id="12173259465" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5932029" lon="-82.5332169"/>
+ <node id="12173259466" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5930552" lon="-82.5332648"/>
+ <node id="12173259467" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5928417" lon="-82.5332827"/>
+ <node id="12173259468" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5919372" lon="-82.5331539"/>
+ <node id="12173259469" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5917436" lon="-82.5331700"/>
+ <node id="12173259470" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5915185" lon="-82.5332612"/>
+ <node id="12173259471" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5898302" lon="-82.5341651"/>
+ <node id="12173259472" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5896821" lon="-82.5342804"/>
+ <node id="12173259473" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5895241" lon="-82.5344548"/>
+ <node id="12173259474" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5894530" lon="-82.5345178"/>
+ <node id="12173259475" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5888922" lon="-82.5346935"/>
+ <node id="12173259476" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5884854" lon="-82.5348276"/>
+ <node id="12173259477" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5882919" lon="-82.5348437"/>
+ <node id="12173259478" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5878180" lon="-82.5348061"/>
+ <node id="12173259479" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5854397" lon="-82.5346637"/>
+ <node id="12173259480" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5845453" lon="-82.5347235"/>
+ <node id="12173259481" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5842034" lon="-82.5348490"/>
+ <node id="12173259482" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5838721" lon="-82.5350317"/>
+ <node id="12173259483" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5835735" lon="-82.5352563"/>
+ <node id="12173259484" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5831566" lon="-82.5356906"/>
+ <node id="12173259485" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5827924" lon="-82.5363331"/>
+ <node id="12173259486" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5823471" lon="-82.5368326"/>
+ <node id="12173259487" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5821182" lon="-82.5369827"/>
+ <node id="12173259488" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5814115" lon="-82.5372469"/>
+ <node id="12173259489" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5787729" lon="-82.5384057"/>
+ <node id="12173259490" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5782436" lon="-82.5387222"/>
+ <node id="12173259491" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5778289" lon="-82.5391138"/>
+ <node id="12173259492" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5775563" lon="-82.5394303"/>
+ <node id="12173259493" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5773311" lon="-82.5396180"/>
+ <node id="12173259494" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5770388" lon="-82.5398004"/>
+ <node id="12173259495" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5763752" lon="-82.5400847"/>
+ <node id="12173259496" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5759683" lon="-82.5401866"/>
+ <node id="12173259497" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5757748" lon="-82.5402081"/>
+ <node id="12173259498" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5755219" lon="-82.5402188"/>
+ <node id="12173259499" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5751980" lon="-82.5401652"/>
+ <node id="12173259500" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5748425" lon="-82.5400150"/>
+ <node id="12173280301" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5744870" lon="-82.5399613"/>
+ <node id="12173280302" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5731201" lon="-82.5399613"/>
+ <node id="12173280303" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5725671" lon="-82.5400043"/>
+ <node id="12173280304" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5720535" lon="-82.5401437"/>
+ <node id="12173280305" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5715241" lon="-82.5404334"/>
+ <node id="12173280306" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5705286" lon="-82.5410181"/>
+ <node id="12173280307" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5701414" lon="-82.5413454"/>
+ <node id="12173280308" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5697385" lon="-82.5418604"/>
+ <node id="12173280309" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5693039" lon="-82.5426221"/>
+ <node id="12173280310" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5690076" lon="-82.5432417"/>
+ <node id="12173280311" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5689483" lon="-82.5435877"/>
+ <node id="12173280312" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5688772" lon="-82.5438666"/>
+ <node id="12173280313" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5687271" lon="-82.5442207"/>
+ <node id="12173280314" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5684505" lon="-82.5445533"/>
+ <node id="12173280315" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5676841" lon="-82.5454545"/>
+ <node id="12173280316" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5672495" lon="-82.5457978"/>
+ <node id="12173280317" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5668544" lon="-82.5460339"/>
+ <node id="12173280318" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5626505" lon="-82.5462361"/>
+ <node id="12173280319" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5539022" lon="-82.5455725"/>
+ <node id="12173280320" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5582252" lon="-82.5459266"/>
+ <node id="12173280321" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5663250" lon="-82.5463557"/>
+ <node id="12173280322" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5654953" lon="-82.5466454"/>
+ <node id="12173280323" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5648553" lon="-82.5468385"/>
+ <node id="12173280324" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5643416" lon="-82.5468814"/>
+ <node id="12173280325" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5640572" lon="-82.5468171"/>
+ <node id="12173280326" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5636373" lon="-82.5466579"/>
+ <node id="12173280327" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5633831" lon="-82.5464373"/>
+ <node id="12173280328" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5629438" lon="-82.5462514"/>
+ <node id="12173280329" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5615522" lon="-82.5461948"/>
+ <node id="12173280330" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5608015" lon="-82.5462914"/>
+ <node id="12173280331" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5599085" lon="-82.5462270"/>
+ <node id="12173280332" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5591814" lon="-82.5461090"/>
+ <node id="12173280333" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5532463" lon="-82.5454223"/>
+ <node id="12173280334" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5524796" lon="-82.5451648"/>
+ <node id="12173280335" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5517841" lon="-82.5449824"/>
+ <node id="12173280336" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5512783" lon="-82.5449395"/>
+ <node id="12173280337" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5507092" lon="-82.5450039"/>
+ <node id="12173280338" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5502034" lon="-82.5451434"/>
+ <node id="12173280339" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5497371" lon="-82.5453794"/>
+ <node id="12173280340" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5492154" lon="-82.5457227"/>
+ <node id="12173280341" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5484013" lon="-82.5463557"/>
+ <node id="12173280342" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5462198" lon="-82.5482226"/>
+ <node id="12173280343" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5434216" lon="-82.5505829"/>
+ <node id="12173280344" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5424572" lon="-82.5510335"/>
+ <node id="12173280345" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5420146" lon="-82.5510550"/>
+ <node id="12173280346" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5409395" lon="-82.5510550"/>
+ <node id="12173280347" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5368051" lon="-82.5501967"/>
+ <node id="12173280348" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5360145" lon="-82.5503683"/>
+ <node id="12173280349" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5363465" lon="-82.5503361"/>
+ <node id="12173280350" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5351212" lon="-82.5502396"/>
+ <node id="12173280351" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5284642" lon="-82.5500465"/>
+ <node id="12173280352" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5272624" lon="-82.5504327"/>
+ <node id="12173280353" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5127915" lon="-82.5520206"/>
+ <node id="12173280354" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5121589" lon="-82.5508833"/>
+ <node id="12173280355" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5102291" lon="-82.5404120"/>
+ <node id="12173280356" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5105840" lon="-82.5464553"/>
+ <node id="12173280357" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5102727" lon="-82.5430513"/>
+ <node id="12173280358" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5022565" lon="-82.5344897"/>
+ <node id="12173280359" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5015219" lon="-82.5346057"/>
+ <node id="12173280360" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5029209" lon="-82.5342322"/>
+ <node id="12173280361" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5041232" lon="-82.5334168"/>
+ <node id="12173280362" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5053887" lon="-82.5328481"/>
+ <node id="12173280363" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5063062" lon="-82.5327301"/>
+ <node id="12173280364" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5071921" lon="-82.5328374"/>
+ <node id="12173280365" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5079513" lon="-82.5332022"/>
+ <node id="12173280366" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5084259" lon="-82.5339747"/>
+ <node id="12173280367" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5090428" lon="-82.5353480"/>
+ <node id="12173280368" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5094699" lon="-82.5362706"/>
+ <node id="12173280369" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5097230" lon="-82.5373006"/>
+ <node id="12173280370" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5100393" lon="-82.5392962"/>
+ <node id="12173280371" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5102921" lon="-82.5413159"/>
+ <node id="12173280372" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5103748" lon="-82.5450125"/>
+ <node id="12173280373" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5109149" lon="-82.5478979"/>
+ <node id="12173280374" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5113237" lon="-82.5491861"/>
+ <node id="12173280375" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5134559" lon="-82.5528574"/>
+ <node id="12173280376" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5144523" lon="-82.5538659"/>
+ <node id="12173280377" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5151324" lon="-82.5542307"/>
+ <node id="12173280378" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5159707" lon="-82.5544667"/>
+ <node id="12173280379" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5167457" lon="-82.5544667"/>
+ <node id="12173280380" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5174099" lon="-82.5542951"/>
+ <node id="12173280381" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5183352" lon="-82.5538445"/>
+ <node id="12173280382" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5193394" lon="-82.5532651"/>
+ <node id="12173280383" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5213796" lon="-82.5522137"/>
+ <node id="12173280384" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5228662" lon="-82.5517631"/>
+ <node id="12173280385" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153" lat="42.5259657" lon="-82.5508619"/>
+ <node id="12175224202" visible="true" version="1" changeset="156581668" timestamp="2024-09-13T16:58:47Z" user="MapGrid" uid="12608153" lat="42.4988652" lon="-82.4743275"/>
+ <node id="12175713089" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4984280" lon="-82.4871648"/>
+ <node id="12175713100" visible="true" version="2" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4997882" lon="-82.4642777"/>
+ <node id="12177756747" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4823917" lon="-82.5228059"/>
+ <node id="12177756748" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4845992" lon="-82.5200272"/>
+ <node id="12177756749" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4934820" lon="-82.5113535"/>
+ <node id="12177756750" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4949313" lon="-82.5089548"/>
+ <node id="12177756751" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4952907" lon="-82.5079396"/>
+ <node id="12177756752" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4968380" lon="-82.5018311"/>
+ <node id="12177756753" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4974026" lon="-82.4985987"/>
+ <node id="12177756754" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4979692" lon="-82.4907053"/>
+ <node id="12177756755" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4974392" lon="-82.4980116"/>
+ <node id="12177756756" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4975816" lon="-82.4960268"/>
+ <node id="12177756757" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4982065" lon="-82.4894071"/>
+ <node id="12177756758" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5015525" lon="-82.4623060"/>
+ <node id="12177756759" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5010101" lon="-82.4626475"/>
+ <node id="12177756760" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5000775" lon="-82.4636816"/>
+ <node id="12177756761" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4994366" lon="-82.4657737"/>
+ <node id="12177756762" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.4992982" lon="-82.4666083"/>
+ <node id="12177756763" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5053887" lon="-82.4606860"/>
+ <node id="12177756764" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5105929" lon="-82.4589694"/>
+ <node id="12177756765" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5128153" lon="-82.4581325"/>
+ <node id="12177756766" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5162633" lon="-82.4576283"/>
+ <node id="12177756767" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5179635" lon="-82.4577034"/>
+ <node id="12177756768" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5209368" lon="-82.4581969"/>
+ <node id="12177756769" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5232545" lon="-82.4590097"/>
+ <node id="12177756770" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5250341" lon="-82.4578968"/>
+ <node id="12177756771" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5267090" lon="-82.4494636"/>
+ <node id="12177756772" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5273144" lon="-82.4476976"/>
+ <node id="12177756773" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5313500" lon="-82.4484336"/>
+ <node id="12177756774" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5334293" lon="-82.4502361"/>
+ <node id="12177756775" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5455558" lon="-82.4302483"/>
+ <node id="12177756776" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5461723" lon="-82.4300230"/>
+ <node id="12177756777" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5484092" lon="-82.4298835"/>
+ <node id="12177756778" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5501955" lon="-82.4307096"/>
+ <node id="12177756779" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5529222" lon="-82.4428868"/>
+ <node id="12177756780" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5537047" lon="-82.4460518"/>
+ <node id="12177756781" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5629172" lon="-82.4568126"/>
+ <node id="12177756782" visible="true" version="1" changeset="156633413" timestamp="2024-09-15T04:36:46Z" user="MapGrid" uid="12608153" lat="42.5787769" lon="-82.4457514"/>
+ <node id="12178389838" visible="true" version="1" changeset="156649207" timestamp="2024-09-15T14:06:06Z" user="MapGrid" uid="12608153" lat="42.5807282" lon="-82.4461377"/>
+ <node id="12178389839" visible="true" version="1" changeset="156649207" timestamp="2024-09-15T14:06:06Z" user="MapGrid" uid="12608153" lat="42.5811991" lon="-82.4459966"/>
+ <node id="12178389840" visible="true" version="2" changeset="156650964" timestamp="2024-09-15T14:48:18Z" user="MapGrid" uid="12608153" lat="42.5817414" lon="-82.4463086"/>
+ <node id="12178389841" visible="true" version="1" changeset="156649207" timestamp="2024-09-15T14:06:06Z" user="MapGrid" uid="12608153" lat="42.5815432" lon="-82.4460419"/>
+ <node id="12179452729" visible="true" version="2" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4876397" lon="-82.4367285"/>
+ <node id="12180920383" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5758606" lon="-82.4319103"/>
+ <node id="12180920387" visible="true" version="2" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5739268" lon="-82.4299695"/>
+ <node id="12183067953" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6167023" lon="-82.5191565"/>
+ <node id="12183067954" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6121427" lon="-82.5195826"/>
+ <node id="12184196657" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6091460" lon="-82.4758480"/>
+ <node id="12184196658" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6119092" lon="-82.4763179"/>
+ <node id="12184196659" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6137174" lon="-82.4770045"/>
+ <node id="12184196660" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6287727" lon="-82.4820042"/>
+ <node id="12184196661" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6315684" lon="-82.4840610"/>
+ <node id="12184196662" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6307619" lon="-82.4831135"/>
+ <node id="12184196663" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6351901" lon="-82.4973893"/>
+ <node id="12184196664" visible="true" version="1" changeset="156775951" timestamp="2024-09-18T14:17:19Z" user="MapGrid" uid="12608153" lat="42.6355531" lon="-82.4989343"/>
+ <node id="12184196665" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6388927" lon="-82.5059172"/>
+ <node id="12184196666" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6401665" lon="-82.5074468"/>
+ <node id="12184196667" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6248342" lon="-82.5143645"/>
+ <node id="12184196668" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6290115" lon="-82.5122454"/>
+ <node id="12184196669" visible="true" version="2" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6324821" lon="-82.5113429"/>
+ <node id="12185354950" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5547000" lon="-82.4148251"/>
+ <node id="12185354951" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5564580" lon="-82.4127108"/>
+ <node id="12185354952" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5570237" lon="-82.4124156"/>
+ <node id="12185354953" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5828541" lon="-82.4629874"/>
+ <node id="12185354954" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5860681" lon="-82.4430852"/>
+ <node id="12185354955" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5575698" lon="-82.4122443"/>
+ <node id="12185354956" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5601785" lon="-82.4129591"/>
+ <node id="12185354957" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5598239" lon="-82.4120644"/>
+ <node id="12185354958" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5600276" lon="-82.4121538"/>
+ <node id="12185354959" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5602337" lon="-82.4127229"/>
+ <node id="12185354960" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5588121" lon="-82.4184151"/>
+ <node id="12185354961" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5587934" lon="-82.4191667"/>
+ <node id="12185354962" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5593522" lon="-82.4202416"/>
+ <node id="12185354963" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5728199" lon="-82.4262732"/>
+ <node id="12185354964" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5726754" lon="-82.4271616"/>
+ <node id="12185354965" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5727592" lon="-82.4281299"/>
+ <node id="12185354966" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5765031" lon="-82.4323358"/>
+ <node id="12185354967" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5750134" lon="-82.4311743"/>
+ <node id="12185354968" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5755562" lon="-82.4316707"/>
+ <node id="12185354969" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5854719" lon="-82.4382144"/>
+ <node id="12185354970" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5859564" lon="-82.4389589"/>
+ <node id="12185354971" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5863864" lon="-82.4411437"/>
+ <node id="12185354972" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5857754" lon="-82.4439973"/>
+ <node id="12185354973" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5828257" lon="-82.4466754"/>
+ <node id="12185354974" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5820955" lon="-82.4485805"/>
+ <node id="12185354975" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5819975" lon="-82.4477481"/>
+ <node id="12185354976" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5834582" lon="-82.4523402"/>
+ <node id="12185354977" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5835563" lon="-82.4576497"/>
+ <node id="12185354978" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5841172" lon="-82.4661040"/>
+ <node id="12185354979" visible="true" version="1" changeset="156801748" timestamp="2024-09-19T05:08:16Z" user="MapGrid" uid="12608153" lat="42.5829197" lon="-82.4641031"/>
+ <node id="12186380964" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4887292" lon="-82.4351943"/>
+ <node id="12186380965" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4898090" lon="-82.4345491"/>
+ <node id="12186380966" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4903630" lon="-82.4346923"/>
+ <node id="12186380967" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4906686" lon="-82.4348941"/>
+ <node id="12186380968" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4975262" lon="-82.4406123"/>
+ <node id="12186380969" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4983817" lon="-82.4411726"/>
+ <node id="12186380970" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4990313" lon="-82.4414546"/>
+ <node id="12186380971" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4994672" lon="-82.4414851"/>
+ <node id="12186380972" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.4997511" lon="-82.4414408"/>
+ <node id="12186380973" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5062155" lon="-82.4363246"/>
+ <node id="12186380974" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5051955" lon="-82.4367321"/>
+ <node id="12186380975" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5065228" lon="-82.4363386"/>
+ <node id="12186380976" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5076393" lon="-82.4364556"/>
+ <node id="12186380977" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5101540" lon="-82.4372649"/>
+ <node id="12186380978" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5118532" lon="-82.4380309"/>
+ <node id="12186380979" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5121817" lon="-82.4380528"/>
+ <node id="12186380980" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5124356" lon="-82.4379956"/>
+ <node id="12186380981" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5129287" lon="-82.4376643"/>
+ <node id="12186380982" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5142072" lon="-82.4333711"/>
+ <node id="12186380983" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5133221" lon="-82.4370042"/>
+ <node id="12186380984" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5134983" lon="-82.4366679"/>
+ <node id="12186380985" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5136583" lon="-82.4362920"/>
+ <node id="12186380986" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5139015" lon="-82.4355618"/>
+ <node id="12186380987" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5140450" lon="-82.4347919"/>
+ <node id="12186380988" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5140885" lon="-82.4344111"/>
+ <node id="12186380989" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5141054" lon="-82.4340461"/>
+ <node id="12186380990" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5143396" lon="-82.4330734"/>
+ <node id="12186380991" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5145172" lon="-82.4328421"/>
+ <node id="12186380992" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5149426" lon="-82.4324262"/>
+ <node id="12186380993" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5157057" lon="-82.4319810"/>
+ <node id="12186380994" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5167259" lon="-82.4315089"/>
+ <node id="12186380995" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5178765" lon="-82.4311227"/>
+ <node id="12186380996" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5182007" lon="-82.4309295"/>
+ <node id="12186380997" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5191464" lon="-82.4281825"/>
+ <node id="12186380998" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5184605" lon="-82.4307599"/>
+ <node id="12186380999" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5188665" lon="-82.4303683"/>
+ <node id="12186381000" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5190262" lon="-82.4301063"/>
+ <node id="12186390401" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5192499" lon="-82.4293957"/>
+ <node id="12186390402" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5192419" lon="-82.4285577"/>
+ <node id="12186390403" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5188887" lon="-82.4273247"/>
+ <node id="12186390404" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5187147" lon="-82.4269170"/>
+ <node id="12186390405" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5181420" lon="-82.4261111"/>
+ <node id="12186390406" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5178648" lon="-82.4258012"/>
+ <node id="12186390407" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5176014" lon="-82.4254037"/>
+ <node id="12186390408" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5161881" lon="-82.4200290"/>
+ <node id="12186390409" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5155832" lon="-82.4182266"/>
+ <node id="12186390410" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5154843" lon="-82.4178404"/>
+ <node id="12186390411" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5153841" lon="-82.4168227"/>
+ <node id="12186390412" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5154084" lon="-82.4164227"/>
+ <node id="12186390413" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5215180" lon="-82.4133664"/>
+ <node id="12186390414" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5246896" lon="-82.4126331"/>
+ <node id="12186390415" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5241234" lon="-82.4129431"/>
+ <node id="12186390416" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5248418" lon="-82.4124413"/>
+ <node id="12186390417" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5269501" lon="-82.4080235"/>
+ <node id="12186390418" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5291402" lon="-82.4033028"/>
+ <node id="12186390419" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5296516" lon="-82.4026985"/>
+ <node id="12186390420" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5302988" lon="-82.4023062"/>
+ <node id="12186390421" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5300897" lon="-82.4023536"/>
+ <node id="12186390422" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5311682" lon="-82.4026108"/>
+ <node id="12186390423" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5314923" lon="-82.4028254"/>
+ <node id="12186390424" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5321486" lon="-82.4032652"/>
+ <node id="12186390425" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5382802" lon="-82.4096745"/>
+ <node id="12186390426" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5385370" lon="-82.4100548"/>
+ <node id="12186390427" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5395956" lon="-82.4126744"/>
+ <node id="12186390428" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5410760" lon="-82.4187927"/>
+ <node id="12186390429" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5411964" lon="-82.4191559"/>
+ <node id="12186390430" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5413463" lon="-82.4194537"/>
+ <node id="12186390431" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5433662" lon="-82.4203134"/>
+ <node id="12186390432" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5421953" lon="-82.4201847"/>
+ <node id="12186390433" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5419815" lon="-82.4200906"/>
+ <node id="12186390434" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5487649" lon="-82.4201363"/>
+ <node id="12186390435" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5521017" lon="-82.4197583"/>
+ <node id="12186390436" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5519203" lon="-82.4200236"/>
+ <node id="12186390437" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5514567" lon="-82.4203675"/>
+ <node id="12186390438" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5512110" lon="-82.4204298"/>
+ <node id="12186390439" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5508247" lon="-82.4204205"/>
+ <node id="12186390440" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5522741" lon="-82.4194819"/>
+ <node id="12186390441" visible="true" version="1" changeset="156824026" timestamp="2024-09-19T14:39:28Z" user="MapGrid" uid="12608153" lat="42.5532423" lon="-82.4178565"/>
+ <node id="12186444392" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4863992" lon="-82.4394161"/>
+ <node id="12186444393" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4826531" lon="-82.4523563"/>
+ <node id="12186444394" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4828983" lon="-82.4522510"/>
+ <node id="12186444395" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4834738" lon="-82.4517193"/>
+ <node id="12186444396" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4836451" lon="-82.4514299"/>
+ <node id="12186444397" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4839228" lon="-82.4507028"/>
+ <node id="12186444398" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4854814" lon="-82.4456871"/>
+ <node id="12186444399" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4865591" lon="-82.4411709"/>
+ <node id="12186444400" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4865424" lon="-82.4419745"/>
+ <node id="12186509701" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4864176" lon="-82.4398068"/>
+ <node id="12186509702" visible="true" version="1" changeset="156827234" timestamp="2024-09-19T15:45:20Z" user="MapGrid" uid="12608153" lat="42.4864316" lon="-82.4391084"/>
+ <node id="12197185354" visible="true" version="1" changeset="157042898" timestamp="2024-09-24T14:35:44Z" user="MapGrid" uid="12608153" lat="42.4881833" lon="-82.5158751"/>
+ <node id="12197185355" visible="true" version="1" changeset="157042898" timestamp="2024-09-24T14:35:44Z" user="MapGrid" uid="12608153" lat="42.4868621" lon="-82.5170660"/>
+ <node id="12219624007" visible="true" version="1" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6443240" lon="-82.5083997"/>
+ <node id="12219624008" visible="true" version="1" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6075839" lon="-82.5485418"/>
+ <node id="12219624009" visible="true" version="1" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6078821" lon="-82.5369280"/>
+ <node id="12219624010" visible="true" version="1" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6267640" lon="-82.5130925"/>
+ <node id="12219624011" visible="true" version="1" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6099693" lon="-82.5207901"/>
+ <node id="12219624012" visible="true" version="1" changeset="157440091" timestamp="2024-10-03T23:51:50Z" user="MapGrid" uid="12608153" lat="42.6142429" lon="-82.5191358"/>
+ <node id="12219624013" visible="true" version="2" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353" lat="42.6177184" lon="-82.5266821"/>
+ <node id="12461781624" visible="true" version="1" changeset="160770701" timestamp="2024-12-29T22:51:00Z" user="quincylvania" uid="4515353" lat="42.8194776" lon="-82.4804243"/>
+ <node id="12702351507" visible="true" version="1" changeset="164120995" timestamp="2025-03-26T12:59:31Z" user="bbmiller" uid="451048" lat="42.7048976" lon="-82.4931708"/>
+ <node id="13106689615" visible="true" version="1" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353" lat="42.6022197" lon="-82.5311950"/>
+ <node id="13106689616" visible="true" version="1" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353" lat="42.6082849" lon="-82.5364713"/>
+ <node id="13106689625" visible="true" version="1" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353" lat="42.6171849" lon="-82.5278918"/>
+ <node id="13283446122" visible="true" version="1" changeset="174248921" timestamp="2025-11-05T16:23:31Z" user="TMoney79" uid="17814057" lat="42.8354344" lon="-82.4738820"/>
+ <node id="14331735164" visible="true" version="1" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6232204" lon="-82.6203398"/>
+ <node id="14331735165" visible="true" version="1" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6221433" lon="-82.6051900"/>
+ <node id="14331735230" visible="true" version="1" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6255476" lon="-82.6247001"/>
+ <node id="14331735238" visible="true" version="1" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6249231" lon="-82.6236214"/>
+ <node id="14331735248" visible="true" version="1" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6242063" lon="-82.6223833"/>
+ <node id="14331735261" visible="true" version="1" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353" lat="42.6226372" lon="-82.5970483"/>
+ <way id="314693685" visible="true" version="13" changeset="174248921" timestamp="2025-11-05T16:23:31Z" user="TMoney79" uid="17814057">
+  <nd ref="3207405211"/>
+  <nd ref="1314714412"/>
+  <nd ref="3207405210"/>
+  <nd ref="3207405209"/>
+  <nd ref="3207405208"/>
+  <nd ref="3207405207"/>
+  <nd ref="3207405206"/>
+  <nd ref="3207405205"/>
+  <nd ref="3207405204"/>
+  <nd ref="3207405203"/>
+  <nd ref="3207405202"/>
+  <nd ref="3207405201"/>
+  <nd ref="3207405200"/>
+  <nd ref="3207405199"/>
+  <nd ref="3207471873"/>
+  <nd ref="3207405198"/>
+  <nd ref="3207471869"/>
+  <nd ref="3207405197"/>
+  <nd ref="3207405196"/>
+  <nd ref="3207405195"/>
+  <nd ref="3207405194"/>
+  <nd ref="3207405193"/>
+  <nd ref="13283446122"/>
+  <nd ref="3207405192"/>
+  <nd ref="12461781624"/>
+  <nd ref="3207471862"/>
+  <nd ref="3207405191"/>
+  <nd ref="3207471861"/>
+  <nd ref="3207405190"/>
+  <nd ref="3207470760"/>
+  <nd ref="3207405189"/>
+  <nd ref="3207470759"/>
+  <nd ref="3207405188"/>
+  <nd ref="3207470758"/>
+  <nd ref="3207405187"/>
+  <nd ref="3207470756"/>
+  <nd ref="1327748004"/>
+  <nd ref="3207405186"/>
+  <nd ref="3207405185"/>
+  <nd ref="3207405184"/>
+  <nd ref="12702351507"/>
+  <nd ref="3207405183"/>
+  <nd ref="3207470752"/>
+  <nd ref="3207405182"/>
+  <nd ref="3207470746"/>
+  <nd ref="3207405181"/>
+  <nd ref="3207405180"/>
+  <nd ref="12219624007"/>
+  <nd ref="9884367484"/>
+  <nd ref="3207405179"/>
+  <nd ref="12184196669"/>
+  <nd ref="12184196668"/>
+  <nd ref="12219624010"/>
+  <nd ref="12184196667"/>
+  <nd ref="3207470742"/>
+  <nd ref="3207405178"/>
+  <tag k="canoe" v="discouraged"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Saint Clair River"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+  <tag k="wikidata" v="Q1054325"/>
+  <tag k="wikipedia" v="en:St. Clair River"/>
+ </way>
+ <way id="314701211" visible="true" version="3" changeset="156456771" timestamp="2024-09-10T20:23:30Z" user="MapGrid" uid="12608153">
+  <nd ref="3207405199"/>
+  <nd ref="3207471872"/>
+  <nd ref="3207471871"/>
+  <nd ref="3207471868"/>
+  <nd ref="3207471866"/>
+  <nd ref="3207471865"/>
+  <nd ref="3207471864"/>
+  <nd ref="3207471863"/>
+  <nd ref="3207405195"/>
+  <tag k="name" v="Saint Clair River"/>
+  <tag k="waterway" v="river"/>
+  <tag k="wikidata" v="Q1054325"/>
+  <tag k="wikipedia" v="en:St. Clair River"/>
+ </way>
+ <way id="461690063" visible="true" version="7" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153">
+  <nd ref="2190499579"/>
+  <nd ref="12185354958"/>
+  <nd ref="12185354957"/>
+  <nd ref="6196411712"/>
+  <nd ref="6196411713"/>
+  <nd ref="6196411714"/>
+  <nd ref="12185354955"/>
+  <nd ref="12185354952"/>
+  <nd ref="12185354951"/>
+  <nd ref="6196411715"/>
+  <nd ref="4571627628"/>
+  <nd ref="12185354950"/>
+  <nd ref="12186390441"/>
+  <nd ref="4571627629"/>
+  <nd ref="12186390440"/>
+  <nd ref="12186390435"/>
+  <nd ref="12186390436"/>
+  <nd ref="6196411716"/>
+  <nd ref="12186390437"/>
+  <nd ref="12186390438"/>
+  <nd ref="12186390439"/>
+  <nd ref="6196411717"/>
+  <nd ref="12186390434"/>
+  <nd ref="6196411718"/>
+  <nd ref="6196411719"/>
+  <nd ref="6196411720"/>
+  <nd ref="12186390431"/>
+  <nd ref="6196411721"/>
+  <nd ref="12186390432"/>
+  <nd ref="12186390433"/>
+  <nd ref="6196411722"/>
+  <nd ref="6196411723"/>
+  <nd ref="12186390430"/>
+  <nd ref="12186390429"/>
+  <nd ref="12186390428"/>
+  <nd ref="6196411724"/>
+  <nd ref="6196411725"/>
+  <nd ref="6196411726"/>
+  <nd ref="6196411727"/>
+  <nd ref="12186390427"/>
+  <nd ref="6196411728"/>
+  <nd ref="6196411729"/>
+  <nd ref="6196411730"/>
+  <nd ref="12186390426"/>
+  <nd ref="12186390425"/>
+  <nd ref="6196411731"/>
+  <nd ref="6196411732"/>
+  <nd ref="6196411733"/>
+  <nd ref="6196411734"/>
+  <nd ref="6196411735"/>
+  <nd ref="6196411736"/>
+  <nd ref="12186390424"/>
+  <nd ref="6196411737"/>
+  <nd ref="12186390423"/>
+  <nd ref="12186390422"/>
+  <nd ref="6196411738"/>
+  <nd ref="6196411739"/>
+  <nd ref="12186390420"/>
+  <nd ref="12186390421"/>
+  <nd ref="6196411740"/>
+  <nd ref="12186390419"/>
+  <nd ref="6196411741"/>
+  <nd ref="12186390418"/>
+  <nd ref="6196411742"/>
+  <nd ref="6196411743"/>
+  <nd ref="12186390417"/>
+  <nd ref="6196411744"/>
+  <nd ref="6196411746"/>
+  <nd ref="6196411747"/>
+  <nd ref="6196411748"/>
+  <nd ref="12186390416"/>
+  <nd ref="12186390414"/>
+  <nd ref="6196411749"/>
+  <nd ref="12186390415"/>
+  <nd ref="6196411750"/>
+  <nd ref="6196411751"/>
+  <nd ref="6196411752"/>
+  <nd ref="12186390413"/>
+  <nd ref="6196411753"/>
+  <nd ref="6196411754"/>
+  <nd ref="6196411755"/>
+  <nd ref="6196411756"/>
+  <nd ref="6196411757"/>
+  <nd ref="6196411758"/>
+  <nd ref="6196411759"/>
+  <nd ref="12186390412"/>
+  <nd ref="12186390411"/>
+  <nd ref="6196411760"/>
+  <nd ref="12186390410"/>
+  <nd ref="12186390409"/>
+  <nd ref="6196411761"/>
+  <nd ref="12186390408"/>
+  <nd ref="6196411762"/>
+  <nd ref="6196411763"/>
+  <nd ref="6196411764"/>
+  <nd ref="6196411765"/>
+  <nd ref="12186390407"/>
+  <nd ref="12186390406"/>
+  <nd ref="12186390405"/>
+  <nd ref="6196411766"/>
+  <nd ref="12186390404"/>
+  <nd ref="12186390403"/>
+  <nd ref="6196411767"/>
+  <nd ref="12186380997"/>
+  <nd ref="12186390402"/>
+  <nd ref="6196411768"/>
+  <nd ref="12186390401"/>
+  <nd ref="6196411769"/>
+  <nd ref="12186381000"/>
+  <nd ref="12186380999"/>
+  <nd ref="6196411770"/>
+  <nd ref="12186380998"/>
+  <nd ref="12186380996"/>
+  <nd ref="12186380995"/>
+  <nd ref="6196411771"/>
+  <nd ref="12186380994"/>
+  <nd ref="6196411772"/>
+  <nd ref="12186380993"/>
+  <nd ref="6196411773"/>
+  <nd ref="12186380992"/>
+  <nd ref="6196411774"/>
+  <nd ref="12186380991"/>
+  <nd ref="12186380990"/>
+  <nd ref="12186380982"/>
+  <nd ref="6196411775"/>
+  <nd ref="12186380989"/>
+  <nd ref="12186380988"/>
+  <nd ref="12186380987"/>
+  <nd ref="6196411776"/>
+  <nd ref="12186380986"/>
+  <nd ref="6196411777"/>
+  <nd ref="12186380985"/>
+  <nd ref="12186380984"/>
+  <nd ref="12186380983"/>
+  <nd ref="6196411778"/>
+  <nd ref="12186380981"/>
+  <nd ref="6196411779"/>
+  <nd ref="12186380980"/>
+  <nd ref="12186380979"/>
+  <nd ref="12186380978"/>
+  <nd ref="6196411780"/>
+  <nd ref="6196411781"/>
+  <nd ref="12186380977"/>
+  <nd ref="6196411782"/>
+  <nd ref="6196411783"/>
+  <nd ref="12186380976"/>
+  <nd ref="6196411784"/>
+  <nd ref="12186380975"/>
+  <nd ref="12186380973"/>
+  <nd ref="6196417964"/>
+  <nd ref="6196417965"/>
+  <nd ref="6196417966"/>
+  <nd ref="12186380974"/>
+  <nd ref="6196417967"/>
+  <nd ref="6196417968"/>
+  <nd ref="6196417969"/>
+  <nd ref="6196417970"/>
+  <nd ref="6196417971"/>
+  <nd ref="6196417972"/>
+  <nd ref="6196417973"/>
+  <nd ref="6196417974"/>
+  <nd ref="12186380972"/>
+  <nd ref="12186380971"/>
+  <nd ref="12186380970"/>
+  <nd ref="6196417975"/>
+  <nd ref="12186380969"/>
+  <nd ref="6196417976"/>
+  <nd ref="12186380968"/>
+  <nd ref="6196417977"/>
+  <nd ref="6196417978"/>
+  <nd ref="6196417979"/>
+  <nd ref="6196417980"/>
+  <nd ref="6196417981"/>
+  <nd ref="12186380967"/>
+  <nd ref="12186380966"/>
+  <nd ref="6196417982"/>
+  <nd ref="12186380965"/>
+  <nd ref="6196417983"/>
+  <nd ref="6196417984"/>
+  <nd ref="6196420785"/>
+  <nd ref="12186380964"/>
+  <nd ref="9217181582"/>
+  <nd ref="12179452729"/>
+  <nd ref="2174138498"/>
+  <tag k="alt_name" v="The Snye"/>
+  <tag k="name" v="Chenail Ecarté (The Snye)"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="461713819" visible="true" version="7" changeset="181648801" timestamp="2026-04-21T23:23:31Z" user="Tomas09" uid="22284079">
+  <nd ref="6196245594"/>
+  <nd ref="12178389840"/>
+  <nd ref="12178389841"/>
+  <nd ref="9884367485"/>
+  <nd ref="12178389839"/>
+  <nd ref="12178389838"/>
+  <nd ref="4571841652"/>
+  <nd ref="12177756782"/>
+  <nd ref="4571841653"/>
+  <nd ref="9884367486"/>
+  <nd ref="9884367487"/>
+  <nd ref="9884367488"/>
+  <nd ref="9884367489"/>
+  <nd ref="9884367490"/>
+  <nd ref="9884367491"/>
+  <nd ref="9884367492"/>
+  <nd ref="9884367493"/>
+  <nd ref="9884367494"/>
+  <nd ref="9884367495"/>
+  <nd ref="9884367496"/>
+  <nd ref="9884367497"/>
+  <nd ref="9884367498"/>
+  <nd ref="9884367499"/>
+  <nd ref="9884367500"/>
+  <nd ref="12177756781"/>
+  <nd ref="9884367501"/>
+  <nd ref="9884367502"/>
+  <nd ref="9884367503"/>
+  <nd ref="9884367504"/>
+  <nd ref="9884367505"/>
+  <nd ref="9884367506"/>
+  <nd ref="9884367507"/>
+  <nd ref="12177756780"/>
+  <nd ref="9884367508"/>
+  <nd ref="12177756779"/>
+  <nd ref="9884367509"/>
+  <nd ref="9884367510"/>
+  <nd ref="9884367511"/>
+  <nd ref="9884367512"/>
+  <nd ref="9884367513"/>
+  <nd ref="9884367514"/>
+  <nd ref="12177756778"/>
+  <nd ref="9884367515"/>
+  <nd ref="9884367516"/>
+  <nd ref="12177756777"/>
+  <nd ref="9884379417"/>
+  <nd ref="9884379418"/>
+  <nd ref="12177756776"/>
+  <nd ref="12177756775"/>
+  <nd ref="9884379419"/>
+  <nd ref="9884379420"/>
+  <nd ref="9884379421"/>
+  <nd ref="9884379422"/>
+  <nd ref="9884379423"/>
+  <nd ref="9884379424"/>
+  <nd ref="9884379425"/>
+  <nd ref="9884379426"/>
+  <nd ref="9884379427"/>
+  <nd ref="9884379428"/>
+  <nd ref="9884379429"/>
+  <nd ref="9884379430"/>
+  <nd ref="9884379431"/>
+  <nd ref="9884379432"/>
+  <nd ref="9884379433"/>
+  <nd ref="9884379434"/>
+  <nd ref="9884379435"/>
+  <nd ref="12177756774"/>
+  <nd ref="9884379436"/>
+  <nd ref="12177756773"/>
+  <nd ref="9884379437"/>
+  <nd ref="9884379438"/>
+  <nd ref="9884379439"/>
+  <nd ref="9884379440"/>
+  <nd ref="12177756772"/>
+  <nd ref="9884379441"/>
+  <nd ref="12177756771"/>
+  <nd ref="9884379442"/>
+  <nd ref="2190428015"/>
+  <nd ref="9884379443"/>
+  <nd ref="12177756770"/>
+  <nd ref="9884379444"/>
+  <nd ref="9884379445"/>
+  <nd ref="9884379446"/>
+  <nd ref="9884379447"/>
+  <nd ref="12177756769"/>
+  <nd ref="9884379448"/>
+  <nd ref="12177756768"/>
+  <nd ref="9884379449"/>
+  <nd ref="12177756767"/>
+  <nd ref="12177756766"/>
+  <nd ref="9884379450"/>
+  <nd ref="12177756765"/>
+  <nd ref="12177756764"/>
+  <nd ref="9884379451"/>
+  <nd ref="12177756763"/>
+  <nd ref="9884379452"/>
+  <nd ref="12177756758"/>
+  <nd ref="12177756759"/>
+  <nd ref="9884379453"/>
+  <nd ref="12177756760"/>
+  <nd ref="12175713100"/>
+  <nd ref="9884379454"/>
+  <nd ref="12177756761"/>
+  <nd ref="12177756762"/>
+  <nd ref="9884379455"/>
+  <nd ref="12175224202"/>
+  <nd ref="4571842251"/>
+  <nd ref="12175713089"/>
+  <nd ref="12177756757"/>
+  <nd ref="12177756754"/>
+  <nd ref="4571842252"/>
+  <nd ref="12177756756"/>
+  <nd ref="12177756755"/>
+  <nd ref="12177756753"/>
+  <tag k="name" v="Johnston Channel"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="465753838" visible="true" version="3" changeset="156457055" timestamp="2024-09-10T20:35:05Z" user="MapGrid" uid="12608153">
+  <nd ref="12168836799"/>
+  <nd ref="12168836773"/>
+  <nd ref="12168836774"/>
+  <nd ref="12168836775"/>
+  <nd ref="12168836776"/>
+  <nd ref="12168836777"/>
+  <nd ref="12168836778"/>
+  <nd ref="12168836779"/>
+  <nd ref="12168836780"/>
+  <nd ref="12168836781"/>
+  <nd ref="12168836782"/>
+  <nd ref="12168836738"/>
+  <nd ref="12168836783"/>
+  <nd ref="12168836784"/>
+  <nd ref="12168836785"/>
+  <nd ref="12168836786"/>
+  <nd ref="4606766035"/>
+  <nd ref="12168836772"/>
+  <nd ref="12168836739"/>
+  <nd ref="4606766036"/>
+  <nd ref="12168836771"/>
+  <nd ref="12168836770"/>
+  <nd ref="12168836769"/>
+  <nd ref="12168836768"/>
+  <nd ref="12168836767"/>
+  <nd ref="12168836766"/>
+  <nd ref="12168836765"/>
+  <nd ref="12168836764"/>
+  <nd ref="12168836763"/>
+  <nd ref="12168836762"/>
+  <nd ref="12168836740"/>
+  <nd ref="12168836761"/>
+  <nd ref="12168836760"/>
+  <nd ref="12168836759"/>
+  <nd ref="12168836758"/>
+  <nd ref="12168836757"/>
+  <nd ref="12168836756"/>
+  <nd ref="12168836755"/>
+  <nd ref="12168836754"/>
+  <nd ref="12168836753"/>
+  <nd ref="12168836752"/>
+  <nd ref="12168836751"/>
+  <nd ref="12168836750"/>
+  <nd ref="12168836749"/>
+  <nd ref="12168836748"/>
+  <nd ref="12168836747"/>
+  <nd ref="12168836746"/>
+  <nd ref="12168836745"/>
+  <nd ref="12168836744"/>
+  <nd ref="12168836743"/>
+  <nd ref="12168836742"/>
+  <nd ref="12168836741"/>
+  <tag k="name" v="Bassett Channel"/>
+  <tag k="waterway" v="canal"/>
+ </way>
+ <way id="465754191" visible="true" version="2" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153">
+  <nd ref="12173259455"/>
+  <nd ref="12173259456"/>
+  <nd ref="12173259457"/>
+  <nd ref="12173259458"/>
+  <nd ref="12173259459"/>
+  <nd ref="12173259460"/>
+  <nd ref="12173259461"/>
+  <nd ref="12173259462"/>
+  <nd ref="12173259463"/>
+  <nd ref="12173259464"/>
+  <nd ref="12173259465"/>
+  <nd ref="12173259466"/>
+  <nd ref="12173259467"/>
+  <nd ref="12173259454"/>
+  <nd ref="12173259468"/>
+  <nd ref="12173259445"/>
+  <nd ref="12173259469"/>
+  <nd ref="12173259470"/>
+  <nd ref="12173259471"/>
+  <nd ref="12173259472"/>
+  <nd ref="12173259473"/>
+  <nd ref="12173259474"/>
+  <nd ref="12173259475"/>
+  <nd ref="12173259476"/>
+  <nd ref="12173259477"/>
+  <nd ref="12173259478"/>
+  <nd ref="12173259479"/>
+  <nd ref="12173259452"/>
+  <nd ref="12173259480"/>
+  <nd ref="12173259481"/>
+  <nd ref="12173259482"/>
+  <nd ref="12173259483"/>
+  <nd ref="12173259453"/>
+  <nd ref="12173259484"/>
+  <nd ref="12173259485"/>
+  <nd ref="12173259451"/>
+  <nd ref="12173259450"/>
+  <nd ref="12173259486"/>
+  <nd ref="12173259487"/>
+  <nd ref="12173259488"/>
+  <nd ref="12173259489"/>
+  <nd ref="12173259490"/>
+  <nd ref="12173259491"/>
+  <nd ref="12173259492"/>
+  <nd ref="12173259493"/>
+  <nd ref="12173259494"/>
+  <nd ref="12173259495"/>
+  <nd ref="12173259496"/>
+  <nd ref="12173259497"/>
+  <nd ref="12173259498"/>
+  <nd ref="12173259499"/>
+  <nd ref="12173259500"/>
+  <nd ref="12173280301"/>
+  <nd ref="12173280302"/>
+  <nd ref="12173280303"/>
+  <nd ref="12173280304"/>
+  <nd ref="12173280305"/>
+  <nd ref="12173259446"/>
+  <nd ref="12173280306"/>
+  <nd ref="12173280307"/>
+  <nd ref="12173280308"/>
+  <nd ref="12173280309"/>
+  <nd ref="12173280310"/>
+  <nd ref="12173259449"/>
+  <nd ref="12173280311"/>
+  <nd ref="12173280312"/>
+  <nd ref="12173280313"/>
+  <nd ref="12173280314"/>
+  <nd ref="12173280315"/>
+  <nd ref="12173280316"/>
+  <nd ref="12173280317"/>
+  <nd ref="12173280321"/>
+  <nd ref="12173280322"/>
+  <nd ref="12173280323"/>
+  <nd ref="12173280324"/>
+  <nd ref="12173280325"/>
+  <nd ref="12173280326"/>
+  <nd ref="12173280327"/>
+  <nd ref="12173280328"/>
+  <nd ref="12173280318"/>
+  <nd ref="12173280329"/>
+  <nd ref="12173280330"/>
+  <nd ref="12173280331"/>
+  <nd ref="12173280332"/>
+  <nd ref="12173280320"/>
+  <nd ref="12173280319"/>
+  <nd ref="12173280333"/>
+  <nd ref="12173280334"/>
+  <nd ref="12173280335"/>
+  <nd ref="12173280336"/>
+  <nd ref="12173280337"/>
+  <nd ref="12173280338"/>
+  <nd ref="12173280339"/>
+  <nd ref="12173280340"/>
+  <nd ref="12173280341"/>
+  <nd ref="12173280342"/>
+  <nd ref="12173280343"/>
+  <nd ref="12173280344"/>
+  <nd ref="12173280345"/>
+  <nd ref="12173280346"/>
+  <nd ref="4606769322"/>
+  <nd ref="4606769323"/>
+  <nd ref="12173280347"/>
+  <nd ref="12173280349"/>
+  <nd ref="12173280348"/>
+  <nd ref="12173280350"/>
+  <nd ref="4606769324"/>
+  <nd ref="4606769325"/>
+  <nd ref="12173280351"/>
+  <nd ref="12173280352"/>
+  <nd ref="12173280385"/>
+  <nd ref="12173280384"/>
+  <nd ref="12173280383"/>
+  <nd ref="12173280382"/>
+  <nd ref="12173280381"/>
+  <nd ref="12173280380"/>
+  <nd ref="12173280379"/>
+  <nd ref="12173280378"/>
+  <nd ref="12173280377"/>
+  <nd ref="12173280376"/>
+  <nd ref="12173280375"/>
+  <nd ref="12173280353"/>
+  <nd ref="12173280354"/>
+  <nd ref="12173280374"/>
+  <nd ref="12173280373"/>
+  <nd ref="12173280356"/>
+  <nd ref="12173280372"/>
+  <nd ref="12173280357"/>
+  <nd ref="12173280371"/>
+  <nd ref="12173280355"/>
+  <nd ref="12173280370"/>
+  <nd ref="12173280369"/>
+  <nd ref="12173280368"/>
+  <nd ref="12173280367"/>
+  <nd ref="12173280366"/>
+  <nd ref="12173280365"/>
+  <nd ref="12173280364"/>
+  <nd ref="12173280363"/>
+  <nd ref="12173280362"/>
+  <nd ref="12173280361"/>
+  <nd ref="12173280360"/>
+  <nd ref="12173280358"/>
+  <nd ref="12173280359"/>
+  <tag k="name" v="Chematogan Channel"/>
+  <tag k="waterway" v="canal"/>
+ </way>
+ <way id="947073129" visible="true" version="10" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353">
+  <nd ref="8766622850"/>
+  <nd ref="8766622849"/>
+  <nd ref="8766622848"/>
+  <nd ref="13106689616"/>
+  <nd ref="12219624009"/>
+  <nd ref="8766622847"/>
+  <nd ref="8766622846"/>
+  <nd ref="8766622845"/>
+  <nd ref="12219624008"/>
+  <nd ref="8766622844"/>
+  <nd ref="8766622843"/>
+  <nd ref="8766622842"/>
+  <nd ref="8766622841"/>
+  <nd ref="8766622840"/>
+  <nd ref="8914483770"/>
+  <nd ref="8766622839"/>
+  <nd ref="8766622838"/>
+  <nd ref="8766622837"/>
+  <nd ref="14331735261"/>
+  <nd ref="8766622836"/>
+  <nd ref="8766622835"/>
+  <nd ref="14331735165"/>
+  <nd ref="8766622834"/>
+  <nd ref="8766622833"/>
+  <nd ref="8766622832"/>
+  <nd ref="11897371671"/>
+  <nd ref="14331735164"/>
+  <nd ref="8766622831"/>
+  <nd ref="14331735248"/>
+  <nd ref="14331735238"/>
+  <nd ref="14331735230"/>
+  <nd ref="11897371674"/>
+  <nd ref="8766622830"/>
+  <nd ref="11897371673"/>
+  <nd ref="8766622829"/>
+  <nd ref="8766622828"/>
+  <nd ref="8766622827"/>
+  <nd ref="11897371675"/>
+  <nd ref="8766622826"/>
+  <nd ref="12117436222"/>
+  <nd ref="8766622825"/>
+  <nd ref="8766622824"/>
+  <nd ref="8766622823"/>
+  <nd ref="8766622822"/>
+  <nd ref="8766622821"/>
+  <nd ref="8766622820"/>
+  <nd ref="8766622819"/>
+  <tag k="canoe" v="yes"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="North Channel"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="963736695" visible="true" version="7" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353">
+  <nd ref="8914483770"/>
+  <nd ref="8914483771"/>
+  <nd ref="8914483772"/>
+  <nd ref="8914483773"/>
+  <nd ref="8914483774"/>
+  <nd ref="8914483775"/>
+  <nd ref="8914483776"/>
+  <nd ref="8914483777"/>
+  <nd ref="8914483778"/>
+  <nd ref="8914483779"/>
+  <nd ref="8914483780"/>
+  <nd ref="8914483781"/>
+  <nd ref="9133775982"/>
+  <nd ref="8914483782"/>
+  <nd ref="9133775964"/>
+  <nd ref="12155309069"/>
+  <nd ref="9133756416"/>
+  <nd ref="8914483783"/>
+  <nd ref="8914483784"/>
+  <nd ref="9133776007"/>
+  <nd ref="8914483785"/>
+  <nd ref="8914483786"/>
+  <nd ref="9133776032"/>
+  <nd ref="9133756415"/>
+  <nd ref="8914483787"/>
+  <nd ref="9133756401"/>
+  <nd ref="8914483788"/>
+  <nd ref="9133756392"/>
+  <nd ref="8914483789"/>
+  <nd ref="9133776055"/>
+  <nd ref="8914483790"/>
+  <nd ref="8914483791"/>
+  <tag k="canoe" v="yes"/>
+  <tag k="intermittent" v="no"/>
+  <tag k="name" v="Middle Channel"/>
+  <tag k="tidal" v="no"/>
+  <tag k="waterway" v="canal"/>
+ </way>
+ <way id="964931549" visible="true" version="10" changeset="171193781" timestamp="2025-08-29T16:38:32Z" user="quincylvania" uid="4515353">
+  <nd ref="3207405178"/>
+  <nd ref="12183067953"/>
+  <nd ref="12219624012"/>
+  <nd ref="12183067954"/>
+  <nd ref="12219624011"/>
+  <nd ref="12173259444"/>
+  <nd ref="12173259439"/>
+  <nd ref="12173259442"/>
+  <nd ref="13106689615"/>
+  <nd ref="12173259435"/>
+  <nd ref="12173259443"/>
+  <nd ref="12173259440"/>
+  <nd ref="12173259441"/>
+  <nd ref="12173259438"/>
+  <nd ref="12173259436"/>
+  <nd ref="12173259437"/>
+  <nd ref="12168836794"/>
+  <nd ref="12168836795"/>
+  <nd ref="12168836798"/>
+  <nd ref="12168836796"/>
+  <nd ref="12168836797"/>
+  <nd ref="12168836793"/>
+  <nd ref="12168836792"/>
+  <nd ref="12168836799"/>
+  <nd ref="12168836789"/>
+  <nd ref="12168836800"/>
+  <nd ref="12168836788"/>
+  <nd ref="12168836790"/>
+  <nd ref="12168836791"/>
+  <nd ref="12168855301"/>
+  <nd ref="12168855302"/>
+  <nd ref="12168855303"/>
+  <nd ref="12168855304"/>
+  <nd ref="12168855305"/>
+  <nd ref="12168855306"/>
+  <nd ref="12168855307"/>
+  <nd ref="12168855310"/>
+  <nd ref="12168855308"/>
+  <nd ref="12168855309"/>
+  <nd ref="12168855312"/>
+  <nd ref="12168855313"/>
+  <nd ref="12168855311"/>
+  <nd ref="12168855314"/>
+  <nd ref="12168855315"/>
+  <nd ref="12168855316"/>
+  <nd ref="12168855317"/>
+  <nd ref="12168855318"/>
+  <nd ref="12168855322"/>
+  <nd ref="12168855319"/>
+  <nd ref="12168855321"/>
+  <nd ref="12168855320"/>
+  <nd ref="724729441"/>
+  <nd ref="12168836787"/>
+  <nd ref="9945550900"/>
+  <tag k="name" v="South Channel"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1314715501" visible="true" version="2" changeset="156457055" timestamp="2024-09-10T20:35:05Z" user="MapGrid" uid="12608153">
+  <nd ref="12168855301"/>
+  <nd ref="12168867814"/>
+  <tag k="name" v="Saint Clair Cutoff"/>
+  <tag k="waterway" v="canal"/>
+ </way>
+ <way id="1315135872" visible="true" version="1" changeset="156539581" timestamp="2024-09-12T17:34:11Z" user="MapGrid" uid="12608153">
+  <nd ref="12173259435"/>
+  <nd ref="12173259455"/>
+  <tag k="waterway" v="canal"/>
+ </way>
+ <way id="1315705501" visible="true" version="3" changeset="181648801" timestamp="2026-04-21T23:23:31Z" user="Tomas09" uid="22284079">
+  <nd ref="12177756753"/>
+  <nd ref="9839343657"/>
+  <nd ref="12177756752"/>
+  <nd ref="9884379456"/>
+  <nd ref="9884379457"/>
+  <nd ref="12177756751"/>
+  <nd ref="12177756750"/>
+  <nd ref="9884379458"/>
+  <nd ref="9884379459"/>
+  <nd ref="12177756749"/>
+  <nd ref="9884379460"/>
+  <nd ref="9884379461"/>
+  <nd ref="12197185354"/>
+  <nd ref="12197185355"/>
+  <nd ref="9884379462"/>
+  <nd ref="12177756748"/>
+  <nd ref="9884379463"/>
+  <nd ref="12177756747"/>
+  <nd ref="9884379464"/>
+  <nd ref="9884379465"/>
+  <nd ref="9884379466"/>
+  <nd ref="9884379467"/>
+  <nd ref="9884379468"/>
+  <nd ref="9884379469"/>
+  <tag k="name" v="Johnston Channel"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1316392066" visible="true" version="2" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153">
+  <nd ref="9884367484"/>
+  <nd ref="12184196666"/>
+  <nd ref="12184196665"/>
+  <nd ref="7578314598"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1316723982" visible="true" version="2" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153">
+  <nd ref="2174138498"/>
+  <nd ref="6196420787"/>
+  <nd ref="12186509702"/>
+  <nd ref="12186444392"/>
+  <nd ref="12186509701"/>
+  <nd ref="9217181511"/>
+  <nd ref="12186444399"/>
+  <nd ref="12186444400"/>
+  <nd ref="9217181313"/>
+  <nd ref="9217181312"/>
+  <nd ref="12186444398"/>
+  <nd ref="9217181618"/>
+  <nd ref="4571630701"/>
+  <nd ref="12186444397"/>
+  <nd ref="9217181506"/>
+  <nd ref="12186444396"/>
+  <nd ref="12186444395"/>
+  <nd ref="9217181507"/>
+  <nd ref="9217181508"/>
+  <nd ref="12186444394"/>
+  <nd ref="12186444393"/>
+  <nd ref="9217203592"/>
+  <nd ref="9217181509"/>
+  <nd ref="7697432666"/>
+  <tag k="alt_name" v="The Snye"/>
+  <tag k="name" v="Chenail Ecarté (The Snye)"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1316739024" visible="true" version="1" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153">
+  <nd ref="7566843430"/>
+  <nd ref="6196245615"/>
+  <nd ref="6196245616"/>
+  <nd ref="6201595773"/>
+  <nd ref="6196245617"/>
+  <nd ref="6196245618"/>
+  <nd ref="6196245619"/>
+  <nd ref="12185354966"/>
+  <nd ref="6196245620"/>
+  <nd ref="12180920383"/>
+  <nd ref="12185354968"/>
+  <nd ref="6196245621"/>
+  <nd ref="12185354967"/>
+  <nd ref="6196245622"/>
+  <nd ref="12180920387"/>
+  <nd ref="6196245623"/>
+  <nd ref="6196245624"/>
+  <nd ref="6196245625"/>
+  <nd ref="12185354965"/>
+  <nd ref="6196245626"/>
+  <nd ref="12185354964"/>
+  <nd ref="6196245627"/>
+  <nd ref="12185354963"/>
+  <nd ref="6196245630"/>
+  <nd ref="6196245631"/>
+  <nd ref="6196245632"/>
+  <nd ref="6196245633"/>
+  <nd ref="6196245634"/>
+  <nd ref="6196245635"/>
+  <nd ref="6196245636"/>
+  <nd ref="6196245637"/>
+  <nd ref="6196245638"/>
+  <nd ref="6196245639"/>
+  <nd ref="6196245641"/>
+  <nd ref="6196245642"/>
+  <nd ref="6196245645"/>
+  <nd ref="6196245646"/>
+  <nd ref="6196245647"/>
+  <nd ref="6196245648"/>
+  <nd ref="6196245649"/>
+  <nd ref="6196245650"/>
+  <nd ref="6196245651"/>
+  <nd ref="6196245652"/>
+  <nd ref="6196245653"/>
+  <nd ref="6196245654"/>
+  <nd ref="6196245655"/>
+  <nd ref="12185354962"/>
+  <nd ref="6196245656"/>
+  <nd ref="6196245657"/>
+  <nd ref="6196245658"/>
+  <nd ref="12185354961"/>
+  <nd ref="6196245659"/>
+  <nd ref="12185354960"/>
+  <nd ref="6196245660"/>
+  <nd ref="6196245661"/>
+  <nd ref="6196245662"/>
+  <nd ref="6196245663"/>
+  <nd ref="12185354956"/>
+  <nd ref="12185354959"/>
+  <nd ref="6196411710"/>
+  <nd ref="2190499579"/>
+  <tag k="alt_name" v="The Snye"/>
+  <tag k="name" v="Chenail Ecarté (The Snye)"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1316739027" visible="true" version="1" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153">
+  <nd ref="2193392599"/>
+  <nd ref="6196192213"/>
+  <nd ref="12184196662"/>
+  <nd ref="6196192214"/>
+  <nd ref="6196192215"/>
+  <nd ref="12184196660"/>
+  <nd ref="6196192216"/>
+  <nd ref="6196192217"/>
+  <nd ref="6196192218"/>
+  <nd ref="6196192219"/>
+  <nd ref="6196192220"/>
+  <nd ref="6196192221"/>
+  <nd ref="6196192222"/>
+  <nd ref="6196192223"/>
+  <nd ref="6196192224"/>
+  <nd ref="6196192225"/>
+  <nd ref="6196192226"/>
+  <nd ref="6196192227"/>
+  <nd ref="6196192228"/>
+  <nd ref="12184196659"/>
+  <nd ref="6196192229"/>
+  <nd ref="12184196658"/>
+  <nd ref="6196192230"/>
+  <nd ref="6196192231"/>
+  <nd ref="6196192232"/>
+  <nd ref="12184196657"/>
+  <nd ref="6196192233"/>
+  <nd ref="6196192234"/>
+  <nd ref="6196192235"/>
+  <nd ref="6196192236"/>
+  <nd ref="6198203069"/>
+  <nd ref="6196192237"/>
+  <nd ref="6196201695"/>
+  <nd ref="6196201696"/>
+  <nd ref="6196201697"/>
+  <nd ref="6196201698"/>
+  <nd ref="6196201699"/>
+  <nd ref="6196201700"/>
+  <nd ref="6196201701"/>
+  <nd ref="6196201702"/>
+  <nd ref="6196201703"/>
+  <nd ref="6196201704"/>
+  <nd ref="6196201705"/>
+  <nd ref="6196201707"/>
+  <nd ref="6196201708"/>
+  <nd ref="6196201709"/>
+  <nd ref="6196201710"/>
+  <nd ref="6196201711"/>
+  <nd ref="6196201712"/>
+  <nd ref="12185354978"/>
+  <nd ref="6196201713"/>
+  <nd ref="6196201714"/>
+  <nd ref="12185354979"/>
+  <nd ref="6196201715"/>
+  <nd ref="12185354953"/>
+  <nd ref="4571627551"/>
+  <nd ref="12185354977"/>
+  <nd ref="4571627552"/>
+  <nd ref="6196245587"/>
+  <nd ref="6196245588"/>
+  <nd ref="12185354976"/>
+  <nd ref="6196245589"/>
+  <nd ref="6196245590"/>
+  <nd ref="12185354974"/>
+  <nd ref="6196245591"/>
+  <nd ref="12185354975"/>
+  <nd ref="6196245592"/>
+  <nd ref="6196245594"/>
+  <nd ref="6196245595"/>
+  <nd ref="12185354973"/>
+  <nd ref="6196245596"/>
+  <nd ref="6196245597"/>
+  <nd ref="6196245598"/>
+  <nd ref="6196245599"/>
+  <nd ref="6196245600"/>
+  <nd ref="6196245601"/>
+  <nd ref="6196245602"/>
+  <nd ref="12185354972"/>
+  <nd ref="12185354954"/>
+  <nd ref="6196245603"/>
+  <nd ref="6196245604"/>
+  <nd ref="6196245605"/>
+  <nd ref="12185354971"/>
+  <nd ref="6196245606"/>
+  <nd ref="6198249948"/>
+  <nd ref="6196245607"/>
+  <nd ref="6196245608"/>
+  <nd ref="12185354970"/>
+  <nd ref="6196245609"/>
+  <nd ref="12185354969"/>
+  <nd ref="6196245610"/>
+  <nd ref="6196245611"/>
+  <nd ref="6196245612"/>
+  <nd ref="6196245613"/>
+  <nd ref="6196245614"/>
+  <nd ref="7566843430"/>
+  <tag k="alt_name" v="The Snye"/>
+  <tag k="name" v="Chenail Ecarté (The Snye)"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1316739028" visible="true" version="1" changeset="156831535" timestamp="2024-09-19T17:16:05Z" user="MapGrid" uid="12608153">
+  <nd ref="7578314598"/>
+  <nd ref="4571605348"/>
+  <nd ref="12184196664"/>
+  <nd ref="12184196663"/>
+  <nd ref="4571605349"/>
+  <nd ref="6196192209"/>
+  <nd ref="6196192210"/>
+  <nd ref="6196192211"/>
+  <nd ref="6196192212"/>
+  <nd ref="12184196661"/>
+  <nd ref="2193392599"/>
+  <tag k="alt_name" v="The Snye"/>
+  <tag k="name" v="Chenail Ecarté (The Snye)"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <way id="1573440509" visible="true" version="1" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353">
+  <nd ref="3207405178"/>
+  <nd ref="8766622851"/>
+  <nd ref="12219624013"/>
+  <nd ref="13106689625"/>
+  <nd ref="8766622850"/>
+  <tag k="name" v="North Channel"/>
+  <tag k="waterway" v="river"/>
+ </way>
+ <relation id="4229869" visible="true" version="7" changeset="191207957" timestamp="2026-10-29T19:00:04Z" user="quincylvania" uid="4515353">
+  <member type="way" ref="314693685" role="main_stream"/>
+  <member type="way" ref="1573440509" role="side_stream"/>
+  <member type="way" ref="947073129" role="side_stream"/>
+  <member type="way" ref="964931549" role="main_stream"/>
+  <member type="way" ref="314701211" role="side_stream"/>
+  <member type="way" ref="465753838" role="side_stream"/>
+  <member type="way" ref="1314715501" role="side_stream"/>
+  <member type="way" ref="963736695" role="side_stream"/>
+  <member type="way" ref="1315135872" role="side_stream"/>
+  <member type="way" ref="465754191" role="side_stream"/>
+  <member type="way" ref="1316392066" role="side_stream"/>
+  <member type="way" ref="1316739028" role="side_stream"/>
+  <member type="way" ref="1316739027" role="side_stream"/>
+  <member type="way" ref="1316739024" role="side_stream"/>
+  <member type="way" ref="461690063" role="side_stream"/>
+  <member type="way" ref="1316723982" role="side_stream"/>
+  <member type="way" ref="461713819" role="side_stream"/>
+  <member type="way" ref="1315705501" role="side_stream"/>
+  <tag k="name" v="Saint Clair River"/>
+  <tag k="type" v="waterway"/>
+  <tag k="waterway" v="river"/>
+  <tag k="wikidata" v="Q1054325"/>
+ </relation>
+</osm>

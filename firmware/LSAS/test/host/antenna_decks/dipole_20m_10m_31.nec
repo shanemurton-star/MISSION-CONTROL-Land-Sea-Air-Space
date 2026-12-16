@@ -1,0 +1,11 @@
+CM MissionControl feasibility: half-wave dipole, 14.1 MHz, height 10 m
+CM Lossless wire, 1 mm radius, perfect ground; broadside elevation cut only
+CM Not a calibrated real installation; feed mismatch/loss not included
+CE
+GW 1 31 -5.3154691135 0 10 5.3154691135 0 10 0.001
+GE 0
+GN 1
+FR 0 1 0 0 14.1 0
+EX 0 1 16 0 1 0
+RP 0 91 1 1000 0 90 1 0 0 0
+EN

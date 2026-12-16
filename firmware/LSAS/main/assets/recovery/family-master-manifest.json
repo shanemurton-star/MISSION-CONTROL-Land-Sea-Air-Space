@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "masters": [
+    {
+      "key": "airbus_a350",
+      "project_path": "main/assets/recovery/aircraft-hd/airbus_a350.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-7b21f68d-3caf-4c88-a1ce-653932b06fd0.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "2b4ae2a9d891f9ba62e24928b72aa1d1bd778b7ab48eaa25f00b922eddfb88a7"
+    },
+    {
+      "key": "airbus_a380",
+      "project_path": "main/assets/recovery/aircraft-hd/airbus_a380.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-bff5f382-915c-4bf8-b661-28f5edc93987.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "08d764435205b6b16a91f5e44c0a4fac16a3a1c564ae209eddb23f5ac124a572"
+    },
+    {
+      "key": "atr",
+      "project_path": "main/assets/recovery/aircraft-hd/atr.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-3700862f-a284-4982-ac7f-29ffa08206ca.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "7d13503b44519d60dda5e6b4a9c26a4bc3b28b33bc7e89949f90c6ac68b016a0"
+    },
+    {
+      "key": "beech_king_air",
+      "project_path": "main/assets/recovery/aircraft-hd/beech_king_air.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-02eafd62-2158-4670-ac7c-d861855b9d58.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "3475bc7518e11ef463ab94081913aff34fd6b9ca5c55a2c2c91b87b74c5e7193"
+    },
+    {
+      "key": "beech_vtail_bonanza",
+      "project_path": "main/assets/recovery/aircraft-hd/beech_vtail_bonanza.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-b5dc3c5c-de94-4f23-91c9-b3ff521f5cc4.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "ea5d7810f534ae4d98a40612329288a9d5b5d3228b3c369e109e7fe012804ce9"
+    },
+    {
+      "key": "boeing_747",
+      "project_path": "main/assets/recovery/aircraft-hd/boeing_747.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-ce935e72-940c-412e-a7e3-1b7ca549a8be.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "8322a484e820112e4bf037be47f79b4f2562c000e2bef610c616e63182855819"
+    },
+    {
+      "key": "boeing_777",
+      "project_path": "main/assets/recovery/aircraft-hd/boeing_777.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-e3871953-be1d-4f34-bd43-58089ead26e7.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "d440efa57a3a695c2b0f65e5758c99ade1d00885399a6c1115c253e9a8cdceca"
+    },
+    {
+      "key": "boeing_787",
+      "project_path": "main/assets/recovery/aircraft-hd/boeing_787.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-52794005-10dc-498e-897d-ab5e9b972ac9.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "c350183fd9b1ccdc02268bb4f4bf014647c052822520c9f079333c770d273426"
+    },
+    {
+      "key": "business_jet",
+      "project_path": "main/assets/recovery/aircraft-hd/business_jet.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-6a23303f-00ad-4f9b-a94d-2d6f56ccc9f5.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "5a39890ba5070cd53594a4222fd5f026110324526d89746005d01ee16cc40673"
+    },
+    {
+      "key": "cessna",
+      "project_path": "main/assets/recovery/aircraft-hd/cessna.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-fefb536e-cbec-433d-9048-cebb37777c4a.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "0496a0dac9c86667991383abe78a1fae45148441db56d5eddcb9db00566f9854"
+    },
+    {
+      "key": "citation",
+      "project_path": "main/assets/recovery/aircraft-hd/citation.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-721dfb7d-5900-4a73-85dc-3a77d40a97bc.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "73de991f7e9768a51820af7be4f18ca1a72d78b58358514deb00e562d2abf7a8"
+    },
+    {
+      "key": "crj",
+      "project_path": "main/assets/recovery/aircraft-hd/crj.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-e3a8ed7c-08f0-4d58-9462-a9fbf9b5824b.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "803559619ad70a562f77b04b271515e7c9b3d9fb4003f9843788d25e44418c95"
+    },
+    {
+      "key": "dash8",
+      "project_path": "main/assets/recovery/aircraft-hd/dash8.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-510f33a5-408c-47e1-a625-5d61f6bf35f6.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "024062fe7aea1ec76f4e437efe8bcf9408a0382559b5249f4733ae3446d707b1"
+    },
+    {
+      "key": "dhc2_beaver",
+      "project_path": "main/assets/recovery/aircraft-hd/dhc2_beaver.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-730463fe-cb07-4e0c-a968-4fd459a22c40.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "9d0dd4d4cf044ff21bd7b1000525c58666d839178590ea622c5527b148f19b38"
+    },
+    {
+      "key": "dhc6_twin_otter",
+      "project_path": "main/assets/recovery/aircraft-hd/dhc6_twin_otter.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-50cc2946-8383-4483-a122-98958be5dddc.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "3642373c41fa5d6cfea5c48a067cb4668d72f09b7c5fe55a7b848279da31b8ea"
+    },
+    {
+      "key": "embraer_ejet",
+      "project_path": "main/assets/recovery/aircraft-hd/embraer_ejet.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-72a2a374-8f8f-4e41-9dff-d056620bdd31.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "62cdd7bcb733ae2251e9698908191662d655c75b905088eb2cae366950540981"
+    },
+    {
+      "key": "gulfstream",
+      "project_path": "main/assets/recovery/aircraft-hd/gulfstream.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-83426b0d-d43d-49af-a1bb-bae44b4fbefc.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "e09070cfcc62deda42afdcbdaa66e4136567ba86bd8e6e7f8513eb571201d1e3"
+    },
+    {
+      "key": "helicopter",
+      "project_path": "main/assets/recovery/aircraft-hd/helicopter.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-50955e9b-4d5d-4df5-bc92-b603dd97a10e.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "840cc5d5f73bbdfdc3f33d63fbce4eba94542989c4d1de7bbc787dcf95b03f5e"
+    },
+    {
+      "key": "high_performance",
+      "project_path": "main/assets/recovery/aircraft-hd/high_performance.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-fd17754b-6e30-4766-b309-6b5ef37e686f.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "f4c9a8d9a28efd9245b592466d8437c3a7c31d0dbe2ba9d85a57cd14a7b14ed8"
+    },
+    {
+      "key": "light_aircraft",
+      "project_path": "main/assets/recovery/aircraft-hd/light_aircraft.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-5316a41a-8496-4d1a-b800-a474b3452e11.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "6316e0a6ef9151b31172fd324894d9003f73b95788d33c29e81ca979a3f31479"
+    },
+    {
+      "key": "long_narrowbody",
+      "project_path": "main/assets/recovery/aircraft-hd/long_narrowbody.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-379147e5-b7a1-4eac-906f-10b0eb372d7f.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "32a2bcbe32ba4324adba07b6dbb237ca2204c95750928e18eb823b23289ad337"
+    },
+    {
+      "key": "piper_cherokee",
+      "project_path": "main/assets/recovery/aircraft-hd/piper_cherokee.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-489ec46c-2178-496c-8e18-c39838d4b338.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "8ce699dfd2f79a6cc293aba0feb8de8a21714eec770fd5d0a1459774c12dfaf6"
+    },
+    {
+      "key": "piper_mclass",
+      "project_path": "main/assets/recovery/aircraft-hd/piper_mclass.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-64573080-a7c8-433f-b8ff-14638dfa9609.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "74f69f6f514ab6530e9c9d7801c562e85ed831818f2484fde355e9507d66dd33"
+    },
+    {
+      "key": "piper_seneca",
+      "project_path": "main/assets/recovery/aircraft-hd/piper_seneca.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-06ff4b67-fb15-4fb3-995a-22f6f52d4ddd.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "4f8963c5b4b00822a773f053284056381f7ba0d480d80631b4185dc6cba7aeba"
+    },
+    {
+      "key": "regional_jet",
+      "project_path": "main/assets/recovery/aircraft-hd/regional_jet.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-3ffa9cbb-98de-4ec5-946f-1118535462ea.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "cf0e660ee185dde5d87543966368d732e9076835627c427eb0d2c79a5b11e26a"
+    },
+    {
+      "key": "turboprop",
+      "project_path": "main/assets/recovery/aircraft-hd/turboprop.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-532b8a5b-99ff-4ca6-b9b4-6b5dd3b6f80c.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "ce1ef7e454b53017bcd4252b3f68bdb0684451cba672433e80920a1e2a23f006"
+    },
+    {
+      "key": "widebody",
+      "project_path": "main/assets/recovery/aircraft-hd/widebody.png",
+      "source": "/Users/smurton/.codex/generated_images/019fa61a-7fe1-7002-bba0-17d5f0f6c4e6/exec-a7df7563-5f73-420c-8910-7a3b7ac957e3.png",
+      "source_kind": "Recovered original 2026-08-23 master",
+      "sha256": "9c36a5b4645672ce41e691df239ffb854e27edf70669742c2ffbab07012aafb2"
+    },
+    {
+      "key": "beech_bonanza",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-87fb4720-bb47-45fb-a6ab-e5ffd3821887.png",
+      "prompt": "A polished high-resolution transparent-background aircraft family illustration for a dark aviation dashboard. One Beech Bonanza-class light single piston airplane, nose facing LEFT, conventional straight vertical tail (NOT a V-tail), single nose propeller, low wing, three side cabin windows, elegant long silver-white fuselage, subtle cool metallic shading, fine cockpit glazing and panel seams, clean landing gear. Entire airplane uncropped from propeller tip to tail and wheels, centered wide side-profile product illustration, slight three-dimensional wing visibility. Neutral unmarked silver/white paint, no registration, text, logo, ground, scenery, shadows outside the aircraft, frame or checkerboard. True clean alpha transparency with smooth edges and absolutely no detached white fragments or background speckles. Match a refined semi-realistic technical catalog illustration, not a flat silhouette.",
+      "project_path": "main/assets/recovery/aircraft-hd/beech_bonanza.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "ba698b138d695046d6d29b749a9a527b264ee40e62fa5c2c7eaa50f4617cb0c3"
+    },
+    {
+      "key": "beech_baron",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-3d597ac4-8081-42dd-bad3-8e9bc251abf1.png",
+      "prompt": "A polished high-resolution transparent-background aircraft family illustration for a dark aviation dashboard. One Beechcraft Baron-class light TWIN piston airplane, nose facing LEFT, conventional single vertical tail, low wing with two piston engine nacelles and propellers on the WINGS (no nose-mounted propeller), streamlined pointed nose, three cabin windows, silver-white fuselage, fine cockpit glazing/panel seams, deployed tricycle landing gear. Entire airplane and propellers uncropped, centered wide side profile with subtle three-dimensional far-wing visibility so twin-engine architecture is understandable. Neutral unmarked silver/white metallic paint. No text, registration, logos, scenery, ground, wake, frames, checkerboard or shadows outside the aircraft. True clean alpha transparency, smooth edges with no white fragments or background speckles. Refined semi-realistic technical catalog illustration, not a primitive silhouette.",
+      "project_path": "main/assets/recovery/aircraft-hd/beech_baron.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "fa4bb6419e3670d90ddcc9bdccb962938b8f2240617198c3aa00d015b756b2da"
+    },
+    {
+      "key": "piper_super_cub",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-c1a0210d-1bec-4d08-9967-9f2bcf217944.png",
+      "prompt": "High-resolution semi-realistic technical product illustration for a dark aviation dashboard: one Piper Super Cub-class light single piston airplane, full LEFT-facing side profile, tandem two-seat narrow cabin, HIGH wing with visible wing struts, one nose propeller, conventional rounded tail, tailwheel landing gear with two main wheels and small tailwheel. Neutral unmarked silver/ivory finish, blue-gray cockpit glazing, refined panel seams, restrained metallic shading. Entire propeller, wings, wheels and tail fully framed with transparent margin. True alpha TRANSPARENT background, no gray checkerboard, floor, scenery, shadows outside the airplane, text, registration or logos. One plane only, polished detailed illustration consistent with a neutral aircraft family catalog. No unrelated variants.",
+      "project_path": "main/assets/recovery/aircraft-hd/piper_super_cub.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "c71b0fc427b9d889e1931f1bc1d86977fdcb17d7d386d69ba83dd21448a515a8"
+    },
+    {
+      "key": "vessel_tanker",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-1f2a84b3-4eda-46e7-8a17-ddda5fdaf72e.png",
+      "prompt": "Use case: product-mockup. High-quality semi-realistic technical side-profile illustration of one modern ocean-going OIL TANKER for a charcoal maritime instrument dashboard. Bow faces RIGHT. Long dark navy hull with muted dark red anti-fouling lower hull, ivory deckhouse and bridge near the stern at LEFT, realistic tanker deck piping, low deck manifolds and catwalk, fine railings, restrained antenna/mast details. Long low hull proportions, entire ship fully visible uncropped, clean wide side profile, neutral no identification paint. Soft studio lighting, crisp anti-aliased edges, fine product-illustration shading and believable details. TRUE TRANSPARENT background. No sea, waterline wave, wake, land, floor, shadow plate, frame, text, flags, logos, vessel name, registration, sample UI or checkerboard. One ship only. Large horizontal artwork suitable for downsampling to 620 pixels wide.",
+      "project_path": "main/assets/recovery/vessels-hd/tanker.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "a85d2517dcf4501d19d72cf0958112dda7644317af44af8faa3a7d713fe9b0b5"
+    },
+    {
+      "key": "vessel_tug",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-a0c7bf0e-eaba-4e41-a4f3-31ed6c86aadf.png",
+      "prompt": "High-resolution polished semi-realistic technical side-profile illustration of one compact modern HARBOR TUGBOAT, bow facing RIGHT, for a charcoal maritime instrument dashboard. Stout dark navy hull, dark red lower hull, ivory wheelhouse stacked above the middle/rear of the hull, dark protective rubber fendering, realistic short masts/antennas, towing gear and fine railings. Correct compact powerful tug proportions, not a cargo ship. Entire tug uncropped. Soft studio lighting and believable fine product-illustration detail. TRUE alpha transparent background with clean edges. No water, ocean, wake, land, ground, background shadows, text, flags, logos, vessel name, sample UI or checkerboard. One ship only, wide horizontal side view.",
+      "project_path": "main/assets/recovery/vessels-hd/tug.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "d687eaf481b50d080a577236f83dd8f9f821754406201b6cc6d7c6ad5cefeab6"
+    },
+    {
+      "key": "vessel_passenger",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-164660be-ad68-4996-b112-1d96cc9cb09c.png",
+      "prompt": "High-resolution polished semi-realistic technical side-profile illustration of one modern medium passenger FERRY, bow facing RIGHT, for a charcoal maritime instrument dashboard. Dark navy hull and muted dark red lower hull, ivory multi-deck passenger superstructure with coherent rows of cabin windows, enclosed bridge toward the forward right, restrained exhaust funnel and antennas, fine railings and a few plausible lifeboats. Clean generic unbranded ferry design, not an enormous cruise ship and not a cargo ship. Entire ferry uncropped, neutral paint, soft studio lighting, fine believable product illustration shading. TRUE alpha transparent background with clean edges. No water, sea, wake, scenery, ground, background shadows, text, flags, logos, vessel name, sample UI or checkerboard. One ship, wide horizontal profile.",
+      "project_path": "main/assets/recovery/vessels-hd/passenger.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "d61b11c7e28849facc11a2604122100a8fff1b3e26abe46f2ee436f67683ce65"
+    },
+    {
+      "key": "vessel_sail",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-2f2cab91-0392-4b28-93a0-c843b0abe6a0.png",
+      "prompt": "High-resolution polished semi-realistic technical side-profile illustration of one generic modern cruising SAILBOAT, bow facing RIGHT, for a charcoal maritime dashboard. Slender dark navy hull with muted red below-water hull/keel, ivory low cabin, one tall mast, two believable pale ivory sails (main sail and forward jib), fine rigging, boom, railings and small cockpit. Correct graceful sailboat proportions, entire mast tip, sails, hull and keel fully framed without cropping, neutral unbranded design. Soft studio lighting, fine product illustration shading and crisp edges. TRUE alpha transparent background. No sea, water, wake, scenery, ground, background shadow, text, flags, logos, vessel name, UI or checkerboard. One boat only, side view.",
+      "project_path": "main/assets/recovery/vessels-hd/sail.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "ca2bfbbb05845f478968dbf222aee6adedf713af4a95624efa565eca00c939ae"
+    },
+    {
+      "key": "vessel_unspecified",
+      "path": "/Users/smurton/.codex/generated_images/01a06455-724b-72d2-912a-2b5cfead8dfe/exec-ff8bd7a2-5243-4d08-b219-6c6df3596c67.png",
+      "prompt": "High-resolution polished semi-realistic technical side-profile illustration of a neutral GENERIC MOTOR VESSEL, bow facing RIGHT, for the unspecified-family illustration in a charcoal maritime dashboard. A modest general-purpose hull, dark navy with muted dark red lower hull, small ivory cabin and enclosed bridge, restrained mast, simple open aft deck, fine railings and realistic anchor. Avoid specialized cargo cranes, tanker piping, tug towing gear, passenger decks, sails, weapons or military markings: this is a deliberately unspecialized placeholder family illustration, NOT an identified real ship. It should still look like a detailed finished technical catalog illustration rather than primitive vector lines. Entire vessel uncropped, neutral paint, soft studio lighting, clean alpha edges. TRUE transparent background, no sea, water, wake, scenery, ground, floor, shadows outside the vessel, text, logos, flags, vessel name, sample UI or checkerboard. One vessel only.",
+      "project_path": "main/assets/recovery/vessels-hd/unspecified.png",
+      "source_kind": "Generated generic family illustration 2026-12-08",
+      "sha256": "df64d229ade2c2e9f93a30cbfa1bd69e788011285de8ab27aaef6b4d606c0586"
+    }
+  ]
+}

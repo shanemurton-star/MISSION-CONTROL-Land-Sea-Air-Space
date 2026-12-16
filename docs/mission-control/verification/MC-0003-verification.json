@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-12-16T17:59:24.261060-05:00",
+  "fresh_export_method": "staged Git index export, no existing build/sdkconfig; installed managed_components copied as dependency cache; no registry-only reconstruction tested",
+  "fresh_build_pass": true,
+  "working_build_pass": true,
+  "offline_model_groups_passed": 10,
+  "guard_self_tests_passed": true,
+  "source_preserved": {
+    "source_files": 1167,
+    "not_staged": [],
+    "changed": [],
+    "excluded_private_generated": true
+  },
+  "configuration_comparison": {
+    "working_symbols": 2326,
+    "fresh_symbols": 2326,
+    "differences": {}
+  },
+  "display_flags": {
+    "working": [
+      "MC_DISPLAY_DIRECT_TRIAL:BOOL=ON",
+      "MC_POTA_CONNECTION_PROBE:BOOL=OFF"
+    ],
+    "fresh": [
+      "MC_DISPLAY_DIRECT_TRIAL:BOOL=ON",
+      "MC_POTA_CONNECTION_PROBE:BOOL=OFF"
+    ]
+  },
+  "artifacts": {
+    "working": {
+      "bytes": 5668640,
+      "sha256": "378610a0c537796e136dc781bfca72740b38dd651d0546d83d14bfbf3def1e80",
+      "app_partition_bytes": 6291456,
+      "app_free_bytes": 622816
+    },
+    "fresh": {
+      "bytes": 5668640,
+      "sha256": "de1975c663f0ebb36ecceae71d0b9a3372dcf3be6071f540febcb4c338294af1",
+      "app_partition_bytes": 6291456,
+      "app_free_bytes": 622816
+    }
+  },
+  "hardware_tested": false,
+  "flashed": false,
+  "pushed": false
+}

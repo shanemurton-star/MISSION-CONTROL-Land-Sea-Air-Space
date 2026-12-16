@@ -1,0 +1,46 @@
+{
+  "properties": {
+    "periods": [
+      {
+        "name": "Overnight",
+        "startTime": "2026-12-05T18:00:00-05:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "shortForecast": "Cloudy"
+      },
+      {
+        "name": "Today",
+        "startTime": "2026-12-06T06:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "shortForecast": "Snow"
+      },
+      {
+        "name": "Tonight",
+        "startTime": "2026-12-06T18:00:00-05:00",
+        "isDaytime": false,
+        "temperature": {
+          "value": -5,
+          "unitCode": "wmoUnit:degC"
+        },
+        "shortForecast": "Mostly clear"
+      },
+      {
+        "name": "Monday",
+        "startTime": "2026-12-07T06:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "shortForecast": "Sunny"
+      },
+      {
+        "name": "Monday Night",
+        "startTime": "2026-12-07T18:00:00-05:00",
+        "isDaytime": false,
+        "temperature": 10,
+        "shortForecast": "Clear"
+      }
+    ]
+  }
+}

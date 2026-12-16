@@ -1,0 +1,10 @@
+# These installed adapter helpers are called by its IRAM DSI callbacks but
+# are emitted out of line in flash at -Os. Keep the complete supported-mode
+# ISR path executable during normal NVS flash operations. No SDK source patch.
+[mapping:missioncontrol_display_cache_safe]
+archive: libespressif__esp_lvgl_adapter.a
+entries:
+    lvgl_bridge_v9: bridge_mode_uses_buf_switch_release (noflash)
+    lvgl_bridge_v9: bridge_mode_needs_submit_gated_frame_complete (noflash)
+    lvgl_bridge_v9: display_bridge_v9_signal_dummy_draw_event (noflash)
+    lvgl_bridge_v9: display_bridge_v9_get_notify_task (noflash)

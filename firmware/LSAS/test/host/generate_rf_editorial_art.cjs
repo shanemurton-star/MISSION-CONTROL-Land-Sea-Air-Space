@@ -1,0 +1,7 @@
+/* Offline SVG master -> native lossless PNG descriptors. No runtime parser. */
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const sharp=require('/Users/smurton/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
+const root=path.resolve(__dirname,'../..'),dir=path.join(root,'main/assets/rf-editorial');
+(async()=>{let c='#include "rf_editorial_art.h"\n',h='#pragma once\n#include "lvgl.h"\n',meta=[];
+for(const m of JSON.parse(fs.readFileSync(path.join(dir,'traced-geometry.json'),'utf8'))){const png=await sharp(path.join(dir,m.name+'.svg')).resize(m.w,m.h).png().toBuffer();fs.writeFileSync(path.join(dir,m.name+'.png'),png);const id='rf_art_'+m.name;c+=`static const uint8_t ${id}_data[]={${[...png].join(',')}};\nconst lv_image_dsc_t ${id}={.header={.magic=LV_IMAGE_HEADER_MAGIC,.cf=LV_COLOR_FORMAT_RAW_ALPHA,.w=${m.w},.h=${m.h}},.data_size=${png.length},.data=${id}_data};\n`;h+=`extern const lv_image_dsc_t ${id};\n#define RF_ART_${m.name.toUpperCase()}_X ${m.x}\n#define RF_ART_${m.name.toUpperCase()}_Y ${m.y}\n`;meta.push({...m,bytes:png.length,sha256:crypto.createHash('sha256').update(png).digest('hex')});}
+fs.writeFileSync(path.join(root,'main/rf_editorial_art.c'),c);fs.writeFileSync(path.join(root,'main/rf_editorial_art.h'),h);fs.writeFileSync(path.join(dir,'manifest.json'),JSON.stringify(meta,null,2)+'\n');console.log('RF isolated native illustration assets:',meta.reduce((n,m)=>n+m.bytes,0),'PNG bytes.');})();

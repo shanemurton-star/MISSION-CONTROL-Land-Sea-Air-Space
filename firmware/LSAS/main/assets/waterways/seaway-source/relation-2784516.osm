@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (307613 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2172874028" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:56Z" user="andrewpmk_imports" uid="1060930" lat="44.8348159" lon="-75.3391567"/>
+ <node id="2172874057" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:57Z" user="andrewpmk_imports" uid="1060930" lat="44.8350509" lon="-75.3388291"/>
+ <node id="2172874070" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:57Z" user="andrewpmk_imports" uid="1060930" lat="44.8351959" lon="-75.3384884"/>
+ <node id="2172874080" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8353555" lon="-75.3393370"/>
+ <node id="2172874084" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8353926" lon="-75.3389703"/>
+ <node id="2172874091" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8354288" lon="-75.3388820"/>
+ <node id="2172874101" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8354918" lon="-75.3388950"/>
+ <node id="2172874103" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8355095" lon="-75.3390090"/>
+ <node id="2172874109" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8355472" lon="-75.3384399"/>
+ <node id="2172874114" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8356010" lon="-75.3385034"/>
+ <node id="2172874117" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:58Z" user="andrewpmk_imports" uid="1060930" lat="44.8356166" lon="-75.3393132"/>
+ <node id="2172874125" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:59Z" user="andrewpmk_imports" uid="1060930" lat="44.8356720" lon="-75.3388581"/>
+ <node id="2172874137" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:59Z" user="andrewpmk_imports" uid="1060930" lat="44.8357525" lon="-75.3390357"/>
+ <node id="2172874138" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:31:59Z" user="andrewpmk_imports" uid="1060930" lat="44.8357618" lon="-75.3389345"/>
+ <way id="207136887" visible="true" version="3" changeset="100973715" timestamp="2021-03-13T23:58:04Z" user="DannyMcD" uid="5789626">
+  <nd ref="2172874084"/>
+  <nd ref="2172874091"/>
+  <nd ref="2172874101"/>
+  <nd ref="2172874103"/>
+  <nd ref="2172874084"/>
+ </way>
+ <way id="207137115" visible="true" version="3" changeset="100973715" timestamp="2021-03-13T23:58:04Z" user="DannyMcD" uid="5789626">
+  <nd ref="2172874080"/>
+  <nd ref="2172874117"/>
+  <nd ref="2172874137"/>
+  <nd ref="2172874138"/>
+  <nd ref="2172874125"/>
+  <nd ref="2172874114"/>
+  <nd ref="2172874109"/>
+  <nd ref="2172874070"/>
+  <nd ref="2172874057"/>
+  <nd ref="2172874028"/>
+  <nd ref="2172874080"/>
+ </way>
+ <relation id="2784516" visible="true" version="1" changeset="15157123" timestamp="2013-02-25T05:34:50Z" user="andrewpmk_imports" uid="1060930">
+  <member type="way" ref="207137115" role="outer"/>
+  <member type="way" ref="207136887" role="inner"/>
+  <tag k="natural" v="water"/>
+  <tag k="source" v="NRCan-CanVec-10.0"/>
+  <tag k="type" v="multipolygon"/>
+ </relation>
+</osm>

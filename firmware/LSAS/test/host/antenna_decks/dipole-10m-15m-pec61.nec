@@ -1,0 +1,9 @@
+CM MissionControl 10m dipole height 15m pec 61 segments
+CE
+GW 1 61 -2.6577345567375885 0 15 2.6577345567375885 0 15 0.001
+GE 0
+GN 1
+FR 0 1 0 0 28.2 0
+EX 0 1 31 0 1 0
+RP 0 91 1 1000 0 90 1 0 0 0
+EN

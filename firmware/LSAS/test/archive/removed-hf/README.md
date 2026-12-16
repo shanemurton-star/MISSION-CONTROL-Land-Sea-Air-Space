@@ -1,0 +1,1 @@
+Historical HF Forecast implementation. Removed from product sources, menus, startup and settings November 2026. Never built by production firmware. SD/NVS data deliberately preserved. Solar heuristic propagation and shared station/grid utilities remain supported.

@@ -1,0 +1,37 @@
+{
+  "canvas": [
+    540,
+    176
+  ],
+  "decoded_bytes_each": 380160,
+  "source": "Original editable SVG artwork authored for Mission Control",
+  "generator": "test/host/prepare_vessel_family_art.cjs",
+  "semantics": "Generic family illustrations only; no subtype identification from length",
+  "assets": {
+    "profile_tanker_generic": {
+      "svg_sha256": "1e31715408061869b855668fbd66ae7da6aa81cb14f814ef12eabe3487cc547c",
+      "png_sha256": "022d147813a8df3e62ff4c9eefbc1c56f7bda08bcb319eeb38d05d90117cfae0",
+      "png_bytes": 5932
+    },
+    "profile_tug_generic": {
+      "svg_sha256": "b581670f4464bc8f7e832b4853ed358ac7ec533855ae1b0e6e64b9c6729a3a44",
+      "png_sha256": "099046912fdb107f4867358384f8e261bc5adcb78fdf658a1bc3e7492aea67d5",
+      "png_bytes": 8550
+    },
+    "profile_passenger_generic": {
+      "svg_sha256": "8682597807945d671ac63eea80a5965df355fc34013b113b88d5e211398bba50",
+      "png_sha256": "32d85de3f47acbef84110c72680f34b5b9e02d6c32fa555cc8fc8565a2b9f2b4",
+      "png_bytes": 14201
+    },
+    "profile_sail_generic": {
+      "svg_sha256": "17c207b3e036074c85d65209caa9a098ff02f2442e8263c3a1bd14fd70faeaa2",
+      "png_sha256": "f5b93546b04fc631360af590171228f1f0ea873e670174aa39ed549c431ac4c1",
+      "png_bytes": 5333
+    },
+    "profile_unspecified_generic": {
+      "svg_sha256": "c703d5009252e21eba9c08427fdd4b3efedfa594ca6aa47378bf34f6dd2123a9",
+      "png_sha256": "5a976ab7564a6d8aa1b45f524ad4845334e2e1923084b4eaa31bf989d7e8b6f1",
+      "png_bytes": 8079
+    }
+  }
+}

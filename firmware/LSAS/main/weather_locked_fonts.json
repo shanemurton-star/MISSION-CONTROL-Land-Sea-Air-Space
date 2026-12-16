@@ -1,0 +1,150 @@
+{
+  "family": "Roboto, full width (wdth=100), scoped Weather only",
+  "source_sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+  "converter": "lv_font_conv 1.5.3",
+  "glyph_coverage": {
+    "location": "Latin-1 plus bullet, ellipsis and Unicode minus",
+    "body_and_small": "ASCII plus degree, bullet, ellipsis and Unicode minus",
+    "large_temperature": "Digits, ASCII minus and space",
+    "numeric_instruments": "Digits, signs, percent and required punctuation",
+    "other_roles": "Purpose-specific English month names, phase names, clock digits and units; see generator for exact symbols."
+  },
+  "roles": [
+    {
+      "name": "wx_caption",
+      "pixels": 14,
+      "weight": 600,
+      "subset": "ascii",
+      "line_height": 17,
+      "base_line": 4
+    },
+    {
+      "name": "wx_small",
+      "pixels": 16,
+      "weight": 600,
+      "subset": "ascii",
+      "line_height": 18,
+      "base_line": 4
+    },
+    {
+      "name": "wx_body",
+      "pixels": 20,
+      "weight": 400,
+      "subset": "ascii",
+      "line_height": 22,
+      "base_line": 5
+    },
+    {
+      "name": "wx_bold",
+      "pixels": 24,
+      "weight": 700,
+      "subset": "ascii",
+      "line_height": 26,
+      "base_line": 6
+    },
+    {
+      "name": "wx_forecast",
+      "pixels": 32,
+      "weight": 700,
+      "subset": "forecast",
+      "line_height": 29,
+      "base_line": 6
+    },
+    {
+      "name": "wx_location",
+      "pixels": 38,
+      "weight": 700,
+      "subset": "latin",
+      "line_height": 46,
+      "base_line": 9
+    },
+    {
+      "name": "wx_condition",
+      "pixels": 46,
+      "weight": 400,
+      "subset": "condition",
+      "line_height": 45,
+      "base_line": 9
+    },
+    {
+      "name": "wx_number",
+      "pixels": 52,
+      "weight": 750,
+      "subset": "numbers",
+      "line_height": 48,
+      "base_line": 10
+    },
+    {
+      "name": "wx_wind_unit",
+      "pixels": 40,
+      "weight": 700,
+      "subset": "units",
+      "line_height": 38,
+      "base_line": 8
+    },
+    {
+      "name": "wx_unit",
+      "pixels": 60,
+      "weight": 700,
+      "subset": "unit",
+      "line_height": 44,
+      "base_line": 1
+    },
+    {
+      "name": "wx_date",
+      "pixels": 22,
+      "weight": 400,
+      "subset": "date",
+      "line_height": 21,
+      "base_line": 5
+    },
+    {
+      "name": "wx_clock",
+      "pixels": 22,
+      "weight": 600,
+      "subset": "clock",
+      "line_height": 21,
+      "base_line": 5
+    },
+    {
+      "name": "wx_utc",
+      "pixels": 20,
+      "weight": 600,
+      "subset": "utc",
+      "line_height": 15,
+      "base_line": 0
+    },
+    {
+      "name": "wx_fact",
+      "pixels": 22,
+      "weight": 600,
+      "subset": "fact",
+      "line_height": 22,
+      "base_line": 5
+    },
+    {
+      "name": "wx_moon",
+      "pixels": 19,
+      "weight": 600,
+      "subset": "moon",
+      "line_height": 18,
+      "base_line": 4
+    },
+    {
+      "name": "wx_hero",
+      "pixels": 152,
+      "weight": 800,
+      "subset": "temperature",
+      "line_height": 112,
+      "base_line": 1
+    },
+    {
+      "name": "wx_hero_compact",
+      "pixels": 104,
+      "weight": 800,
+      "subset": "temperature",
+      "line_height": 76,
+      "base_line": 1
+    }
+  ]
+}

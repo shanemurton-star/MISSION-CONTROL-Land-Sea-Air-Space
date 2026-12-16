@@ -1,0 +1,49 @@
+{
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "attribution": "\u00a9 OpenStreetMap contributors / openstreetmap.org/copyright",
+  "prepared": "2026-11-10",
+  "projection": "Web Mercator",
+  "bounds_wsen": [
+    -84.405,
+    46.481,
+    -84.3,
+    46.526
+  ],
+  "raster_size": [
+    1168,
+    720
+  ],
+  "water_rings": 116,
+  "locks": [
+    {
+      "name": "MacArthur Lock",
+      "way": "381241378",
+      "lon": -84.3504651,
+      "lat": 46.502307384615385
+    },
+    {
+      "name": "Poe Lock",
+      "way": "381241381",
+      "lon": -84.35210155,
+      "lat": 46.502955500000006
+    }
+  ],
+  "sources": {
+    "cell-0-0.osm": "39e17d9e3b85e501da51d19da207f578800fb5ab60b29043e54f9065f2bee1a6",
+    "cell-0-1.osm": "424aba43b995d0f4df318e47d08bad3a3e4bade580656e2594d909c4c2764890",
+    "cell-0-2.osm": "f05e46a8e33202b5e46c987ce78cc48a0b392290acd6cbe2cdcfb21517a3c62f",
+    "cell-0-3.osm": "8518507748650f44587259cf90f8d42b39fbc8eba2be559c9b8ccc4aed513c77",
+    "cell-1-0.osm": "dd93f09886be04788c991dd05a2617ccef0edf0d3386ddfe150374b0a506548b",
+    "cell-1-1.osm": "b9aa530eb08a1aaaea8baa0c0f2f870d834b71f398445023867870287340560b",
+    "cell-1-2.osm": "da0dfb5cd77a029b1ed5224ec410764b3aded7050479c9091f085f8e8ea3807c",
+    "cell-1-3.osm": "5b9290837cbcdd352a102b26fbf0f53c1976938fa15bc28d178f78d1da3c94a9",
+    "cell-2-0.osm": "f030a11554caa5884af25efcd5dfdd1dc584356885ae7a34fc49523911dfb3ec",
+    "cell-2-1.osm": "f610e8417646d1768072e04099aa1b4352d2709a192d3a04f672fb0aafcc18f2",
+    "cell-2-2.osm": "4c86a23f2e5ec29f31363f85ae7fbc23baae9224fdf083d8d38a3368e464716a",
+    "cell-2-3.osm": "577adfa382cbf4c118d98422a9c682fcb08b17e9ac9bf268deb59f483cfb1fc4",
+    "river-east.osm": "9b1883f5c480174ab8e3bad4576980d2215a5edb581de1834ee58975ca087450",
+    "river-west.osm": "9c7b29855152a2976ccff04ff35bdec169d17fae3098a894d7dd5861d8a954f2"
+  },
+  "note": "Verified geographic features only; no operational lock status, queues or navigational assurance."
+}

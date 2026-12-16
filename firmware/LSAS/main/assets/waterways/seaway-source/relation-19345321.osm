@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (276982 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="18676017" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:57Z" user="AlaskaDave" uid="473104" lat="44.6916241" lon="-75.4925137"/>
+ <node id="18676018" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6915485" lon="-75.4927687"/>
+ <node id="18676019" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6911384" lon="-75.4930148"/>
+ <node id="18676024" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6913293" lon="-75.4944717"/>
+ <node id="18676025" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:41Z" user="OSMF Redaction Account" uid="722137" lat="44.6919493" lon="-75.4941391"/>
+ <node id="18676026" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:41Z" user="OSMF Redaction Account" uid="722137" lat="44.6924242" lon="-75.4940904"/>
+ <node id="18676027" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:57Z" user="AlaskaDave" uid="473104" lat="44.6923131" lon="-75.4937164"/>
+ <node id="18676098" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:19:39Z" user="RussNelson" uid="3962" lat="44.6599936" lon="-75.4861736">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676100" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:20:52Z" user="RussNelson" uid="3962" lat="44.6608469" lon="-75.4856967">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676101" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6608901" lon="-75.4852829"/>
+ <node id="18676102" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6610809" lon="-75.4846633"/>
+ <node id="18676103" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6602667" lon="-75.4851766"/>
+ <node id="18676104" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:21:16Z" user="RussNelson" uid="3962" lat="44.6600358" lon="-75.4853663">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676105" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6599204" lon="-75.4857312"/>
+ <node id="18676251" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:21:18Z" user="RussNelson" uid="3962" lat="44.6562463" lon="-75.4848921">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676269" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:20:50Z" user="RussNelson" uid="3962" lat="44.6616810" lon="-75.4861520">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676273" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:19:31Z" user="RussNelson" uid="3962" lat="44.6625879" lon="-75.4844159">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676421" visible="true" version="1" changeset="154106" timestamp="2007-07-19T20:26:01Z" user="Adamm" uid="6616" lat="44.6636910" lon="-75.4820500">
+  <tag k="created_by" v="r_coastlines"/>
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676431" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:21:08Z" user="RussNelson" uid="3962" lat="44.6598942" lon="-75.4849279">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676432" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6597211" lon="-75.4852301"/>
+ <node id="18676433" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6594435" lon="-75.4853300"/>
+ <node id="18676434" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6589697" lon="-75.4853788"/>
+ <node id="18676435" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6585089" lon="-75.4854529"/>
+ <node id="18676436" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6581525" lon="-75.4852872"/>
+ <node id="18676437" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6576922" lon="-75.4844925"/>
+ <node id="18676438" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6576661" lon="-75.4840345"/>
+ <node id="18676439" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6573533" lon="-75.4834579"/>
+ <node id="18676440" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6569859" lon="-75.4833417"/>
+ <node id="18676441" visible="true" version="2" changeset="6781758" timestamp="2010-12-27T20:19:27Z" user="RussNelson" uid="3962" lat="44.6565813" lon="-75.4834768">
+  <tag k="source" v="PGS"/>
+ </node>
+ <node id="18676442" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6561752" lon="-75.4837056"/>
+ <node id="18676447" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6554861" lon="-75.4845714"/>
+ <node id="18676448" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6552572" lon="-75.4849948"/>
+ <node id="18676450" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6538557" lon="-75.4856245"/>
+ <node id="18676451" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6535651" lon="-75.4857813"/>
+ <node id="18676452" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6534612" lon="-75.4859886"/>
+ <node id="18676453" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6532770" lon="-75.4861535"/>
+ <node id="18676455" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6528298" lon="-75.4866169"/>
+ <node id="18676456" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6526044" lon="-75.4868443"/>
+ <node id="18676457" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6524111" lon="-75.4871009"/>
+ <node id="18676458" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6522475" lon="-75.4873077"/>
+ <node id="18676459" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6520171" lon="-75.4876198"/>
+ <node id="18676460" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6518138" lon="-75.4878421"/>
+ <node id="18676461" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6515784" lon="-75.4881330"/>
+ <node id="18676462" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6512692" lon="-75.4885738"/>
+ <node id="18676463" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6511302" lon="-75.4887750"/>
+ <node id="18676464" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6510815" lon="-75.4890437"/>
+ <node id="18676465" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6509856" lon="-75.4893313"/>
+ <node id="18676466" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6505871" lon="-75.4897789"/>
+ <node id="18676467" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6501323" lon="-75.4901310"/>
+ <node id="18676468" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6496915" lon="-75.4901123"/>
+ <node id="18676471" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6479941" lon="-75.4907128"/>
+ <node id="18676472" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6477810" lon="-75.4909838"/>
+ <node id="18676473" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6475242" lon="-75.4912117"/>
+ <node id="18676474" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6472946" lon="-75.4915413"/>
+ <node id="18676475" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6471169" lon="-75.4918609"/>
+ <node id="18676476" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6468963" lon="-75.4923433"/>
+ <node id="18676477" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6466005" lon="-75.4926397"/>
+ <node id="18676478" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6464715" lon="-75.4928651"/>
+ <node id="18676479" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6464183" lon="-75.4932191"/>
+ <node id="18676481" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6459249" lon="-75.4944186"/>
+ <node id="18676482" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6457260" lon="-75.4947682"/>
+ <node id="18676483" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6455387" lon="-75.4950686"/>
+ <node id="18676484" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6453098" lon="-75.4952605"/>
+ <node id="18676485" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6451313" lon="-75.4952913"/>
+ <node id="18676486" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6447897" lon="-75.4952863"/>
+ <node id="18676487" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6443898" lon="-75.4950374"/>
+ <node id="18676488" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6441324" lon="-75.4945084"/>
+ <node id="18676489" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6439654" lon="-75.4939706"/>
+ <node id="18676490" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6436511" lon="-75.4934558"/>
+ <node id="18676491" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6433367" lon="-75.4930531"/>
+ <node id="18676492" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6431444" lon="-75.4927559"/>
+ <node id="18676493" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6428828" lon="-75.4926034"/>
+ <node id="18676494" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6425565" lon="-75.4924691"/>
+ <node id="18676495" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6421268" lon="-75.4920190"/>
+ <node id="18676496" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6415487" lon="-75.4916441"/>
+ <node id="18676497" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:58Z" user="AlaskaDave" uid="473104" lat="44.6406516" lon="-75.4911398"/>
+ <node id="18676498" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:58Z" user="AlaskaDave" uid="473104" lat="44.6401115" lon="-75.4908099"/>
+ <node id="18676499" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:58Z" user="AlaskaDave" uid="473104" lat="44.6394806" lon="-75.4903939"/>
+ <node id="18676500" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:58Z" user="AlaskaDave" uid="473104" lat="44.6391525" lon="-75.4903709"/>
+ <node id="18676501" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:58Z" user="AlaskaDave" uid="473104" lat="44.6390340" lon="-75.4903431"/>
+ <node id="19802149" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:29Z" user="OSMF Redaction Account" uid="722137" lat="44.6392561" lon="-75.4915203"/>
+ <node id="19802151" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:29Z" user="OSMF Redaction Account" uid="722137" lat="44.6399110" lon="-75.4924748"/>
+ <node id="19802152" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:29Z" user="OSMF Redaction Account" uid="722137" lat="44.6401280" lon="-75.4928504"/>
+ <node id="19802153" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:29Z" user="OSMF Redaction Account" uid="722137" lat="44.6402498" lon="-75.4929589"/>
+ <node id="19802154" visible="true" version="4" changeset="15743771" timestamp="2013-04-16T00:57:58Z" user="AlaskaDave" uid="473104" lat="44.6404546" lon="-75.4930389"/>
+ <node id="19802155" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6410178" lon="-75.4932230"/>
+ <node id="19802156" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6412958" lon="-75.4934295"/>
+ <node id="19802157" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6417689" lon="-75.4938875"/>
+ <node id="19802158" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6419826" lon="-75.4941148"/>
+ <node id="19802160" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6424888" lon="-75.4945661"/>
+ <node id="19802161" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6426201" lon="-75.4947111"/>
+ <node id="19802162" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6428354" lon="-75.4948980"/>
+ <node id="19802163" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6431305" lon="-75.4952273"/>
+ <node id="19802164" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6432948" lon="-75.4953758"/>
+ <node id="19802165" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6434350" lon="-75.4955373"/>
+ <node id="19802166" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6435366" lon="-75.4956406"/>
+ <node id="19802167" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:30Z" user="OSMF Redaction Account" uid="722137" lat="44.6436438" lon="-75.4957881"/>
+ <node id="19802168" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6438377" lon="-75.4959923"/>
+ <node id="19802170" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6448419" lon="-75.4965383"/>
+ <node id="19802171" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6453273" lon="-75.4964640"/>
+ <node id="19802173" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6463098" lon="-75.4956195"/>
+ <node id="19802174" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6462949" lon="-75.4952431"/>
+ <node id="19802175" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6466287" lon="-75.4944645"/>
+ <node id="19802176" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:31Z" user="OSMF Redaction Account" uid="722137" lat="44.6468439" lon="-75.4940926"/>
+ <node id="19802178" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6471680" lon="-75.4933800"/>
+ <node id="19802179" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6473788" lon="-75.4929991"/>
+ <node id="19802180" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6476533" lon="-75.4925763"/>
+ <node id="19802181" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6479673" lon="-75.4921081"/>
+ <node id="19802182" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6482078" lon="-75.4917653"/>
+ <node id="19802183" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6484843" lon="-75.4915060"/>
+ <node id="19802186" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6498020" lon="-75.4913032"/>
+ <node id="19802187" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:32Z" user="OSMF Redaction Account" uid="722137" lat="44.6502397" lon="-75.4913964"/>
+ <node id="19802188" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6506699" lon="-75.4912128"/>
+ <node id="19802189" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6509094" lon="-75.4910353"/>
+ <node id="19802190" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6510971" lon="-75.4908075"/>
+ <node id="19802191" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6513716" lon="-75.4904908"/>
+ <node id="19802192" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6514941" lon="-75.4900138"/>
+ <node id="19802193" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6515965" lon="-75.4896498"/>
+ <node id="19802194" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6517190" lon="-75.4894944"/>
+ <node id="19802195" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6518731" lon="-75.4892120"/>
+ <node id="19802196" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6520558" lon="-75.4889715"/>
+ <node id="19802197" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6523650" lon="-75.4885107"/>
+ <node id="19802198" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6526521" lon="-75.4881018"/>
+ <node id="19802199" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:33Z" user="OSMF Redaction Account" uid="722137" lat="44.6531119" lon="-75.4877074"/>
+ <node id="19802200" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6534502" lon="-75.4873913"/>
+ <node id="19802201" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6540365" lon="-75.4870744"/>
+ <node id="19802202" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6549992" lon="-75.4866258"/>
+ <node id="19802203" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6553451" lon="-75.4863468"/>
+ <node id="19802204" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6557762" lon="-75.4854053"/>
+ <node id="19802205" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6559308" lon="-75.4855806"/>
+ <node id="19802206" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6560322" lon="-75.4852455"/>
+ <node id="19802208" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6564144" lon="-75.4846118"/>
+ <node id="19802209" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6566606" lon="-75.4846782"/>
+ <node id="19802210" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6569184" lon="-75.4849826"/>
+ <node id="19802211" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:34Z" user="OSMF Redaction Account" uid="722137" lat="44.6572871" lon="-75.4856756"/>
+ <node id="19802213" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6575298" lon="-75.4866190"/>
+ <node id="19802214" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6577407" lon="-75.4869275"/>
+ <node id="19802215" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6578749" lon="-75.4872927"/>
+ <node id="19802216" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6581086" lon="-75.4875796"/>
+ <node id="19802217" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6583244" lon="-75.4877870"/>
+ <node id="19802218" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6584954" lon="-75.4878975"/>
+ <node id="19802219" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6587398" lon="-75.4878818"/>
+ <node id="19802220" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6597866" lon="-75.4879366"/>
+ <node id="19802221" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6602628" lon="-75.4878129"/>
+ <node id="19802222" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:35Z" user="OSMF Redaction Account" uid="722137" lat="44.6608846" lon="-75.4871825"/>
+ <node id="19802223" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6612794" lon="-75.4868565"/>
+ <node id="19802226" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6620251" lon="-75.4852180"/>
+ <node id="19802227" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6622414" lon="-75.4849869"/>
+ <node id="19802228" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6624031" lon="-75.4846196"/>
+ <node id="19802230" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6630023" lon="-75.4837751"/>
+ <node id="19802231" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6634614" lon="-75.4833134"/>
+ <node id="19802232" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6637883" lon="-75.4829658"/>
+ <node id="19802233" visible="true" version="4" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6642720" lon="-75.4826261"/>
+ <node id="19802238" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6665924" lon="-75.4831484"/>
+ <node id="19802240" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6671123" lon="-75.4833975"/>
+ <node id="19802241" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6690230" lon="-75.4837535"/>
+ <node id="19802253" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6744890" lon="-75.4837100"/>
+ <node id="19802254" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6750094" lon="-75.4837099"/>
+ <node id="19802255" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6760418" lon="-75.4836718"/>
+ <node id="19802256" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6764999" lon="-75.4833084"/>
+ <node id="19802261" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6793705" lon="-75.4813452"/>
+ <node id="19802264" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6802637" lon="-75.4816864"/>
+ <node id="19802267" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6810788" lon="-75.4830682"/>
+ <node id="19802268" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6813724" lon="-75.4836363"/>
+ <node id="19802269" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6814919" lon="-75.4838709"/>
+ <node id="19802273" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6824834" lon="-75.4868686"/>
+ <node id="19802274" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6830919" lon="-75.4877164"/>
+ <node id="19802275" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6832010" lon="-75.4880709"/>
+ <node id="19802276" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6828272" lon="-75.4879856"/>
+ <node id="19802277" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6831259" lon="-75.4884294"/>
+ <node id="19802278" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6833939" lon="-75.4886815"/>
+ <node id="19802279" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6837096" lon="-75.4888673"/>
+ <node id="19802280" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6838774" lon="-75.4890106"/>
+ <node id="19802281" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6839983" lon="-75.4891786"/>
+ <node id="19802282" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6842243" lon="-75.4893259"/>
+ <node id="19802283" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6846071" lon="-75.4896715"/>
+ <node id="19802284" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6849262" lon="-75.4900634"/>
+ <node id="19802285" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6851550" lon="-75.4901922"/>
+ <node id="19802286" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6853198" lon="-75.4903414"/>
+ <node id="19802287" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6857103" lon="-75.4908160"/>
+ <node id="19802288" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6856561" lon="-75.4909738"/>
+ <node id="19802289" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6859254" lon="-75.4913195"/>
+ <node id="19802290" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6861272" lon="-75.4915582"/>
+ <node id="19802293" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6866208" lon="-75.4920931"/>
+ <node id="19802294" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6867154" lon="-75.4921866"/>
+ <node id="19802295" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6869552" lon="-75.4923717"/>
+ <node id="19802296" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6871309" lon="-75.4926282"/>
+ <node id="19802297" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6875136" lon="-75.4930242"/>
+ <node id="19802298" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6878761" lon="-75.4932378"/>
+ <node id="19802299" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6880993" lon="-75.4933376"/>
+ <node id="19802300" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6882922" lon="-75.4936033"/>
+ <node id="19802301" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6884778" lon="-75.4936943"/>
+ <node id="19802302" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6890135" lon="-75.4940683"/>
+ <node id="19802303" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6893572" lon="-75.4942931"/>
+ <node id="19802304" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6900696" lon="-75.4944090"/>
+ <node id="19802306" visible="true" version="4" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6903445" lon="-75.4929937"/>
+ <node id="19802307" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6898958" lon="-75.4929386"/>
+ <node id="19802309" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6893340" lon="-75.4926040"/>
+ <node id="19802311" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6882062" lon="-75.4919932"/>
+ <node id="19802312" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6879203" lon="-75.4916735"/>
+ <node id="19802313" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6874183" lon="-75.4912277"/>
+ <node id="19802314" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:40Z" user="OSMF Redaction Account" uid="722137" lat="44.6871609" lon="-75.4909380"/>
+ <node id="19802316" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6863279" lon="-75.4900798"/>
+ <node id="19802322" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6843650" lon="-75.4880113"/>
+ <node id="19802323" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6841532" lon="-75.4877100"/>
+ <node id="19802324" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6840540" lon="-75.4869964"/>
+ <node id="19802326" visible="true" version="4" changeset="55791721" timestamp="2018-01-27T02:10:30Z" user="maxerickson" uid="360392" lat="44.6834077" lon="-75.4859012"/>
+ <node id="19802328" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:39Z" user="OSMF Redaction Account" uid="722137" lat="44.6828672" lon="-75.4852972"/>
+ <node id="19802329" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6825581" lon="-75.4848627"/>
+ <node id="19802330" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6823472" lon="-75.4844479"/>
+ <node id="19802331" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6821089" lon="-75.4837912"/>
+ <node id="19802332" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6820007" lon="-75.4833925"/>
+ <node id="19802333" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6815006" lon="-75.4823607"/>
+ <node id="19802334" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6814991" lon="-75.4819906"/>
+ <node id="19802335" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6811018" lon="-75.4813085"/>
+ <node id="19802337" visible="true" version="4" changeset="55791721" timestamp="2018-01-27T02:10:30Z" user="maxerickson" uid="360392" lat="44.6804548" lon="-75.4804908"/>
+ <node id="19802338" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6802548" lon="-75.4802484"/>
+ <node id="19802339" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6797648" lon="-75.4798316"/>
+ <node id="19802341" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:38Z" user="OSMF Redaction Account" uid="722137" lat="44.6791119" lon="-75.4795424"/>
+ <node id="19802342" visible="true" version="4" changeset="55791721" timestamp="2018-01-27T02:10:30Z" user="maxerickson" uid="360392" lat="44.6785482" lon="-75.4795670"/>
+ <node id="19802344" visible="true" version="4" changeset="55791721" timestamp="2018-01-27T02:10:30Z" user="maxerickson" uid="360392" lat="44.6782162" lon="-75.4795732"/>
+ <node id="19802347" visible="true" version="4" changeset="55791721" timestamp="2018-01-27T02:10:30Z" user="maxerickson" uid="360392" lat="44.6770306" lon="-75.4795898"/>
+ <node id="19802348" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6762998" lon="-75.4801744"/>
+ <node id="19802349" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6760072" lon="-75.4805171"/>
+ <node id="19802351" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6754977" lon="-75.4809859"/>
+ <node id="19802352" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6754460" lon="-75.4813439"/>
+ <node id="19802353" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6759404" lon="-75.4812678"/>
+ <node id="19802354" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6761033" lon="-75.4816104"/>
+ <node id="19802355" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6760488" lon="-75.4819710"/>
+ <node id="19802356" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6759053" lon="-75.4822872"/>
+ <node id="19802357" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6758672" lon="-75.4825030"/>
+ <node id="19802358" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6757754" lon="-75.4826989"/>
+ <node id="19802360" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6746930" lon="-75.4824900"/>
+ <node id="19802362" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6734299" lon="-75.4818255"/>
+ <node id="19802363" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6728256" lon="-75.4811643"/>
+ <node id="19802364" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6725121" lon="-75.4809636"/>
+ <node id="19802365" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:37Z" user="OSMF Redaction Account" uid="722137" lat="44.6714562" lon="-75.4811366"/>
+ <node id="19802366" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6703760" lon="-75.4816062"/>
+ <node id="19802367" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6698219" lon="-75.4818765"/>
+ <node id="19802370" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6679214" lon="-75.4826599"/>
+ <node id="19802371" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6673031" lon="-75.4826861"/>
+ <node id="19802373" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6659804" lon="-75.4818347"/>
+ <node id="19802374" visible="true" version="4" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6649637" lon="-75.4814291"/>
+ <node id="19802375" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6641779" lon="-75.4816355"/>
+ <node id="19802376" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6639876" lon="-75.4818361"/>
+ <node id="19802378" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6629973" lon="-75.4825023"/>
+ <node id="19802381" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6619131" lon="-75.4835238"/>
+ <node id="19802382" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6616912" lon="-75.4837828"/>
+ <node id="19802383" visible="true" version="3" changeset="12298422" timestamp="2012-07-18T21:03:36Z" user="OSMF Redaction Account" uid="722137" lat="44.6612801" lon="-75.4840963"/>
+ <node id="565300371" visible="true" version="2" changeset="4262118" timestamp="2010-03-28T20:58:49Z" user="RussNelson" uid="3962" lat="44.6844206" lon="-75.4897584"/>
+ <node id="565300372" visible="true" version="1" changeset="3129056" timestamp="2009-11-16T02:59:45Z" user="RussNelson" uid="3962" lat="44.6846329" lon="-75.4900290"/>
+ <node id="565300373" visible="true" version="1" changeset="3129056" timestamp="2009-11-16T02:59:46Z" user="RussNelson" uid="3962" lat="44.6907049" lon="-75.4945790"/>
+ <node id="565300375" visible="true" version="3" changeset="15743771" timestamp="2013-04-16T00:57:58Z" user="AlaskaDave" uid="473104" lat="44.6924473" lon="-75.4940224"/>
+ <node id="677087656" visible="true" version="1" changeset="4262118" timestamp="2010-03-28T20:58:35Z" user="RussNelson" uid="3962" lat="44.6757310" lon="-75.4814049"/>
+ <node id="677087657" visible="true" version="1" changeset="4262118" timestamp="2010-03-28T20:58:35Z" user="RussNelson" uid="3962" lat="44.6755469" lon="-75.4814689"/>
+ <node id="677087658" visible="true" version="1" changeset="4262118" timestamp="2010-03-28T20:58:35Z" user="RussNelson" uid="3962" lat="44.6766568" lon="-75.4830915"/>
+ <node id="677087660" visible="true" version="1" changeset="4262118" timestamp="2010-03-28T20:58:35Z" user="RussNelson" uid="3962" lat="44.6829089" lon="-75.4881712"/>
+ <node id="677087661" visible="true" version="1" changeset="4262118" timestamp="2010-03-28T20:58:35Z" user="RussNelson" uid="3962" lat="44.6830825" lon="-75.4881811"/>
+ <node id="677087671" visible="true" version="1" changeset="4262118" timestamp="2010-03-28T20:58:35Z" user="RussNelson" uid="3962" lat="44.6902353" lon="-75.4944051"/>
+ <node id="677087673" visible="true" version="2" changeset="14353810" timestamp="2012-12-21T21:04:57Z" user="freietonne-db" uid="110046" lat="44.6903982" lon="-75.4945524">
+  <tag k="leisure" v="slipway"/>
+ </node>
+ <node id="677087674" visible="true" version="1" changeset="4262118" timestamp="2010-03-28T20:58:35Z" user="RussNelson" uid="3962" lat="44.6876033" lon="-75.4914015"/>
+ <node id="1068269802" visible="true" version="3" changeset="98151692" timestamp="2021-01-26T03:45:46Z" user="JessAk71" uid="381909" lat="44.6385705" lon="-75.4903464"/>
+ <node id="1068269808" visible="true" version="1" changeset="6781758" timestamp="2010-12-27T20:19:07Z" user="RussNelson" uid="3962" lat="44.6652787" lon="-75.4814367"/>
+ <node id="1068269814" visible="true" version="2" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6386474" lon="-75.4912023"/>
+ <node id="1068269828" visible="true" version="1" changeset="6781758" timestamp="2010-12-27T20:19:07Z" user="RussNelson" uid="3962" lat="44.6681877" lon="-75.4838882"/>
+ <node id="1691137017" visible="true" version="1" changeset="11100183" timestamp="2012-03-25T21:23:35Z" user="PurpleMustang" uid="28895" lat="44.6656210" lon="-75.4825130"/>
+ <node id="1691137022" visible="true" version="1" changeset="11100183" timestamp="2012-03-25T21:23:35Z" user="PurpleMustang" uid="28895" lat="44.6707232" lon="-75.4827818"/>
+ <node id="1691137024" visible="true" version="1" changeset="11100183" timestamp="2012-03-25T21:23:35Z" user="PurpleMustang" uid="28895" lat="44.6725985" lon="-75.4827487"/>
+ <node id="1691137028" visible="true" version="1" changeset="11100183" timestamp="2012-03-25T21:23:35Z" user="PurpleMustang" uid="28895" lat="44.6733855" lon="-75.4835897"/>
+ <node id="2268935853" visible="true" version="1" changeset="15743771" timestamp="2013-04-16T00:57:33Z" user="AlaskaDave" uid="473104" lat="44.6403157" lon="-75.4908967"/>
+ <node id="2268935913" visible="true" version="1" changeset="15743771" timestamp="2013-04-16T00:57:34Z" user="AlaskaDave" uid="473104" lat="44.6915604" lon="-75.4925885"/>
+ <node id="2268935915" visible="true" version="1" changeset="15743771" timestamp="2013-04-16T00:57:34Z" user="AlaskaDave" uid="473104" lat="44.6918579" lon="-75.4923977"/>
+ <node id="2268935916" visible="true" version="1" changeset="15743771" timestamp="2013-04-16T00:57:34Z" user="AlaskaDave" uid="473104" lat="44.6920720" lon="-75.4940995"/>
+ <node id="2268935917" visible="true" version="1" changeset="15743771" timestamp="2013-04-16T00:57:34Z" user="AlaskaDave" uid="473104" lat="44.6921939" lon="-75.4941234"/>
+ <node id="2268935918" visible="true" version="1" changeset="15743771" timestamp="2013-04-16T00:57:34Z" user="AlaskaDave" uid="473104" lat="44.6923949" lon="-75.4936489"/>
+ <node id="2268935920" visible="true" version="1" changeset="15743771" timestamp="2013-04-16T00:57:34Z" user="AlaskaDave" uid="473104" lat="44.6924192" lon="-75.4940481"/>
+ <node id="2269008669" visible="true" version="2" changeset="98151692" timestamp="2021-01-26T03:45:46Z" user="JessAk71" uid="381909" lat="44.6384255" lon="-75.4911920"/>
+ <node id="2269008672" visible="true" version="3" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6385274" lon="-75.4905838"/>
+ <node id="4113118537" visible="true" version="1" changeset="38464480" timestamp="2016-04-11T03:04:29Z" user="RussNelson" uid="3962" lat="44.6832906" lon="-75.4885844"/>
+ <node id="7593928612" visible="true" version="3" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6923580" lon="-75.4936790"/>
+ <node id="8363136568" visible="true" version="1" changeset="98151692" timestamp="2021-01-26T03:45:46Z" user="JessAk71" uid="381909" lat="44.6384921" lon="-75.4907780"/>
+ <node id="12994992277" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6923821" lon="-75.4938743"/>
+ <node id="12994992285" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6920956" lon="-75.4929530"/>
+ <node id="12995032829" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6384855" lon="-75.4908407"/>
+ <node id="12995032904" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6387704" lon="-75.4911619"/>
+ <node id="12995032905" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6389873" lon="-75.4913837"/>
+ <node id="12995032934" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6651091" lon="-75.4822821"/>
+ <node id="12995032935" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6646807" lon="-75.4824264"/>
+ <node id="12995032936" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353" lat="44.6647495" lon="-75.4814659"/>
+ <node id="13056298131" visible="true" version="1" changeset="170109425" timestamp="2025-08-07T14:16:25Z" user="scarapella" uid="10800835" lat="44.6916061" lon="-75.4925349"/>
+ <node id="13056298132" visible="true" version="1" changeset="170109425" timestamp="2025-08-07T14:16:25Z" user="scarapella" uid="10800835" lat="44.6921223" lon="-75.4941094"/>
+ <way id="3754179" visible="true" version="4" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353">
+  <nd ref="18676098"/>
+  <nd ref="18676105"/>
+  <nd ref="18676104"/>
+  <nd ref="18676103"/>
+  <nd ref="18676102"/>
+  <nd ref="18676101"/>
+  <nd ref="18676100"/>
+  <nd ref="18676098"/>
+  <tag k="place" v="islet"/>
+  <tag k="source" v="PGS"/>
+ </way>
+ <way id="3870215" visible="true" version="16" changeset="170109425" timestamp="2025-08-07T14:16:25Z" user="scarapella" uid="10800835">
+  <nd ref="2268935915"/>
+  <nd ref="18676017"/>
+  <nd ref="13056298131"/>
+  <nd ref="2268935913"/>
+  <nd ref="18676018"/>
+  <nd ref="18676019"/>
+  <nd ref="19802306"/>
+  <nd ref="19802307"/>
+  <nd ref="19802309"/>
+  <nd ref="19802311"/>
+  <nd ref="19802312"/>
+  <nd ref="677087674"/>
+  <nd ref="19802313"/>
+  <nd ref="19802314"/>
+  <nd ref="19802316"/>
+  <nd ref="19802322"/>
+  <nd ref="19802323"/>
+  <nd ref="19802324"/>
+  <nd ref="19802326"/>
+  <nd ref="19802328"/>
+  <nd ref="19802329"/>
+  <nd ref="19802330"/>
+  <nd ref="19802331"/>
+  <nd ref="19802332"/>
+  <nd ref="19802333"/>
+  <nd ref="19802334"/>
+  <nd ref="19802335"/>
+  <nd ref="19802337"/>
+  <nd ref="19802338"/>
+  <nd ref="19802339"/>
+  <nd ref="19802341"/>
+  <nd ref="19802342"/>
+  <nd ref="19802344"/>
+  <nd ref="19802347"/>
+  <nd ref="19802348"/>
+  <nd ref="19802349"/>
+  <nd ref="19802351"/>
+  <nd ref="19802352"/>
+  <nd ref="677087657"/>
+  <nd ref="677087656"/>
+  <nd ref="19802353"/>
+  <nd ref="19802354"/>
+  <nd ref="19802355"/>
+  <nd ref="19802356"/>
+  <nd ref="19802357"/>
+  <nd ref="19802358"/>
+  <nd ref="19802360"/>
+  <nd ref="19802362"/>
+  <nd ref="19802363"/>
+  <nd ref="19802364"/>
+  <nd ref="19802365"/>
+  <nd ref="19802366"/>
+  <nd ref="19802367"/>
+  <nd ref="19802370"/>
+  <nd ref="19802371"/>
+  <nd ref="19802373"/>
+  <nd ref="1068269808"/>
+  <nd ref="19802374"/>
+  <nd ref="12995032936"/>
+  <nd ref="19802375"/>
+  <nd ref="19802376"/>
+  <nd ref="18676421"/>
+  <nd ref="19802378"/>
+  <nd ref="19802381"/>
+  <nd ref="19802382"/>
+  <nd ref="19802383"/>
+  <nd ref="18676431"/>
+  <nd ref="18676432"/>
+  <nd ref="18676433"/>
+  <nd ref="18676434"/>
+  <nd ref="18676435"/>
+  <nd ref="18676436"/>
+  <nd ref="18676437"/>
+  <nd ref="18676438"/>
+  <nd ref="18676439"/>
+  <nd ref="18676440"/>
+  <nd ref="18676441"/>
+  <nd ref="18676442"/>
+  <nd ref="18676447"/>
+  <nd ref="18676448"/>
+  <nd ref="18676450"/>
+  <nd ref="18676451"/>
+  <nd ref="18676452"/>
+  <nd ref="18676453"/>
+  <nd ref="18676455"/>
+  <nd ref="18676456"/>
+  <nd ref="18676457"/>
+  <nd ref="18676458"/>
+  <nd ref="18676459"/>
+  <nd ref="18676460"/>
+  <nd ref="18676461"/>
+  <nd ref="18676462"/>
+  <nd ref="18676463"/>
+  <nd ref="18676464"/>
+  <nd ref="18676465"/>
+  <nd ref="18676466"/>
+  <nd ref="18676467"/>
+  <nd ref="18676468"/>
+  <nd ref="18676471"/>
+  <nd ref="18676472"/>
+  <nd ref="18676473"/>
+  <nd ref="18676474"/>
+  <nd ref="18676475"/>
+  <nd ref="18676476"/>
+  <nd ref="18676477"/>
+  <nd ref="18676478"/>
+  <nd ref="18676479"/>
+  <nd ref="18676481"/>
+  <nd ref="18676482"/>
+  <nd ref="18676483"/>
+  <nd ref="18676484"/>
+  <nd ref="18676485"/>
+  <nd ref="18676486"/>
+  <nd ref="18676487"/>
+  <nd ref="18676488"/>
+  <nd ref="18676489"/>
+  <nd ref="18676490"/>
+  <nd ref="18676491"/>
+  <nd ref="18676492"/>
+  <nd ref="18676493"/>
+  <nd ref="18676494"/>
+  <nd ref="18676495"/>
+  <nd ref="18676496"/>
+  <nd ref="18676497"/>
+  <nd ref="2268935853"/>
+  <nd ref="18676498"/>
+  <nd ref="18676499"/>
+  <nd ref="18676500"/>
+  <nd ref="18676501"/>
+  <nd ref="1068269802"/>
+  <nd ref="2269008672"/>
+  <nd ref="8363136568"/>
+  <nd ref="12995032829"/>
+  <nd ref="2269008669"/>
+  <nd ref="1068269814"/>
+  <nd ref="12995032904"/>
+  <nd ref="12995032905"/>
+  <nd ref="19802149"/>
+  <nd ref="19802151"/>
+  <nd ref="19802152"/>
+  <nd ref="19802153"/>
+  <nd ref="19802154"/>
+  <nd ref="19802155"/>
+  <nd ref="19802156"/>
+  <nd ref="19802157"/>
+  <nd ref="19802158"/>
+  <nd ref="19802160"/>
+  <nd ref="19802161"/>
+  <nd ref="19802162"/>
+  <nd ref="19802163"/>
+  <nd ref="19802164"/>
+  <nd ref="19802165"/>
+  <nd ref="19802166"/>
+  <nd ref="19802167"/>
+  <nd ref="19802168"/>
+  <nd ref="19802170"/>
+  <nd ref="19802171"/>
+  <nd ref="19802173"/>
+  <nd ref="19802174"/>
+  <nd ref="19802175"/>
+  <nd ref="19802176"/>
+  <nd ref="19802178"/>
+  <nd ref="19802179"/>
+  <nd ref="19802180"/>
+  <nd ref="19802181"/>
+  <nd ref="19802182"/>
+  <nd ref="19802183"/>
+  <nd ref="19802186"/>
+  <nd ref="19802187"/>
+  <nd ref="19802188"/>
+  <nd ref="19802189"/>
+  <nd ref="19802190"/>
+  <nd ref="19802191"/>
+  <nd ref="19802192"/>
+  <nd ref="19802193"/>
+  <nd ref="19802194"/>
+  <nd ref="19802195"/>
+  <nd ref="19802196"/>
+  <nd ref="19802197"/>
+  <nd ref="19802198"/>
+  <nd ref="19802199"/>
+  <nd ref="19802200"/>
+  <nd ref="19802201"/>
+  <nd ref="19802202"/>
+  <nd ref="19802203"/>
+  <nd ref="19802204"/>
+  <nd ref="19802205"/>
+  <nd ref="19802206"/>
+  <nd ref="18676251"/>
+  <nd ref="19802208"/>
+  <nd ref="19802209"/>
+  <nd ref="19802210"/>
+  <nd ref="19802211"/>
+  <nd ref="19802213"/>
+  <nd ref="19802214"/>
+  <nd ref="19802215"/>
+  <nd ref="19802216"/>
+  <nd ref="19802217"/>
+  <nd ref="19802218"/>
+  <nd ref="19802219"/>
+  <nd ref="19802220"/>
+  <nd ref="19802221"/>
+  <nd ref="19802222"/>
+  <nd ref="19802223"/>
+  <nd ref="18676269"/>
+  <nd ref="19802226"/>
+  <nd ref="19802227"/>
+  <nd ref="19802228"/>
+  <nd ref="18676273"/>
+  <nd ref="19802230"/>
+  <nd ref="19802231"/>
+  <nd ref="19802232"/>
+  <nd ref="19802233"/>
+  <nd ref="12995032935"/>
+  <nd ref="12995032934"/>
+  <nd ref="1691137017"/>
+  <nd ref="19802238"/>
+  <nd ref="19802240"/>
+  <nd ref="1068269828"/>
+  <nd ref="19802241"/>
+  <nd ref="1691137022"/>
+  <nd ref="1691137024"/>
+  <nd ref="1691137028"/>
+  <nd ref="19802253"/>
+  <nd ref="19802254"/>
+  <nd ref="19802255"/>
+  <nd ref="19802256"/>
+  <nd ref="677087658"/>
+  <nd ref="19802261"/>
+  <nd ref="19802264"/>
+  <nd ref="19802267"/>
+  <nd ref="19802268"/>
+  <nd ref="19802269"/>
+  <nd ref="19802273"/>
+  <nd ref="19802274"/>
+  <nd ref="19802275"/>
+  <nd ref="677087661"/>
+  <nd ref="19802276"/>
+  <nd ref="677087660"/>
+  <nd ref="19802277"/>
+  <nd ref="4113118537"/>
+  <nd ref="19802278"/>
+  <nd ref="19802279"/>
+  <nd ref="19802280"/>
+  <nd ref="19802281"/>
+  <nd ref="19802282"/>
+  <nd ref="19802283"/>
+  <nd ref="565300371"/>
+  <nd ref="565300372"/>
+  <nd ref="19802284"/>
+  <nd ref="19802285"/>
+  <nd ref="19802286"/>
+  <nd ref="19802287"/>
+  <nd ref="19802288"/>
+  <nd ref="19802289"/>
+  <nd ref="19802290"/>
+  <nd ref="19802293"/>
+  <nd ref="19802294"/>
+  <nd ref="19802295"/>
+  <nd ref="19802296"/>
+  <nd ref="19802297"/>
+  <nd ref="19802298"/>
+  <nd ref="19802299"/>
+  <nd ref="19802300"/>
+  <nd ref="19802301"/>
+  <nd ref="19802302"/>
+  <nd ref="19802303"/>
+  <nd ref="19802304"/>
+  <nd ref="677087671"/>
+  <nd ref="677087673"/>
+  <nd ref="565300373"/>
+  <nd ref="18676024"/>
+  <nd ref="18676025"/>
+  <nd ref="2268935916"/>
+  <nd ref="13056298132"/>
+  <nd ref="2268935917"/>
+  <nd ref="18676026"/>
+  <nd ref="2268935920"/>
+  <nd ref="565300375"/>
+  <nd ref="12994992277"/>
+  <nd ref="18676027"/>
+  <nd ref="7593928612"/>
+  <nd ref="2268935918"/>
+  <nd ref="12994992285"/>
+  <nd ref="2268935915"/>
+  <tag k="source" v="PGS"/>
+ </way>
+ <relation id="19345321" visible="true" version="1" changeset="168815387" timestamp="2025-07-11T21:56:13Z" user="quincylvania" uid="4515353">
+  <member type="way" ref="3754179" role="inner"/>
+  <member type="way" ref="3870215" role="outer"/>
+  <tag k="natural" v="water"/>
+  <tag k="type" v="multipolygon"/>
+  <tag k="water" v="reservoir"/>
+ </relation>
+</osm>

@@ -1,0 +1,24 @@
+# Current checkpoint — 2026-12-16T18:39:10.103914-05:00
+
+- Latest cycle: **MC-0005 standalone migration**, [request](handoffs/MC-0005-request.md) / [result](handoffs/MC-0005-result.md). Independent project root `/Users/smurton/GithubProjects/LSAS`, active firmware `firmware/LSAS/`, fresh `main` history; original MissionControl is preserved separately. Source/art/test/config migration and build/regressions pass; private GitHub creation/push in progress, no flash. Previous presentation: **MC-0004 documentation**, [request](handoffs/MC-0004-request.md) / [result](handoffs/MC-0004-result.md). Prepared the future **MISSION CONTROL - Land Sea Air Space** [repository overview](../../firmware/LSAS/docs/repository/README.md), RF-first feature explanations, hardware table and six native host-fixture screenshots. Proposed GitHub name `MISSION-CONTROL-Land-Sea-Air-Space`; no repository created, commit, push, flash or firmware change. These local documentation changes await review. Latest source baseline: **MC-0003**, [request](handoffs/MC-0003-request.md) / [result](handoffs/MC-0003-result.md). Local source baseline established on `codex/lsas-tracked-baseline`; stable local tag `lsas-baseline-MC-0003`. Active path `firmware/LSAS/`.
+- Starting `main`/HEAD `d5a8aa621447ba20d6198de62698b60b1e56783b`; ending source identity is the commit containing this checkpoint, resolved by `git rev-parse lsas-baseline-MC-0003^{commit}`. Active source and continuity now tracked; generated/private records remain ignored. Main and original origin unchanged.
+- All 1,167 existing main/components/test source/artwork files unchanged and tracked. Ten offline model groups, staged-content guards, fresh-source and working firmware builds pass. 2,326 effective SDK symbols match.
+- Build helper explicitly preserves `MC_DISPLAY_DIRECT_TRIAL=ON`; cache-only loss during MC-0002 is corrected before any flash. No source/UI/provider changes, flash, push or new hardware capture. Status: implemented awaiting review.
+
+## Verified complete
+
+Root continuity policy, exact request/bootstrap archive, templates/index, context/design/decisions/roadmap, module records, portable recovery handoff, native milestone screenshots and metadata. MC-0001 previously matched the flashed binary: SHA-256 `eba696ae5336647ce056f611126b1d4e24b0811a7c6a0f350928cc6fbaf2df33`.
+
+Signal Reach: enlarged registered map, three-pixel dots, centered metrics/ordinary units, zoom/pan/World, twelve receiver row slots, source/cache/schedule handling (copy defect below). APRS: compact editorial overview, actual filters/type symbols/favorites, map pan/zoom/Home, sixteen roster slots, dossier/trail, bounded source/cache pipeline. Detail: [Signal Reach](modules/SIGNAL_REACH.md), [APRS](modules/APRS.md).
+
+## Verification / evidence
+
+MC-0003 fresh staged-source and working full builds pass using the explicit display flag and versioned board snapshot; apps are 5,668,640 bytes, **622,816 bytes (9.90%) free**, not flashed. [Current verification](verification/MC-0003-verification.json). MC-0002 build dropped the display flag; see the correction in the latest result. MC-0001 checks below are prior evidence. Five native host runs and ten ASan/UBSan model groups pass; display-placement audit passes eleven required/fifty-four reachable symbols with indirect/runtime caveats. [Commands/results](verification/MC-0001-verification.md). No hardware flash or new device capture this cycle.
+
+Fresh 1024×600 native host **fixture** captures: [Signal overview](screenshots/MC-0001-signal-reach-overview.png), [Signal pan](screenshots/MC-0001-signal-reach-zoom-pan.png), [APRS overview](screenshots/MC-0001-aprs-overview.png), [APRS dossier](screenshots/MC-0001-aprs-station-detail.png), [gallery/secondary states](screenshots/index.html). These are not live provider observations or LCD photographs.
+
+## Unknowns / approvals / next
+
+Latest physical appearance/touch/long-run acceptance is **unknown**; previous flash/startup is verified by preserved artifacts only. No current 48-entry cap found (128-controller/512-observation host fixtures), but original historical cause and live provider counts are unverified. Existing source/query bounds remain. Settings compact concepts and Wi-Fi priority preferences are documented; implementation remains unapproved. Observed unresolved defect: Signal Reach’s rate-limited/no-snapshot footer claims “Saved data retained” despite the no-data body; source and fresh capture corroborate it. Existing tests do not assert that conditional copy. No fix was made in this documentation scope.
+
+**Single next action:** use the tracked local `lsas-baseline-MC-0003` baseline for future work; next prepare the independent LSAS repository when authorized. No new remote/push/flash. Next new cycle: **MC-0006** (unreserved).

@@ -1,0 +1,33 @@
+# APRS — current implementation recovery
+
+Checkpoint: MC-0001, 2026-12-16. **Verified source + fresh native host overview, station detail, trail, list and error/retry captures; physical acceptance of the latest correction remains unknown.** [Overview](../screenshots/MC-0001-aprs-overview.png), [station dossier](../screenshots/MC-0001-aprs-station-detail.png), [trail](../screenshots/MC-0001-aprs-trail.png), [scrolled roster](../screenshots/MC-0001-aprs-scrolled.png), [empty/error](../screenshots/MC-0001-aprs-empty-error.png).
+
+## Implementation and data
+
+- [aprs_service](../../../firmware/LSAS/main/aprs_service.c): filtered raw TCP APRS-IS source, settings/NVS, cache and snapshot publication. [aprs_parser](../../../firmware/LSAS/main/aprs_parser.c), [aprs_store](../../../firmware/LSAS/main/aprs_store.c), [aprs_types](../../../firmware/LSAS/main/aprs_types.h), [aprs_cache](../../../firmware/LSAS/main/aprs_cache.c): bounded decoded observations, identities, real position/heard times, classifications, expiry, snapshot ordering and migration.
+- Defaults confirmed in source: enabled, `rotate.aprs2.net`, TCP `14580`, radius **160 km**, station expiry **120 minutes**. Actual saved configuration may differ; no account/device settings were read or changed. Login uses `pass -1` plus station-centered `r/lat/lon/radius` filter. Receive-only: no RF/TNC reception, gating, messages/transmit features are claimed. Source flags allow future RF/BOTH identity without implementing it.
+- Persistent bounded TCP input buffer is 768 bytes; station raw text field is 256 bytes. Captures/parsing are bounded; do not claim lossless retention of arbitrary APRS packets or all packet variants from the old architecture proposal.
+- Store capacity **160 identities**, snapshot at most **64**, overview marker pool **40**, roster/favorites **16**, per-station track **32 points**. Favorites participate in whole-store ranking before snapshot truncation. Summary tracked/type counts refer to the store, not just filtered/on-map/list-visible entries; UI says `Tracked total`. Digipeater plus IGate totals are `infra`, not falsely exclusive digi counts.
+- Decoded packet updates drive real heard time and a RAM-only last-packet timestamp. Normal ingest snapshot publication is coalesced around three seconds; socket timeout/status paths can publish separately. SD snapshot checkpoint runs at 300-second cadence and disconnect; NVS saves config/favorites. `cache/aprs_stations_v2.bin` validates and supports a v1 upgrade path. Startup cache is cached data; “Last decoded packet” remains Unknown until a packet is decoded this boot rather than borrowing snapshot creation time.
+- Reconnect starts at five seconds and backs off to a five-minute cap on the explicit failure path. Persistent raw socket is separate from serialized HTTP/TLS jobs. Socket/source status and last real packet/position are distinct; a connected quiet stream is not proof of RF reception or global coverage.
+
+## Navigation, UI and maps
+
+[main.c](../../../firmware/LSAS/main/main.c) owns production refresh/selection/focus orchestration; [aprs_dashboard](../../../firmware/LSAS/main/aprs_dashboard.c) owns the editorial overview; [aprs_dossier](../../../firmware/LSAS/main/aprs_dossier.c) renders station details. RF Operations/shared navigation opens `NAV_APRS`.
+
+- Shared header, compact regional map plus stations pane, All/Mobile/Fixed/WX/Digi/Favorites filters, native type-specific symbols and independent favorite indication. Fixed/Object and weather eligibility use the actual existing predicate, not a decorative replacement filter.
+- Map retains real Web Mercator geometry, station/home markers/labels, favorites/selection/stale-position distinctions, minus/Home/plus and drag pan. Pan moves retained tiles and overlays together; Home uses configured station fit plus the previously implemented one-level-closer preference. Data receive radius is not changed by map zoom.
+- Forty map marker slots and sixteen naturally scrollable roster slots are retained; five normal rows fit. Row/marker selection resolves the same stable UI snapshot, including during inertial scrolling. Dossier, center-on-map, saved favorite state and a separately leased track view remain.
+- [aprs_map_style](../../../firmware/LSAS/main/aprs_map_style.c) makes bounded asynchronous RGB565 derivatives of existing OSM tiles; [palette](../../../firmware/LSAS/main/aprs_map_palette.h) is **version 4**, muted water/gold roads/charcoal. Existing raw bytes/projection/generation stay immutable. Up to twelve 128-KiB styled tiles per frame, with retained leases during swaps/trails; no decoding or HTTP on the touch thread.
+- OSM attribution remains. Native type/star graphics and ordinary full-width Roboto count face are presentation, not a generated screenshot background. Integer counts retain real comma-formatted values up to uint32 max and fit their own boxes.
+- Missing/config-required, connecting, cached/offline, packet-time unknown, no matching retained stations, resource-wait/map loading/retry and stale position states remain truthful. Existing safe frame is retained during a failed/queued view instead of showing a fake refreshed map.
+
+## Evidence and limits
+
+Fresh native tests use explicit synthetic station/track fixtures and already-present OSM tiles; no new feed/network downloads. They exercise real filter/zoom callbacks, native pointer pan, full roster scrolling, uint32 fitting, empty/error, immutable generation ownership, retries/cancellation and trail/dossier lifecycle. Model checks cover parser/store/cache semantics, position age and favorite ordering. Deliberate corrupt-tile tests print `Truncated tile`; assertions verify rejection/recovery, so those log lines alone are not a discovered panel fault.
+
+The [old architecture proposal](../../../firmware/LSAS/APRS_ARCHITECTURE.md) describes planned files/UI/behaviors that differ from the implemented code; preserve it as historical. Current code is not a separate Mac architecture. Physical touch, long-run memory/load, real source reconnect/favorites/SD restore and latest look remain pending panel acceptance. Do not infer global completeness or implementation of optional RF/message/telemetry features.
+
+## Recovery observations (MC-0001)
+
+The actual trail capture retains an older boxed/cyan popup while the overview/dossier use editorial styling. This is observed unchanged visual debt; redesign was not authorized. The overview test fixture independently supplies aggregate counters and station rows, so fixture artwork/counts must not be used to certify live aggregate equality or complete provider scope.

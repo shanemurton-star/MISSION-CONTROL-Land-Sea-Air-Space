@@ -1,0 +1,14 @@
+CM Quarter-wave vertical with four horizontal quarter-wave radials, 0.3m high
+CM Lossless 1mm wire, Sommerfeld soil eps13 conductivity0.005S/m
+CE
+GW 1 61 0 0 0.3 0 0 5.6154691135 0.001
+GW 2 31 0 0 0.3 5.3154691135 0 0.3 0.001
+GW 3 31 0 0 0.3 -5.3154691135 0 0.3 0.001
+GW 4 31 0 0 0.3 0 5.3154691135 0.3 0.001
+GW 5 31 0 0 0.3 0 -5.3154691135 0.3 0.001
+GE 0
+GN 2 0 0 0 13 0.005
+FR 0 1 0 0 14.1 0
+EX 0 1 1 0 1 0
+RP 0 91 1 1000 0 0 1 0 0 0
+EN

@@ -1,0 +1,120 @@
+{
+  "key": "stclair",
+  "title": "ST. CLAIR RIVER",
+  "subtitle": "LAKE HURON TO LAKE ST. CLAIR",
+  "map_title": "RIVER & DELTA",
+  "bounds": [
+    -83.15,
+    42.52,
+    -81.97,
+    43.06
+  ],
+  "labels": [
+    [
+      "PORT HURON",
+      42.98,
+      -82.44,
+      -132,
+      -12,
+      135,
+      1,
+      0
+    ],
+    [
+      "SARNIA",
+      42.97,
+      -82.4,
+      18,
+      4,
+      100,
+      1,
+      0
+    ],
+    [
+      "MARINE CITY",
+      42.72,
+      -82.49,
+      -134,
+      -12,
+      135,
+      1,
+      0
+    ],
+    [
+      "ALGONAC",
+      42.615,
+      -82.53,
+      -106,
+      -14,
+      100,
+      1,
+      0
+    ],
+    [
+      "WALPOLE ISLAND",
+      42.585,
+      -82.46,
+      22,
+      -22,
+      150,
+      1,
+      0
+    ],
+    [
+      "LAKE HURON",
+      43.03,
+      -82.45,
+      -55,
+      0,
+      130,
+      2,
+      0
+    ]
+  ],
+  "initial_zoom": 1,
+  "focus_lat": 42.79,
+  "focus_lon": -82.56,
+  "focus_bounds": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "projection": "Web Mercator",
+  "raster_size": [
+    1168,
+    720
+  ],
+  "source": "OpenStreetMap contributors; Natural Earth regional lake context",
+  "license": "ODbL 1.0 / Natural Earth public domain",
+  "water_rings": 941,
+  "water_relations": [
+    "4229750",
+    "9171413",
+    "2824231",
+    "2824246",
+    "4228055",
+    "11162817",
+    "17868999",
+    "18029805",
+    "18059676",
+    "18071989"
+  ],
+  "incomplete_relations_skipped": [],
+  "sources": {
+    "context.osm": "e76d1cadf0c5c7d9775b09f866c712b32f377907d10ae1e29d45232ab20c1d72",
+    "delta.osm": "7fec16565cb69f259e6f91b36ff453965115a760a6c4de335b2dd873ee47d406",
+    "relation-11162817.osm": "64f0d606e58a7ceb15236c6561b37d6779c84d46a9bad289b047c81f70143eac",
+    "relation-14349365.osm": "9c70b6d66260a993d24e0ee535576b0d714e6a937683d7daaa98774772082744",
+    "relation-17868999.osm": "8e29dacefe28a7b1401535961c34cf0cf2666bc3c9419ee531968da4a80dc0b5",
+    "relation-18029805.osm": "f01f51395c6343ea3c3e81e52b6b7c1a6c52f8073cc19bb25de335b4a3d7e6aa",
+    "relation-18059676.osm": "fda092902d1bf684d3a6891f76b7c77b6878a24d774440d82b670c17f0fbf6a6",
+    "relation-18071989.osm": "48a3e96e68df533b2930355905168614613a174f59ab7c9290da313dba741f97",
+    "relation-2824231.osm": "4e9568999f5f2c74a36c4558358a2a8e9fadfb9a2ea394c9a52efae9f10fed45",
+    "relation-2824246.osm": "4a3a3eeb0a7815609bf3382b7cbfabaf8e437b893c93b42447173c9cabd22c76",
+    "relation-4228055.osm": "465dd59c79a61d4acf8d01534b6fedc8f4ae5ff133a7956c029f0faaac9a3afc",
+    "relation-4229750.osm": "88bc9d15ae5bd3d2bf8c5313a9d4350a628e937d78b18c5f0342894e314918ca",
+    "relation-4229869.osm": "c9582b8aa5800e4125a2f6c75ee10b7e5e4dff9195d00b3d2627dce621f2a8a4",
+    "relation-9171413.osm": "af0ae8ac933846eb5e0fd1cbfbcfbd6250234fc513fd5e0a4e068513e242bc8f"
+  }
+}

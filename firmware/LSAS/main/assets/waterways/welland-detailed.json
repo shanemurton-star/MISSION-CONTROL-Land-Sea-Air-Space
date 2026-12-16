@@ -1,0 +1,107 @@
+{
+  "key": "welland",
+  "title": "WELLAND CANAL",
+  "subtitle": "LAKE ONTARIO TO LAKE ERIE",
+  "map_title": "CANAL CORRIDOR",
+  "bounds": [
+    -79.78,
+    42.83,
+    -78.6,
+    43.36
+  ],
+  "labels": [
+    [
+      "LAKE ONTARIO",
+      43.3,
+      -79.1,
+      -30,
+      0,
+      150,
+      1,
+      0
+    ],
+    [
+      "ST. CATHARINES",
+      43.16,
+      -79.25,
+      -130,
+      -16,
+      145,
+      1,
+      0
+    ],
+    [
+      "THOROLD",
+      43.12,
+      -79.23,
+      18,
+      0,
+      105,
+      1,
+      0
+    ],
+    [
+      "WELLAND",
+      43.0,
+      -79.24,
+      18,
+      0,
+      100,
+      1,
+      0
+    ],
+    [
+      "PORT COLBORNE",
+      42.89,
+      -79.25,
+      -140,
+      -16,
+      145,
+      1,
+      0
+    ]
+  ],
+  "initial_zoom": 2,
+  "focus_lat": 43.15,
+  "focus_lon": -79.2,
+  "focus_bounds": [
+    -79.56875000000001,
+    42.98429822767947,
+    -78.83125,
+    43.31525375939854
+  ],
+  "projection": "Web Mercator",
+  "raster_size": [
+    1168,
+    720
+  ],
+  "source": "OpenStreetMap contributors; Natural Earth regional lake context",
+  "license": "ODbL 1.0 / Natural Earth public domain",
+  "water_rings": 213,
+  "water_relations": [
+    "2653111",
+    "3794578",
+    "13077048",
+    "1206310",
+    "1726697"
+  ],
+  "incomplete_relations_skipped": [
+    "1205149",
+    "1205151",
+    "4039486",
+    "4039900"
+  ],
+  "sources": {
+    "context.osm": "3e6255bf5d01ae5e1b7ac5924079783e9a4c4338aa522c672bccab692b18f143",
+    "middle.osm": "3c23f7cd3f7f156ce9325c78f8da48dbfef96e90c3014d88887cf6cbccb8a903",
+    "north.osm": "74fbf4f5573d5b77f986596fdc3bcb7760fe3b551e689401b7e0e3f504be6535",
+    "relation-1124369.osm": "87542c038f518186473c96004467055a58d4f06cfb7b3a486eaee01024fd2ffe",
+    "relation-1206310.osm": "14ccfb67f3dd38b766f678377ba5e98cc1dcf4d22f707f79030c75714ae716d5",
+    "relation-13077048.osm": "606a6d5ff3f300da7aa74e08b27ba09ff5061a04da482619673447451b6e4dca",
+    "relation-1726697.osm": "38b7df0013e3586f4596164dd0f86a6b6f6bb5fe4d6a000a5288846af2288631",
+    "relation-2653111.osm": "e9969bcefad43627d900e026ddb3663cf48f382bfb99618f14ddd2877c144fe3",
+    "relation-3794578.osm": "50dd4b8aca8cc4ff0b0576af1ab110ec30c77a023694ecb37ef3f7f22ff1f20a",
+    "relation-7762554.osm": "9acc75b335d512cd6dea719583b95a0232d51a9bdb959aa4350777263ddb3886",
+    "south.osm": "f41131027f458b67be111e18bd88c6a984f4cb3d596cc0e147706b565bc85d97"
+  }
+}

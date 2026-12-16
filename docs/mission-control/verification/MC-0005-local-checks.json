@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-16T18:39:10.100677-05:00",
+  "project_root": "/Users/smurton/GithubProjects/LSAS",
+  "source_origin_commit": "f0a097c1356e57880e27c279dfc1c4a0c4f687b3",
+  "independent_history": true,
+  "firmware_build_pass": true,
+  "offline_groups_passed": 10,
+  "board_symbols_matched": 2326,
+  "board_differences": [],
+  "source_preservation": {
+    "source_files": 1167,
+    "byte_identical": 1165,
+    "include_path_only_changes": [
+      "main/aircraft_art.c",
+      "main/weather_icons.c"
+    ],
+    "copied_exact_shared_assets": 32,
+    "external_relative_production_includes": []
+  },
+  "display_flags": [
+    "MC_DISPLAY_DIRECT_TRIAL:BOOL=ON",
+    "MC_POTA_CONNECTION_PROBE:BOOL=OFF"
+  ],
+  "app_bytes": 5668640,
+  "app_sha256": "6261dd57c7038683d19eceae27b39d70c79d0c883df4418d694aafc7787f4b03",
+  "app_partition_bytes": 6291456,
+  "app_free_bytes": 622816,
+  "hardware_tested": false,
+  "flashed": false,
+  "remote_status": "not yet created; publication follows local verification"
+}

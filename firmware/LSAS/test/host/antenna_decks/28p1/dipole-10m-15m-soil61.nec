@@ -1,0 +1,9 @@
+CM MissionControl 10m 28.1MHz dipole height 15m soil 61 segments
+CE
+GW 1 61 -2.66719268683274 0 15 2.66719268683274 0 15 0.001
+GE 0
+GN 2 0 0 0 13 0.005
+FR 0 1 0 0 28.1 0
+EX 0 1 31 0 1 0
+RP 0 91 1 1000 0 90 1 0 0 0
+EN

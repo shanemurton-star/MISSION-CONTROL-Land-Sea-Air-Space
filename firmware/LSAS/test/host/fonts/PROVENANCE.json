@@ -1,0 +1,14 @@
+[
+  {
+    "file": "test/host/fonts/roboto/Roboto.ttf",
+    "source": "https://github.com/google/fonts/tree/main/ofl/roboto",
+    "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+    "license": "SIL OFL 1.1 / adjacent OFL.txt"
+  },
+  {
+    "file": "test/host/fonts/roboto-condensed/RobotoCondensed.ttf",
+    "source": "https://github.com/google/fonts/tree/main/ofl/robotocondensed",
+    "sha256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0",
+    "license": "SIL OFL 1.1 / adjacent OFL.txt"
+  }
+]

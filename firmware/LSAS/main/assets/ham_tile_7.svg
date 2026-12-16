@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="78" viewBox="-6 -3 112 78">
+<defs><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter></defs>
+<g fill="none" stroke="#00c5ff" color="#00c5ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><g filter="url(#glow)" opacity="0.22"><path d="M50 60S24 36 24 23a26 26 0 0152 0c0 13-26 37-26 37z"/><circle cx="50" cy="23" r="9"/><path d="M35 57c-26 2-22 13 15 13s41-11 15-13M40 62c-12 2-8 5 10 5s22-3 10-5"/></g><path d="M50 60S24 36 24 23a26 26 0 0152 0c0 13-26 37-26 37z"/><circle cx="50" cy="23" r="9"/><path d="M35 57c-26 2-22 13 15 13s41-11 15-13M40 62c-12 2-8 5 10 5s22-3 10-5"/></g></svg>

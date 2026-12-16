@@ -1,0 +1,53 @@
+NEXT 12 HOURS AND MARITIME — EDITORIAL CONCEPTS
+December 7, 2026. Created using built-in image generation.
+Mockups only. No firmware edits, builds, flashes or USB interactions.
+All data, source states, receipt ages and plotted positions are illustrative.
+
+Shared prompt direction:
+Flat front-on 1024:600 landscape touchscreen concept; no bezel/perspective.
+Continuous matte charcoal #101B23, ivory #EDF1F0, slate #A8B5BC,
+seafoam #74C3AE, warm gold #D9B578, fine rules #34454F. Full-width Roboto.
+Quiet editorial spacing and moderate hierarchy. No cards, boxed rows, glow,
+neon, decorative chevrons or local/station/UTC clock footer.
+Canonical hamburger/Wi-Fi; native-LVGL-feasible typography and touch controls.
+
+Forecast prompt specification:
+Next 12 Hours / Waterford, Michigan header, NWS Hourly forecast source,
+hamburger, close X and Wi-Fi. Twelve aligned columns 3PM..2AM, each with
+weather silhouette, temperature on a thin seafoam curve, precipitation chance
+and wind. No temperature area fill or glowing tube, no vertical boxes.
+Temperatures52,53,51,49,47,46,45,44,44,43,42,42 degreesF.
+Probabilities10,10,15,20,30,40,50,60,55,40,30,25percent.
+Wind8,8,8,6,6,6,4,4,4,4,4,4mph. Local-time and actual age footer spaces.
+Small sample-data provenance annotation. Align all12 column centers.
+
+Maritime prompt specification:
+Maritime / AIS receiving header and Wi-Fi. Unboxed top summary40received,
+16moving/8anchored/10moored/6unknown and explicit Partial coverage.
+Dominant Great Lakes regional map, labels, + / minus / Reset controls,
+selected Algoma Compass vessel and class/motion marker legend. Right selected
+vessel region with broadside laker silhouette, Cargo/Canada,10kn/123deg,
+receipt age. Below: Lake conditions, NOAA1of5stations, wind/waves unavailable.
+Five unboxed waterway links: Soo Locks, Welland Canal, Detroit River,
+St. Clair River, St. Lawrence. Fine separators and no invented queue/waittime,
+port occupancy or healthy operational claims. Sample-data provenance footer.
+
+Reviewed against existing native forecast and Maritime workspace previews and
+current page/service source. Approved concepts in Documents are not required
+for this exploratory generation; the established shared editorial palette and
+previous two mockups establish the direction.
+
+Implementation guardrails for any later handoff:
+These are generated design proposals, not actual LVGL screenshots. Geometry,
+state and data must come from existing sources when implemented. Do not use
+this generated geographic map as a production asset. Retain the prepared
+georeferenced map, real pan/zoom/marker alignment and truthful sample/cap/coverage.
+Forecast timestamps/units/unknown states must remain correct after updates;
+show actual wind direction only if the existing source supplies it.
+Maritime must remain panel-only and preserve all regional/global navigation,
+lake/Conditions/Notices/waterway/profile actions even when a concept does not
+illustrate every state. Empty selection needs an honest fallback. Do not
+interpret 40 sample records as complete lake/global counts. The generated
+ship silhouette is illustrative and cannot establish real vessel appearance.
+Both concepts require native1024x600 rendering and refinement before any claim
+of implementation fidelity. No panel is required to review these mockups.

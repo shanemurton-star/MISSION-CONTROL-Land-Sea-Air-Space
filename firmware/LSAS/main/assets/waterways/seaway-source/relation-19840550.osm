@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (276964 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5685792002" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:30Z" user="Caloren" uid="8409776" lat="45.0124250" lon="-74.7347089"/>
+ <node id="5685792003" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0124778" lon="-74.7345922"/>
+ <node id="5685792004" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0124580" lon="-74.7344708"/>
+ <node id="5685792005" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0124052" lon="-74.7343680"/>
+ <node id="5685792006" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0123458" lon="-74.7342559"/>
+ <node id="5685792007" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0123095" lon="-74.7341859"/>
+ <node id="5685792008" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0122335" lon="-74.7341345"/>
+ <node id="5685792009" visible="true" version="2" changeset="170457358" timestamp="2025-08-14T21:58:06Z" user="AstralPath" uid="23073790" lat="45.0121791" lon="-74.7340728"/>
+ <node id="5685792010" visible="true" version="2" changeset="170457358" timestamp="2025-08-14T21:58:06Z" user="AstralPath" uid="23073790" lat="45.0121374" lon="-74.7340142"/>
+ <node id="5685792011" visible="true" version="2" changeset="170457358" timestamp="2025-08-14T21:58:06Z" user="AstralPath" uid="23073790" lat="45.0120679" lon="-74.7339758"/>
+ <node id="5685792012" visible="true" version="2" changeset="170457358" timestamp="2025-08-14T21:58:06Z" user="AstralPath" uid="23073790" lat="45.0119989" lon="-74.7339312"/>
+ <node id="5685792013" visible="true" version="2" changeset="170457358" timestamp="2025-08-14T21:58:06Z" user="AstralPath" uid="23073790" lat="45.0119102" lon="-74.7339214"/>
+ <node id="5685792014" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0118440" lon="-74.7339337"/>
+ <node id="5685792015" visible="true" version="2" changeset="170455131" timestamp="2025-08-14T20:39:06Z" user="AstralPath" uid="23073790" lat="45.0117699" lon="-74.7339554"/>
+ <node id="5685792016" visible="true" version="3" changeset="170455131" timestamp="2025-08-14T20:39:06Z" user="AstralPath" uid="23073790" lat="45.0117583" lon="-74.7340204"/>
+ <node id="5685792017" visible="true" version="2" changeset="59858183" timestamp="2018-06-14T20:14:46Z" user="Caloren" uid="8409776" lat="45.0117549" lon="-74.7341577"/>
+ <node id="5685792018" visible="true" version="2" changeset="59858183" timestamp="2018-06-14T20:14:46Z" user="Caloren" uid="8409776" lat="45.0117763" lon="-74.7342383"/>
+ <node id="5685792019" visible="true" version="2" changeset="59858183" timestamp="2018-06-14T20:14:46Z" user="Caloren" uid="8409776" lat="45.0117970" lon="-74.7343597"/>
+ <node id="5685792020" visible="true" version="2" changeset="59858183" timestamp="2018-06-14T20:14:46Z" user="Caloren" uid="8409776" lat="45.0118407" lon="-74.7344788"/>
+ <node id="5685792121" visible="true" version="2" changeset="59858183" timestamp="2018-06-14T20:14:46Z" user="Caloren" uid="8409776" lat="45.0118836" lon="-74.7345605"/>
+ <node id="5685792122" visible="true" version="2" changeset="59858183" timestamp="2018-06-14T20:14:46Z" user="Caloren" uid="8409776" lat="45.0119916" lon="-74.7345991"/>
+ <node id="5685792123" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0121180" lon="-74.7345642"/>
+ <node id="5685792124" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0122137" lon="-74.7345875"/>
+ <node id="5685792125" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0122996" lon="-74.7346062"/>
+ <node id="5685792126" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0123557" lon="-74.7346202"/>
+ <node id="5685792127" visible="true" version="1" changeset="59786939" timestamp="2018-06-12T18:08:31Z" user="Caloren" uid="8409776" lat="45.0123722" lon="-74.7346856"/>
+ <node id="13071456089" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121609" lon="-74.7343770"/>
+ <node id="13071456090" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121905" lon="-74.7343417"/>
+ <node id="13071456091" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0122016" lon="-74.7343130"/>
+ <node id="13071456092" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121979" lon="-74.7342881"/>
+ <node id="13071456093" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121896" lon="-74.7342724"/>
+ <node id="13071456094" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121692" lon="-74.7342580"/>
+ <node id="13071456095" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121489" lon="-74.7342436"/>
+ <node id="13071456096" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121211" lon="-74.7342292"/>
+ <node id="13071456097" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121082" lon="-74.7342305"/>
+ <node id="13071456098" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0120962" lon="-74.7342410"/>
+ <node id="13071456099" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0120906" lon="-74.7342567"/>
+ <node id="13071456100" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0120952" lon="-74.7342776"/>
+ <node id="13071456801" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121063" lon="-74.7342973"/>
+ <node id="13071456802" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121119" lon="-74.7343156"/>
+ <node id="13071456803" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121156" lon="-74.7343286"/>
+ <node id="13071456804" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121295" lon="-74.7343535"/>
+ <node id="13071456805" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121387" lon="-74.7343718"/>
+ <node id="13071456806" visible="true" version="1" changeset="170454020" timestamp="2025-08-14T20:03:55Z" user="AstralPath" uid="23073790" lat="45.0121498" lon="-74.7343784"/>
+ <node id="13071519864" visible="true" version="1" changeset="170455131" timestamp="2025-08-14T20:39:06Z" user="AstralPath" uid="23073790" lat="45.0117488" lon="-74.7340875"/>
+ <node id="13071519865" visible="true" version="1" changeset="170455131" timestamp="2025-08-14T20:39:06Z" user="AstralPath" uid="23073790" lat="45.0117830" lon="-74.7339865"/>
+ <node id="13071519866" visible="true" version="1" changeset="170455131" timestamp="2025-08-14T20:39:06Z" user="AstralPath" uid="23073790" lat="45.0117713" lon="-74.7339372"/>
+ <node id="13071519867" visible="true" version="1" changeset="170455131" timestamp="2025-08-14T20:39:06Z" user="AstralPath" uid="23073790" lat="45.0117882" lon="-74.7339301"/>
+ <node id="13071519868" visible="true" version="1" changeset="170455131" timestamp="2025-08-14T20:39:06Z" user="AstralPath" uid="23073790" lat="45.0118175" lon="-74.7339421"/>
+ <way id="597040485" visible="true" version="3" changeset="174684717" timestamp="2025-11-15T12:20:43Z" user="kartler175" uid="834127">
+  <nd ref="5685792002"/>
+  <nd ref="5685792003"/>
+  <nd ref="5685792004"/>
+  <nd ref="5685792005"/>
+  <nd ref="5685792006"/>
+  <nd ref="5685792007"/>
+  <nd ref="5685792008"/>
+  <nd ref="5685792009"/>
+  <nd ref="5685792010"/>
+  <nd ref="5685792011"/>
+  <nd ref="5685792012"/>
+  <nd ref="5685792013"/>
+  <nd ref="5685792014"/>
+  <nd ref="13071519868"/>
+  <nd ref="13071519867"/>
+  <nd ref="13071519866"/>
+  <nd ref="5685792015"/>
+  <nd ref="13071519865"/>
+  <nd ref="5685792016"/>
+  <nd ref="13071519864"/>
+  <nd ref="5685792017"/>
+  <nd ref="5685792018"/>
+  <nd ref="5685792019"/>
+  <nd ref="5685792020"/>
+  <nd ref="5685792121"/>
+  <nd ref="5685792122"/>
+  <nd ref="5685792123"/>
+  <nd ref="5685792124"/>
+  <nd ref="5685792125"/>
+  <nd ref="5685792126"/>
+  <nd ref="5685792127"/>
+  <nd ref="5685792002"/>
+ </way>
+ <way id="1422358762" visible="true" version="2" changeset="174684717" timestamp="2025-11-15T12:20:43Z" user="kartler175" uid="834127">
+  <nd ref="13071456089"/>
+  <nd ref="13071456090"/>
+  <nd ref="13071456091"/>
+  <nd ref="13071456092"/>
+  <nd ref="13071456093"/>
+  <nd ref="13071456094"/>
+  <nd ref="13071456095"/>
+  <nd ref="13071456096"/>
+  <nd ref="13071456097"/>
+  <nd ref="13071456098"/>
+  <nd ref="13071456099"/>
+  <nd ref="13071456100"/>
+  <nd ref="13071456801"/>
+  <nd ref="13071456802"/>
+  <nd ref="13071456803"/>
+  <nd ref="13071456804"/>
+  <nd ref="13071456805"/>
+  <nd ref="13071456806"/>
+  <nd ref="13071456089"/>
+  <tag k="place" v="islet"/>
+ </way>
+ <relation id="19840550" visible="true" version="1" changeset="174684717" timestamp="2025-11-15T12:20:43Z" user="kartler175" uid="834127">
+  <member type="way" ref="597040485" role="outer"/>
+  <member type="way" ref="1422358762" role="inner"/>
+  <tag k="natural" v="water"/>
+  <tag k="type" v="multipolygon"/>
+  <tag k="water" v="pond"/>
+ </relation>
+</osm>

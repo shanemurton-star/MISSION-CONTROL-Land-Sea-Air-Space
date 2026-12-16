@@ -1,0 +1,56 @@
+[
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/reach-aprs-polish/RESULTS.md",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/reach-aprs-polish/RESULTS.md",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/reach-aprs-polish/firmware-ready/manifest.json",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/reach-aprs-polish/firmware-ready/manifest.json",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/reach-aprs-polish/gallery.html",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/reach-aprs-polish/gallery.html",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/reach-aprs-polish/before/signal-reference-actual.png",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/reach-aprs-polish/before/signal-reference-actual.png",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/reach-aprs-polish/before/aprs.png",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/reach-aprs-polish/before/aprs.png",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/editorial-recovery/map-pack/sd/missioncontrol/",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/editorial-recovery/map-pack/sd/missioncontrol",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/reach-aprs-polish/map-tiles/",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/reach-aprs-polish/map-tiles",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/ASSET_INDEX.md",
+    "link": "../../firmware/LSAS/build/pota-preview-tiles/",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/firmware/LSAS/build/pota-preview-tiles",
+    "original_exists": true
+  },
+  {
+    "document": "docs/mission-control/handoffs/MC-0005-request.md",
+    "link": "MC-0005-result.md",
+    "original_location": "/Users/smurton/GithubProjects/MissionControl/docs/mission-control/handoffs/MC-0005-result.md",
+    "original_exists": false
+  }
+]

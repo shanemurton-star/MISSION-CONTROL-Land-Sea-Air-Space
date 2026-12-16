@@ -1,0 +1,11 @@
+CM MissionControl directional pilot: half-wave dipole at 10 m, 14.1 MHz
+CM Lossless wire, 1 mm radius, perfect ground; 61 segments
+CM Full upper hemisphere; wire along X, broadside at native phi 90
+CE
+GW 1 61 -5.3154691135 0 10 5.3154691135 0 10 0.001
+GE 0
+GN 1
+FR 0 1 0 0 14.1 0
+EX 0 1 31 0 1 0
+RP 0 91 360 1000 0 0 1 1 0 0
+EN

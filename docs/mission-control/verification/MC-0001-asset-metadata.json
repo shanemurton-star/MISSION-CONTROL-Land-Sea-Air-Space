@@ -1,0 +1,70 @@
+[
+  {
+    "path": "mockups/signal-reach-refined.png",
+    "module": "Signal Reach",
+    "type": "supplied illustrative mockup; not implementation screenshot",
+    "source_date": "2026-12-14 (handoff/reference authority)",
+    "capture_method": "user-provided concept/reference, creator/chat title not verified",
+    "source_revision": "not applicable to illustrative art",
+    "sha256": "3e9c7a5393e1e73ff10c8b7a6e89792425cd91437e0ade5c37f4706a07d679e7"
+  },
+  {
+    "path": "mockups/aprs-user-reference.png",
+    "module": "APRS",
+    "type": "supplied illustrative mockup; not implementation screenshot",
+    "source_date": "2026-12-14 (handoff/reference authority)",
+    "capture_method": "user-provided concept/reference, creator/chat title not verified",
+    "source_revision": "not applicable to illustrative art",
+    "sha256": "d0e796ff06de7b0766d6817030da10fe7737b78bbffadfcf15678710c5f63732"
+  },
+  {
+    "path": "firmware/SportsTracker/build/reach-aprs-polish/before/signal-reference-actual.png",
+    "path_base": "repository root",
+    "module": "Signal Reach",
+    "type": "historical native host-fixture capture",
+    "source_revision": "historical pre-correction source hash unknown",
+    "file_mtime_utc": "2026-12-15T00:06:20.247569+00:00",
+    "capture_date_note": "file mtime is not proof of original creation/acceptance",
+    "sha256": "d1497929a2de9749a0a5c84af117089811294d9e2b28290f76ca1c09395f1aad"
+  },
+  {
+    "path": "firmware/SportsTracker/build/reach-aprs-polish/before/aprs.png",
+    "path_base": "repository root",
+    "module": "APRS",
+    "type": "historical native host-fixture capture",
+    "source_revision": "historical pre-correction source hash unknown",
+    "file_mtime_utc": "2026-12-15T00:06:20.781018+00:00",
+    "capture_date_note": "file mtime is not proof of original creation/acceptance",
+    "sha256": "438665942ef8debcfc6c9eb0a8925f4aff2b86d08c85a29734958e17bd606aea"
+  },
+  {
+    "path": "firmware/SportsTracker/main/assets/world_map_editorial.png",
+    "path_base": "repository root",
+    "module": "Signal Reach",
+    "type": "existing geographic fallback asset",
+    "source_revision": "current existing project artifact; see source baseline/design notes",
+    "file_mtime_utc": "2026-12-07T10:14:01.461223+00:00",
+    "capture_date_note": "file mtime is not proof of original creation/acceptance",
+    "sha256": "0e6be0b285aa2e1a400746a31635a66ee1c7fdf1175b571272d502c7829b1b03"
+  },
+  {
+    "path": "firmware/SportsTracker/design/settings-compact-2026-12-15/wifi-concept.png",
+    "path_base": "repository root",
+    "module": "Settings",
+    "type": "generated concept; not implemented",
+    "source_revision": "current existing project artifact; see source baseline/design notes",
+    "file_mtime_utc": "2026-12-15T23:53:53.565799+00:00",
+    "capture_date_note": "file mtime is not proof of original creation/acceptance",
+    "sha256": "b4b814cfef501b8cea4bf68de1e77d8036d38b27f7320750d3ed5c5c6a1c2e15"
+  },
+  {
+    "path": "firmware/SportsTracker/design/settings-compact-2026-12-15/aprs-concept.png",
+    "path_base": "repository root",
+    "module": "Settings",
+    "type": "generated concept; not implemented",
+    "source_revision": "current existing project artifact; see source baseline/design notes",
+    "file_mtime_utc": "2026-12-15T23:53:53.568806+00:00",
+    "capture_date_note": "file mtime is not proof of original creation/acceptance",
+    "sha256": "5bb2d5bb6a9021f06a9ddebf4be35f3014510c5d805c0a74094be5d878c78ed6"
+  }
+]
