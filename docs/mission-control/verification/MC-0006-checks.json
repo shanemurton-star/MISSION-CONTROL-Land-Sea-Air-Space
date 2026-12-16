@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-16T18:57:40.303158-05:00",
+  "saved_github_account_authenticated": true,
+  "login": "shanemurton-star",
+  "private_repository_http_status": 200,
+  "private": true,
+  "git_https_read_passed": true,
+  "readme_local_links": 12,
+  "broken_links": [],
+  "official_subscription_reference": "https://docs.qrz.com/development/xml-spec/",
+  "firmware_changed": false,
+  "new_build_run": false,
+  "new_capture": false,
+  "reason": "README and continuity only; most recent firmware checks remain MC-0005",
+  "secret_values_recorded": false
+}

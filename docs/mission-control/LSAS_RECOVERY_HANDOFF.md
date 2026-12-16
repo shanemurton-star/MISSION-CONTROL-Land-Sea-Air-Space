@@ -1,5 +1,8 @@
 # LSAS consolidated recovery handoff — MC-0003 tracked baseline
 
+**MC-0006 documentation/access checkpoint:** saved GitHub authentication/private repository access succeeds after owner password reset. Root README Contact Lookup explicitly requires a QRZ XML Subscription for full QRZ contact details and profile-photo lookup, with the official source linked. [Result/checks](handoffs/MC-0006-result.md). No firmware, screenshot, service or flash changes. Next unused ID MC-0007; older next-ID statements below are historical.
+
+
 **Authoritative MC-0005 standalone checkpoint:** active local root `/Users/smurton/GithubProjects/LSAS`; private repository https://github.com/shanemurton-star/MISSION-CONTROL-Land-Sea-Air-Space . Independent main/source commit `091f202d325ffd195fab379651cd6fc22376f7cd`, tag `lsas-standalone-MC-0005`, followed by documentation checkpoint. Source/build checks pass; README, private visibility and exact initial source SHA verified remotely. [Current state](CURRENT_STATE.md), [migration result](handoffs/MC-0005-result.md), [source origin](../migration/SOURCE_ORIGIN.md). Original MissionControl and ignored private/build/SD archives remain preserved separately. No flash. All older branch/untracked/remote statements below describe historical pre-migration context. Next unused ID MC-0006.
 
 

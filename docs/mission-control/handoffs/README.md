@@ -7,9 +7,10 @@
 | MC-0003 | Track LSAS baseline and future updates | Implemented awaiting owner review | [Request](MC-0003-request.md) / [Result](MC-0003-result.md) |
 | MC-0004 | Future GitHub identity, RF-first overview and screenshots | Accepted by owner for publication in MC-0005 | [Request](MC-0004-request.md) / [Result](MC-0004-result.md) |
 | MC-0005 | Standalone private repository migration | Implemented; private source publication verified | [Request](MC-0005-request.md) / [Result](MC-0005-result.md) |
+| MC-0006 | GitHub access after password reset; QRZ subscription note | Implemented; access verified and README updated | [Request](MC-0006-request.md) / [Result](MC-0006-result.md) |
 | Recovered source/date 2026-12-14 | Signal Reach / APRS / RF corrections, before this ID series | Source implemented; prior flash/startup verified; physical UI acceptance unknown | [Original handoff](recovered/2026-12-14-reach-aprs-polish.md) / [Recovery evidence](../verification/MC-0001-verification.md) |
 
-**Next available ID: MC-0006, not reserved.** Recheck this index and existing files/concurrent reservations before assignment. Never reuse an ID. Reserve one record per new authorized work cycle; do not retroactively relabel old work.
+**Next available ID: MC-0007, not reserved.** Recheck this index and existing files/concurrent reservations before assignment. Never reuse an ID. Reserve one record per new authorized work cycle; do not retroactively relabel old work.
 
 1. Archive the exact incoming request and reference authority using [TEMPLATE_REQUEST](TEMPLATE_REQUEST.md), mark its status and baseline before implementation.
 2. Keep original requests immutable. Supplemental choices/questions belong in a dated supplement or linked follow-up.
